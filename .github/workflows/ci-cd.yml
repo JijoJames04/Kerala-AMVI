@@ -85,5 +85,6 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: latest
+          preCommands: bunx wrangler pages project create "${{ vars.CF_PAGES_PROJECT || 'kerala-amvi' }}" --production-branch=main || true
           command: pages deploy dist --project-name=${{ vars.CF_PAGES_PROJECT || 'kerala-amvi' }} --branch=${{ github.head_ref || github.ref_name }}
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
