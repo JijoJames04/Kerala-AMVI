@@ -1,0 +1,2137 @@
+# Kerala PSC 175/2016 Official Paper — Tradesman (Automobile Mechanic)
+# Test Date: 23.12.2016 | Final Key: fky-175-16.pdf (Alpha Code A) | Deleted(X): Q67, Q87
+
+slug: kerala-psc-tradesman-175-2016
+title: Kerala PSC 175/2016 — Tradesman (Automobile Mechanic) Official Paper
+subtitle: Official Kerala PSC Technical Education Dept. Paper (23.12.2016) · 100 Qs · 75 Min Official Clock · 2 Deletions (Q67, Q87)
+paperType: pyq-verified
+paperCode: 175/2016
+categoryNo: 175/2016 (Tradesman)
+examDate: '2016-12-23'
+totalQuestions: 100
+totalMarks: 100
+durationSeconds: 4500
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 100
+sourceCollectionNote: Official Kerala PSC Paper 175/2016 (175-2016.pdf) & Official Final Answer Key Alpha Code A (fky-175-16.pdf). Q1–80 cover Automobile & Mechanical Engineering; Q81–100 cover Kerala Renaissance & GK. Official exam duration was 1 hr 15 min (75 mins).
+officialLinks:
+  - label: Question Paper 175/2016 PDF
+    url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+    fileNote: 175-2016.pdf on keralapsc.gov.in
+  - label: Final Answer Key 175/2016 PDF
+    url: https://www.keralapsc.gov.in/sites/default/files/2018-09/fky-175-16.pdf
+    fileNote: fky-175-16.pdf (Alpha A · Q67 & Q87 deleted)
+  - label: Kerala PSC Previous Papers Archive
+    url: https://www.keralapsc.gov.in/previous-question-papers
+    fileNote: Official 2016 repository
+lastVerified: '2026-12-08'
+order: 3
+questions:
+  - id: psc175-2016-q001
+    number: 1
+    module: engine-systems
+    topic: Four-Stroke Diesel Compression Charge
+    difficulty: easy
+    question: During the compression stroke of a four stroke diesel engine, the piston compresses
+    options:
+      - Air fuel mixture
+      - Atomised diesel
+      - Diesel vapour
+      - Air
+    correctIndex: 3
+    explanation: In a Compression Ignition (diesel) engine, only fresh air enters during intake; fuel is injected directly into high-pressure, high-temperature compressed air near TDC.
+    memoryTip: Petrol (SI) compresses Air + Fuel; Diesel (CI) compresses ONLY Air!
+    improvementArea: Revise SI vs CI induction, compression, and combustion differences.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q1 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q002
+    number: 2
+    module: engine-systems
+    topic: Two-Stroke Engine Inventor
+    difficulty: easy
+    question: The inventor of two stroke engine is
+    options:
+      - Dugald Clark
+      - Rudolf Diesel
+      - James Watt
+      - Nicolaus A Otto
+    correctIndex: 0
+    explanation: Scottish engineer Sir Dugald Clerk invented the first successful two-stroke internal combustion engine (Clerk cycle) in 1878–1881 (frequently spelled "Dugald Clark" in PSC papers).
+    memoryTip: Two-stroke = Dugald Clerk (1878/1881); Four-stroke = Nicolaus Otto (1876); Compression Ignition = Rudolf Diesel (1892).
+    improvementArea: Review key IC engine pioneers and cycle inventors.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q2 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q003
+    number: 3
+    module: engine-systems
+    topic: Valve Positions During Expansion
+    difficulty: easy
+    question: Theoretically during expansion process in a four stroke engine
+    options:
+      - Inlet valve opens and exhaust valve closes
+      - Inlet valve closes and exhaust valve opens
+      - Both valves remain closed
+      - Both valves remain opened
+    correctIndex: 2
+    explanation: Both the compression and theoretical power/expansion strokes occur inside a sealed cylinder with both inlet and exhaust valves completely closed (in practice, exhaust opens ~40–50° before BDC).
+    memoryTip: Sealed strokes = Compression & Power (both valves CLOSED)!
+    improvementArea: Distinguish theoretical p-V timing vs actual valve timing diagrams.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q3 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q004
+    number: 4
+    module: engine-systems
+    topic: Clearance Volume Definition
+    difficulty: easy
+    question: The nominal volume of cylinder when piston is at TDC is called
+    options:
+      - Stroke volume
+      - Swept volume
+      - Clearance volume
+      - Suction volume
+    correctIndex: 2
+    explanation: Clearance volume (Vc) is the combustion space remaining above the piston crown when the piston reaches Top Dead Centre (TDC).
+    memoryTip: At TDC, piston is at the very top — the remaining gap is CLEARANCE volume!
+    improvementArea: Keep swept (Vs), clearance (Vc), and total volume (Vs + Vc) formulas sharp.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q4 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q005
+    number: 5
+    module: engine-systems
+    topic: Over-Square High-Speed Engines
+    difficulty: medium
+    question: Which of the following engine can operate at higher speed?
+    options:
+      - Square engine
+      - Over square engine
+      - Under square engine
+      - Steam engine
+    correctIndex: 1
+    explanation: An over-square (short-stroke) engine has bore diameter D larger than stroke length L (Bore > Stroke). Shorter stroke reduces mean piston speed (2LN/60) and inertial stress, allowing higher peak RPM.
+    memoryTip: OVER-square = wider BORE than stroke = short stroke = HIGH RPM revver!
+    improvementArea: Compare Over-square (high RPM power) vs Under-square (high low-end torque).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q5 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q006
+    number: 6
+    module: engine-systems
+    topic: Scavenging Process Definition
+    difficulty: easy
+    question: The process of flushing out the products of combustion from the engine cylinder by fresh charge is known as
+    options:
+      - Turbo charging
+      - Super charging
+      - Scavenging
+      - None of the above
+    correctIndex: 2
+    explanation: Scavenging uses the incoming fresh air/charge (and sometimes valve overlap or crank-case/blower pressure) to sweep residual exhaust gases out of the cylinder.
+    memoryTip: Scavenging = "sweeping clean" burned exhaust out with incoming fresh air!
+    improvementArea: Review loop, cross-flow, and uniflow scavenging methods in 2-stroke engines.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q6 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q007
+    number: 7
+    module: modern-tech-emissions
+    topic: CRDI Injection Pressure Range
+    difficulty: medium
+    question: The injection pressure in CRDI system is upto
+    options:
+      - 180 bar
+      - 1080 bar
+      - 18000 bar
+      - 1800 bar
+    correctIndex: 3
+    explanation: Common Rail Direct Injection (CRDI) diesel systems pressurize fuel in a common rail manifold up to roughly 1,600–2,000+ bar (~1,800 bar textbook benchmark), giving ultra-fine atomization.
+    memoryTip: Older mechanical diesel = ~150–200 bar; Modern CRDI = 1,600–2,000 bar (pick 1800 bar)!
+    improvementArea: Contrast mechanical IDI injection pressures vs modern high-pressure CRDI.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q7 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q008
+    number: 8
+    module: engine-systems
+    topic: Two-Stroke BDC to TDC Port Action
+    difficulty: medium
+    question: When the piston of a two stroke single cylinder engine moves from BDC to TDC
+    options:
+      - transfer port open and intake port closes
+      - exhaust port open and transfer port closes
+      - exhaust port and transfer port opens
+      - none of these
+    correctIndex: 3
+    explanation: As the piston rises from BDC toward TDC (compression stroke), it CLOSES first the transfer port and then the exhaust port while uncovering (OPENING) the crankcase intake port — none of options A–C match.
+    memoryTip: Upward stroke (BDC -> TDC) CLOSES exhaust & transfer ports and OPENS crankcase intake!
+    improvementArea: Trace all three ports (intake, exhaust, transfer) on upward and downward strokes.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q8 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q009
+    number: 9
+    module: engine-systems
+    topic: Opposed-Piston Engine Crankshafts
+    difficulty: medium
+    question: The number of crankshafts for an opposed piston engine is
+    options:
+      - one
+      - two
+      - three
+      - four
+    correctIndex: 1
+    explanation: In a true opposed-piston engine (two pistons facing crown-to-crown inside one shared cylinder liner, e.g., Junkers Jumo / Fairbanks-Morse), each piston drives its own crankshaft at opposite ends — two crankshafts total.
+    memoryTip: Opposed-CYLINDER (boxer/flat) = 1 crank; Opposed-PISTON (face-to-face in 1 bore) = 2 cranks!
+    improvementArea: Distinguish opposed-piston engines (2 cranks) from horizontally opposed boxer engines (1 crank).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q9 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q010
+    number: 10
+    module: thermal-engineering
+    topic: Mechanical Efficiency Ratio Formula
+    difficulty: easy
+    question: The ratio of brake thermal efficiency to indicated thermal efficiency is known as
+    options:
+      - Mechanical efficiency
+      - Relative efficiency
+      - Air standard efficiency
+      - Calorific value efficiency
+    correctIndex: 0
+    explanation: Since η_bth = BP / (m_f × CV) and η_ith = IP / (m_f × CV), dividing them cancels fuel energy rate and yields BP / IP = Mechanical Efficiency (η_m).
+    memoryTip: η_bth / η_ith = BP / IP = Mechanical Efficiency (fuel energy cancels cleanly!).
+    improvementArea: Practice deriving relationships among η_m, η_bth, η_ith, and Relative Efficiency.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q10 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q011
+    number: 11
+    module: engine-systems
+    topic: Stoichiometric Air-Fuel Ratio SI Engine
+    difficulty: easy
+    question: Chemically correct air fuel mixture ratio for SI engine is around
+    options:
+      - '15:1'
+      - '9:1'
+      - '6:1'
+      - '12:1'
+    correctIndex: 0
+    explanation: 'The stoichiometric (chemically correct) air-fuel ratio for complete gasoline combustion is 14.7 : 1, universally rounded to 15 : 1 in exam choices.'
+    memoryTip: Stoichiometric petrol AFR = 14.7:1 ≈ 15:1 (12:1 is rich max power; 16–17:1 lean economy).
+    improvementArea: Memorize rich (~12:1), stoichiometric (~14.7:1), and idling (~10:1) SI mixture ratios.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q11 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q012
+    number: 12
+    module: thermal-engineering
+    topic: Otto Cycle Heat Addition
+    difficulty: easy
+    question: In Otto cycle, the addition of heat takes place at
+    options:
+      - Constant pressure
+      - Constant volume
+      - Partially at constant pressure
+      - Any of the above
+    correctIndex: 1
+    explanation: In the ideal air-standard Otto cycle (SI/petrol), combustion is modeled as instantaneous constant-volume (isochoric) heat addition.
+    memoryTip: Otto = Constant VOLUME; Diesel = Constant PRESSURE; Dual = Both!
+    improvementArea: Revise P-v and T-s diagrams of Otto, Diesel, and Dual combustion cycles.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q12 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q013
+    number: 13
+    module: engine-systems
+    topic: Two-Stroke Oil Consumption Characteristic
+    difficulty: easy
+    question: Which of the following is true for a two stroke engine?
+    options:
+      - fuel efficiency is more than four stroke engine of same size
+      - higher oil consumption
+      - used for two wheelers only
+      - eco friendly
+    correctIndex: 1
+    explanation: Two-stroke petrol engines burn lubricating oil mixed with fuel (petroil) or lose oil past ports, yielding noticeably higher lubricating oil consumption and unburned hydrocarbon emissions.
+    memoryTip: 2-stroke = burns oil + higher unburned charge loss during scavenging!
+    improvementArea: Review pros/cons of 2-stroke vs 4-stroke engines (power density vs scavenging loss/oil).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q13 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q014
+    number: 14
+    module: engine-systems
+    topic: Pintaux Nozzle Pilot Injection
+    difficulty: medium
+    question: Which type of nozzle can be used for facilitating pilot injection before the main injection?
+    options:
+      - Single hole nozzle
+      - Multi hole nozzle
+      - Pintle nozzle
+      - Pintaux nozzle
+    correctIndex: 3
+    explanation: Developed by CAV/Ricardo, the Pintaux nozzle adds a tiny auxiliary side spray hole to a pintle nozzle so a pilot spray enters the hotter chamber zone during low-speed cold starts.
+    memoryTip: PINTAUX = PINTle + AUXiliary pilot hole for cold-start pilot injection!
+    improvementArea: 'Memorize diesel injector nozzle types: Single-hole, Multi-hole, Pintle, Pintaux.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q14 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q015
+    number: 15
+    module: engine-systems
+    topic: Carburettor Venturi Throat Air Velocity
+    difficulty: easy
+    question: At the venturi throat of the carburettor the velocity of air is
+    options:
+      - Maximum
+      - Decreases
+      - Increases
+      - Remains same as before
+    correctIndex: 0
+    explanation: By continuity (A·V = constant) and Bernoulli’s theorem, minimum cross-section at the venturi throat gives MAXIMUM air velocity and MINIMUM static pressure (vacuum) to draw fuel.
+    memoryTip: Narrowest throat = MAXIMUM velocity & MINIMUM pressure (Venturi vacuum)!
+    improvementArea: Revise carburettor venturi depression and main jet metering principles.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q15 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q016
+    number: 16
+    module: engine-systems
+    topic: Engine Idling Operating Condition
+    difficulty: easy
+    question: The condition at which the engine operates at no load and with nearly closed throttle is known as
+    options:
+      - Dieseling
+      - Cruising
+      - Idling
+      - None of the above
+    correctIndex: 2
+    explanation: At idling, the engine produces zero external output power just to overcome internal friction with the throttle plate nearly closed (high manifold vacuum, ~10:1 rich mix).
+    memoryTip: Closed throttle + zero load = IDLING! ("Dieseling" is pre-ignition run-on after key off).
+    improvementArea: Compare idling, cruising, acceleration, and full-power carburettor circuits.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q16 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q017
+    number: 17
+    module: engine-systems
+    topic: SI Engine Octane Reference Fuels
+    difficulty: easy
+    question: The reference fuels used for comparing the anti knock value of SI engine fuel is
+    options:
+      - Benzene and tetraethyl lead
+      - Iso octane and normal heptane
+      - Normal cetane and alpha methyl naphthalene
+      - Benzene and iso octane
+    correctIndex: 1
+    explanation: Octane rating compares an SI fuel against a blend of Iso-octane (C₈H₁₈, rated 100 — knock-resistant) and n-Heptane (C₇H₁₆, rated 0 — severe knock).
+    memoryTip: Petrol (Octane) = Iso-OCTANE (100) + n-HEPTANE (0); Diesel (Cetane) = Cetane + α-methyl naphthalene!
+    improvementArea: Never swap SI reference fuels (iso-octane/n-heptane) with CI cetane reference fuels.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q17 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q018
+    number: 18
+    module: transmission-electrical
+    topic: Releasing Clutch Pedal Action
+    difficulty: easy
+    question: Releasing of clutch pedal causes
+    options:
+      - Load on release finger
+      - The compression of pressure spring
+      - Pressure plate move away from clutch disc
+      - Pressure plate move towards clutch disc
+    correctIndex: 3
+    explanation: Releasing the clutch pedal removes force from the release bearing/fingers, allowing diaphragm/coil springs to clamp the pressure plate firmly TOWARDS the friction disc and flywheel.
+    memoryTip: Pedal RELEASED = Clutch ENGAGED = pressure plate clamps TOWARD disc!
+    improvementArea: Trace engaged vs disengaged clutch kinematics carefully (avoid pedal wording traps).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q18 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q019
+    number: 19
+    module: transmission-electrical
+    topic: Clutch Shaft Alternative Name
+    difficulty: easy
+    question: Clutch shaft is also known as
+    options:
+      - Transmission input shaft
+      - Counter shaft
+      - Lay shaft
+      - Main shaft
+    correctIndex: 0
+    explanation: The splined clutch shaft carrying the friction hub directly drives the front end of the gearbox, hence it is the Transmission Input Shaft.
+    memoryTip: Clutch disc hub -> Clutch shaft = Gearbox INPUT shaft (lay/counter shaft is below; main shaft is output).
+    improvementArea: 'Identify all gearbox shafts: Input (clutch), Lay/Counter, Main (output).'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q19 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q020
+    number: 20
+    module: transmission-electrical
+    topic: Throw-Out Bearing Function
+    difficulty: easy
+    question: Throw out bearing is used to
+    options:
+      - reduce friction on clutch disc
+      - engage the clutch
+      - disengage the clutch
+      - none of the above
+    correctIndex: 2
+    explanation: The throw-out (clutch release) bearing transmits axial pedal force from a non-rotating fork onto the spinning pressure-plate release fingers/diaphragm to DISENGAGE the clutch.
+    memoryTip: Throw-out bearing = Release bearing = spins on fingers ONLY when pushing pedal to DISENGAGE!
+    improvementArea: Review why riding the clutch pedal wears out the throw-out/release bearing prematurely.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q20 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q021
+    number: 21
+    module: transmission-electrical
+    topic: Excess Clutch Free Pedal Play
+    difficulty: medium
+    question: Excess clutch free pedal play causes
+    options:
+      - Clutch slipping
+      - Difficulty in gear shifting
+      - Wear of release bearing
+      - Wear of clutch disc
+    correctIndex: 1
+    explanation: Too much free pedal play wastes pedal travel before the release bearing contacts the fingers, preventing full disengagement ("clutch drag") and making gears grind/hard to shift.
+    memoryTip: Too MUCH free play = clutch drags (hard gear shift); ZERO free play = clutch SLIPS + bearing wears!
+    improvementArea: Keep excess vs insufficient clutch free play symptoms strictly separated.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q21 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q022
+    number: 22
+    module: transmission-electrical
+    topic: Final Drive Purpose in Heavy Vehicles
+    difficulty: easy
+    question: Which of the following is not a function of final drive of heavy vehicle?
+    options:
+      - final speed reduction
+      - power transmission
+      - reduction of torque
+      - none of the above
+    correctIndex: 2
+    explanation: The crown wheel & pinion (final drive) turns drive 90°, achieves permanent speed reduction, and MULTIPLIES torque (never reduces torque!).
+    memoryTip: Speed ↓ = Torque ↑! Final drive MULTIPLIES torque, so "reduction of torque" is FALSE.
+    improvementArea: Revise final drive gear ratio (ring gear / pinion teeth) and differential operation.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q22 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q023
+    number: 23
+    module: transmission-electrical
+    topic: Overdrive Torque Trade-Off
+    difficulty: easy
+    question: Which of the following is not an advantage of overdrive?
+    options:
+      - Fuel economy
+      - Increase of torque
+      - Reduced engine wear
+      - High vehicle speed at low engine speed
+    correctIndex: 1
+    explanation: Overdrive steps output RPM UP faster than input RPM (ratio < 1:1, e.g., 0.78:1) for highway cruising fuel economy, which REDUCES output torque (torque multiplication occurs in lower gears, not overdrive).
+    memoryTip: Overdrive = Speed ↑, RPM ↓, Economy ↑, Output Torque ↓!
+    improvementArea: Understand gear ratio trades between speed and torque across underdrive, direct, and overdrive.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q23 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q024
+    number: 24
+    module: strength-of-materials
+    topic: SI Unit of Torque
+    difficulty: easy
+    question: The torque is measured in
+    options:
+      - N-m
+      - Nm/second
+      - N/m
+      - N/m²
+    correctIndex: 0
+    explanation: 'Torque (moment of force) equals Force × Perpendicular lever arm: Newton × metre (N·m). Note: N·m/s is Power (Watt), and N/m² is Pressure/Stress (Pascal).'
+    memoryTip: Torque = N·m; Power = N·m/s (Watt); Stress/Pressure = N/m² (Pa).
+    improvementArea: Always match mechanical quantities to exact SI units before picking an option.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q24 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q025
+    number: 25
+    module: transmission-electrical
+    topic: Synchromesh Splined Hub Part
+    difficulty: medium
+    question: The part of synchromesh gear box which is splined to the transmission output shaft is
+    options:
+      - Synchroniser sleeve
+      - Synchroniser ring
+      - Mainshaft gear
+      - Synchroniser hub
+    correctIndex: 3
+    explanation: The inner synchroniser hub is splined directly onto the main/output shaft; the sliding outer sleeve rides over the hub’s external splines to lock onto free-spinning mainshaft gears via the blocker ring.
+    memoryTip: Output shaft splines -> HUB -> SLEEVE slides onto Ring/Dog teeth!
+    improvementArea: 'Review the exact assembly order of a synchromesh unit: hub, keys, blocker ring, sleeve.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q25 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q026
+    number: 26
+    module: transmission-electrical
+    topic: Reverse Idler Gear Purpose
+    difficulty: easy
+    question: Idler gear is used to engage
+    options:
+      - First gear
+      - Synchroniser ring
+      - Reverse gear
+      - Top gear
+    correctIndex: 2
+    explanation: Introducing an extra third (idler) gear in the gear train reverses the direction of rotation of the main output shaft, enabling Reverse gear.
+    memoryTip: Two meshing gears reverse rotation once; adding a 3rd IDLER gear flips output back to REVERSE!
+    improvementArea: Review odd vs even number of gears in direction-of-rotation reversals.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q26 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q027
+    number: 27
+    module: chassis-brakes
+    topic: Torque Steer in FWD Cars
+    difficulty: medium
+    question: The tendency of front wheel drive cars with unequal length of half shaft to pull to one side during acceleration is known as
+    options:
+      - Torque steer
+      - Self steer
+      - Power steer
+      - None of the above
+    correctIndex: 0
+    explanation: In transverse FWD layouts with unequal half-shaft lengths/angles, asymmetric driveshaft twist and articulation apply unequal steering moments to the front wheels under hard acceleration, pulling the car aside ("torque steer").
+    memoryTip: Unequal FWD half-shafts pulling under acceleration = TORQUE STEER!
+    improvementArea: Review equal-length intermediate-shaft fixes used to cure FWD torque steer.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q27 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q028
+    number: 28
+    module: chassis-brakes
+    topic: Torsion Bar Suspension Nomenclature
+    difficulty: medium
+    question: Torsion bar is also known as
+    options:
+      - Stabilizer rod
+      - Anti roll bar
+      - Trailing rod
+      - Radius rod
+    correctIndex: 3
+    explanation: 'Per Kerala PSC Final Key (fky-175-16.pdf), Option D (Radius rod) is marked as the official answer — in certain front-suspension designs a longitudinal torsion-bar rod also performs longitudinal wheel-locating ("radius rod") duties. Note: in standard chassis theory, an anti-roll / stabilizer bar is itself a transverse torsion bar.'
+    memoryTip: 'For Kerala PSC 175/2016 key recall: Torsion bar -> Radius rod (fky-175-16.pdf), though physically stabilizer/anti-roll bars work in torsion too!'
+    improvementArea: Remember both official PSC nomenclature and true functional definitions of torsion vs stabilizer vs radius rods.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q28 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: Official Final Key (fky-175-16.pdf) marked Option D (Radius rod). Technically an anti-roll / stabilizer bar is a transverse torsion bar, whereas a radius rod locates the axle longitudinally (sometimes combined with a torsion spring in older layouts). Verified preserved per official final key.
+  - id: psc175-2016-q029
+    number: 29
+    module: chassis-brakes
+    topic: MacPherson Strut Shock Mounting
+    difficulty: easy
+    question: In MacPherson type suspension system shock absorber is mounted on
+    options:
+      - Lower wish bone
+      - Upper wish bone
+      - Strut
+      - Spring
+    correctIndex: 2
+    explanation: A MacPherson strut combines a telescopic hydraulic damper (shock absorber) inside the structural steering-knuckle strut surrounded by a concentric coil spring, eliminating the upper wishbone.
+    memoryTip: MacPherson = Strut (damper + spring unit) + ONE lower control arm (NO upper wishbone!).
+    improvementArea: Compare MacPherson strut geometry against double-wishbone suspension.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q29 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q030
+    number: 30
+    module: chassis-brakes
+    topic: Leaf Spring Shackle Purpose
+    difficulty: easy
+    question: Leaf springs are connected to frame through shackles for
+    options:
+      - reduce friction
+      - avoid breaking of spring
+      - avoid rolling of vehicle
+      - none of the above
+    correctIndex: 1
+    explanation: As a leaf spring flattens under bump loads, its chord length increases; a swinging shackle at one eye allows free elongation, preventing tensile buckling/snapping of the master leaf.
+    memoryTip: Spring flattens = gets LONGER -> Shackle swings so the main leaf doesn’t SNAP!
+    improvementArea: Understand fixed-eye vs shackle-eye mounting geometry on leaf-spring axles.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q30 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q031
+    number: 31
+    module: chassis-brakes
+    topic: Torsion Bar Attachment Point
+    difficulty: easy
+    question: Torsion bar is attached to
+    options:
+      - Lower arm
+      - Upper arm
+      - Shock absorber
+      - Steering knuckle
+    correctIndex: 0
+    explanation: In SLA / double-wishbone torsion-bar front suspension, the forward splined end of the longitudinal torsion bar attaches into the LOWER control arm (wishbone), while the rear end anchors to the chassis crossmember.
+    memoryTip: Torsion bar twists from the LOWER control arm back to an adjustable chassis anchor!
+    improvementArea: Trace front suspension load paths for coil, leaf, and torsion-bar layouts.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q31 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q032
+    number: 32
+    module: modern-tech-emissions
+    topic: EGR Target Emission Reduction
+    difficulty: easy
+    question: Exhaust gas recirculation system is chiefly meant to reduce the emission of
+    options:
+      - CO
+      - CO₂
+      - NOₓ
+      - SO₄
+    correctIndex: 2
+    explanation: EGR routes a metered fraction (5–15%) of cooled exhaust gas back into the intake manifold to lower peak combustion flame temperature below ~1,500 °C, sharply cutting thermal NOₓ formation.
+    memoryTip: High heat makes NOₓ -> EGR COOLS the flame -> slashes NOₓ!
+    improvementArea: 'Memorize primary pollutant targets: EGR -> NOₓ; TWC -> CO/HC/NOₓ; DPF -> PM/Soot.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q32 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q033
+    number: 33
+    module: modern-tech-emissions
+    topic: Effects of Excessive EGR Flow
+    difficulty: medium
+    question: Which of the following is not an effect of increased amount of exhaust gas recirculation?
+    options:
+      - engine brake power decreases
+      - specific fuel consumption decreases
+      - brake specific fuel consumption increases
+      - none of the above
+    correctIndex: 1
+    explanation: Excessive EGR dilutes fresh oxygen, slows flame speed, reduces brake power, and worsens thermal efficiency so BSFC INCREASES — therefore "specific fuel consumption decreases" (Option B) is false.
+    memoryTip: Too much EGR hurts power & fuel economy (BSFC goes UP, NOT down)!
+    improvementArea: Review why EGR maps cut off at idle and full-throttle high-load conditions.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q33 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q034
+    number: 34
+    module: modern-tech-emissions
+    topic: Three-Way Catalytic Converter NOx Catalyst
+    difficulty: easy
+    question: The catalyst used for the reduction of NOₓ in three way catalytic converter is
+    options:
+      - Platinum
+      - Palladium
+      - Rhodium
+      - All of the above
+    correctIndex: 2
+    explanation: Inside a Three-Way Catalytic Converter (TWC), Rhodium (Rh) serves as the REDUCTION catalyst splitting NOₓ into N₂ + O₂, while Platinum (Pt) & Palladium (Pd) OXIDIZE CO and HC.
+    memoryTip: R = Rhodium = Reduction (NOₓ); P = Platinum/Palladium = Purification/Oxidation (CO & HC)!
+    improvementArea: Keep Reduction (Rhodium) vs Oxidation (Pt/Pd) catalytic beds clear.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q34 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q035
+    number: 35
+    module: transmission-electrical
+    topic: Distributor Cam Speed Ratio
+    difficulty: easy
+    question: The speed of distributor cam is
+    options:
+      - same as engine speed
+      - half of engine speed
+      - one fourth of camshaft speed
+      - none of the above
+    correctIndex: 1
+    explanation: In a 4-stroke engine, each cylinder sparks once every two crankshaft revolutions, so both the engine camshaft and the ignition distributor cam turn at HALF crankshaft speed.
+    memoryTip: 4-stroke cycle = 720° = 2 crank turns -> Camshaft & Distributor both spin at 1/2 engine RPM!
+    improvementArea: Connect camshaft, oil-pump, and distributor drive gearing (1:2 ratio to crank).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q35 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q036
+    number: 36
+    module: transmission-electrical
+    topic: Four-Cylinder Dwell Angle Range
+    difficulty: medium
+    question: The dwell angle for a four cylinder engine is in the range of
+    options:
+      - 48° to 52°
+      - 55° to 70°
+      - 36° to 42°
+      - 10° to 32°
+    correctIndex: 0
+    explanation: Out of 360°/4 = 90° cam rotation per cylinder in a 4-cylinder distributor, contact-breaker points typically stay closed (dwell angle) for roughly 55%–60% of the lobe cycle, i.e., 48°–52° (4-cyl ~50°, 6-cyl ~38°, 8-cyl ~30°).
+    memoryTip: 'Dwell shrinks as cylinders grow: 4-cyl ≈ 50° (48–52°), 6-cyl ≈ 38°, 8-cyl ≈ 30°!'
+    improvementArea: Remember dwell angle decreases when breaker point gap widens (inverse relationship).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q36 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q037
+    number: 37
+    module: transmission-electrical
+    topic: Ignition Condenser Mounting Location
+    difficulty: easy
+    question: The condenser in ignition system is mounted
+    options:
+      - On ignition coil
+      - On distributor cap
+      - Outside the distributor
+      - Inside the distributor
+    correctIndex: 3
+    explanation: To suppress arcing right across the contact-breaker points and avoid lead inductance, the ignition condenser (capacitor) is wired in parallel across the points and mounted inside/on the distributor housing baseplate.
+    memoryTip: Condenser mounts right next to the breaker points INSIDE the distributor body!
+    improvementArea: 'Review condenser dual roles: stop contact arcing + speed primary flux collapse for high secondary kV.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q37 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q038
+    number: 38
+    module: transmission-electrical
+    topic: Ignition Coil Secondary Terminal Connection
+    difficulty: easy
+    question: The secondary terminal of ignition coil is connected to
+    options:
+      - Ammeter
+      - Distributor cap
+      - Spark plug
+      - Battery
+    correctIndex: 1
+    explanation: The high-tension (HT) centre terminal of the ignition coil sends 20–30 kV pulses via the king lead to the centre tower of the DISTRIBUTOR CAP, where the rotor distributes it to individual spark plugs.
+    memoryTip: Coil centre HT -> King lead -> Distributor CAP centre -> Rotor -> Plug wires!
+    improvementArea: Trace primary low-tension (12 V) vs secondary high-tension (kV) ignition circuits.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q38 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q039
+    number: 39
+    module: transmission-electrical
+    topic: Unit of Condenser Capacitance
+    difficulty: easy
+    question: Which of the following unit is used to express the capacity of condenser?
+    options:
+      - tesla
+      - weber
+      - candela
+      - micro farads
+    correctIndex: 3
+    explanation: Capacitance of an automotive ignition condenser (~0.20–0.25 µF) is measured in microfarads (µF). Tesla = magnetic flux density, Weber = magnetic flux, Candela = luminous intensity.
+    memoryTip: Automotive condenser = ~0.22 µF (microfarads)!
+    improvementArea: 'Drill SI electrical units: Farad (C), Henry (L), Weber (Φ), Tesla (B), Candela (Iv).'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q39 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q040
+    number: 40
+    module: transmission-electrical
+    topic: Battery Electrolyte Specific Gravity Instrument
+    difficulty: easy
+    question: The specific gravity of electrolyte can be checked with
+    options:
+      - hygrometer
+      - voltmeter
+      - multimeter
+      - hydrometer
+    correctIndex: 3
+    explanation: A float-type syringe HYDROMETER measures specific gravity of battery acid (~1.260–1.280 fully charged, ~1.120 discharged); HYGROMETER measures air humidity.
+    memoryTip: HYDROmeter = liquid density/battery acid (1.280); HYGROmeter = air humidity!
+    improvementArea: Never confuse Hydrometer vs Hygrometer spelling traps in PSC exams.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q40 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q041
+    number: 41
+    module: transmission-electrical
+    topic: 12V Battery Open-Circuit Voltage
+    difficulty: easy
+    question: Open circuit voltage of a 12V lead acid battery in fully charged condition is
+    options:
+      - 2 V
+      - 2.5 V
+      - 12.6 V
+      - 14 V
+    correctIndex: 2
+    explanation: Each fully charged lead-acid cell has an open-circuit EMF of ~2.1 V; 6 cells in series give 6 × 2.1 V = 12.6 V (14 V is alternator charging voltage).
+    memoryTip: Rest (OCV) = 6 × 2.1 = 12.6 V! Alternator charging = 13.8–14.4 V!
+    improvementArea: Distinguish OCV (12.6 V), load-test voltage, and alternator regulated charging voltage.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q41 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q042
+    number: 42
+    module: transmission-electrical
+    topic: Alkaline Battery Cell Voltage
+    difficulty: medium
+    question: The voltage of each cell of alkaline battery is
+    options:
+      - 1.2 V
+      - 2.2 V
+      - 6.2 V
+      - None of the above
+    correctIndex: 0
+    explanation: Nickel-Iron (Edison) and Nickel-Cadmium (Ni-Cd) alkaline rechargeable cells develop a nominal EMF of ~1.2 V per cell (vs ~2.0–2.1 V for lead-acid).
+    memoryTip: Lead-acid cell ≈ 2.1 V; Alkaline (Ni-Fe / Ni-Cd / Ni-MH) cell ≈ 1.2 V!
+    improvementArea: Compare Lead-acid vs Alkaline cell chemistries, electrolytes (H₂SO₄ vs KOH), and voltages.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q42 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q043
+    number: 43
+    module: transmission-electrical
+    topic: Dynamo Cut-In Speed Definition
+    difficulty: easy
+    question: The speed of generator at which its output voltage just rises above the voltage of battery being charged is called
+    options:
+      - Cut in speed
+      - Synchronous speed
+      - Run off speed
+      - Run out speed
+    correctIndex: 0
+    explanation: In a DC dynamo charging system, cut-in speed is the minimum generator RPM at which generated EMF exceeds battery voltage (~12.6–13 V), closing the cut-out relay points to begin charging.
+    memoryTip: Cut-IN speed = voltage climbs above battery so charging relay cuts IN!
+    improvementArea: Review DC generator cut-out, voltage, and current regulator operation vs alternator diodes.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q43 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q044
+    number: 44
+    module: transmission-electrical
+    topic: Alternator Brush Purpose
+    difficulty: medium
+    question: The purpose of brushes in alternator of automobiles is
+    options:
+      - To collect current from rotor winding
+      - To collect current from stator winding
+      - To convey current from battery to stator
+      - To convey current from battery to rotor
+    correctIndex: 3
+    explanation: Unlike a DC generator where brushes carry heavy output current from rotating commutator bars, an alternator’s small brushes ride smooth slip rings solely to carry low DC excitation current TO the rotating ROTOR field winding.
+    memoryTip: Dynamo brushes = heavy output FROM armature; Alternator brushes = tiny field current TO rotor!
+    improvementArea: Keep alternator rotor (field) vs stator (AC output) roles crystal clear.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q44 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q045
+    number: 45
+    module: transmission-electrical
+    topic: Alternator Induced Current Winding
+    difficulty: easy
+    question: In an alternator current is induced in
+    options:
+      - Rotor winding
+      - Stator winding
+      - Carbon brushes
+      - Slip rings
+    correctIndex: 1
+    explanation: The spinning rotor produces a rotating magnetic field that induces three-phase AC directly in the stationary STATOR windings (which is then rectified to DC by the diode bridge).
+    memoryTip: 'Alternator: ROTOR spins magnet, STATOR makes electricity, DIODES make it DC!'
+    improvementArea: Compare three-phase stator delta vs star connections and 6-diode bridge rectification.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q45 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q046
+    number: 46
+    module: transmission-electrical
+    topic: Starter Motor Field Coil Mounting
+    difficulty: easy
+    question: In starter motor the field coils are wound around
+    options:
+      - Commutator
+      - Pole shoes
+      - Yoke
+      - None of the above
+    correctIndex: 1
+    explanation: Heavy copper-strip field windings inside the starter motor housing (yoke) are wrapped around soft-iron POLE SHOES bolted inside the frame to create powerful magnetic poles.
+    memoryTip: Field coils wrap POLE SHOES inside the yoke; Armature spins with COMMUTATOR!
+    improvementArea: Review DC series-wound starter motor components and high starting-torque physics.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q46 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q047
+    number: 47
+    module: transmission-electrical
+    topic: Headlamp Reflector Geometry
+    difficulty: easy
+    question: The reflector used in automobile head lamp is of
+    options:
+      - Spherical shape
+      - Hemispherical shape
+      - Hyperbolic shape
+      - Parabolic shape
+    correctIndex: 3
+    explanation: When a bulb filament sits at the focal point of a PARABOLIC reflector, all reflected rays emerge parallel to the optical axis as a tight long-range beam.
+    memoryTip: Filament at focus of PARABOLA -> Parallel long-distance beam!
+    improvementArea: Review parabolic vs free-form multi-surface headlamps and fluted lens optics.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q47 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q048
+    number: 48
+    module: transmission-electrical
+    topic: Inert Gas Filling in Headlamp Bulbs
+    difficulty: easy
+    question: The purpose of filling inert gases inside the bulb is
+    options:
+      - to reduce filament temperature
+      - to avoid dazzling effect
+      - to avoid vaporisation of filament
+      - none of the above
+    correctIndex: 2
+    explanation: Filling incandescent/halogen lamps with pressurized inert gas (argon/nitrogen + halogen vapour) suppresses tungsten filament sublimation/evaporation, allowing hotter brighter operation without blackening glass.
+    memoryTip: Inert gas slows tungsten EVAPORATION (vaporisation) so the filament lasts brighter & longer!
+    improvementArea: Compare vacuum, gas-filled, and quartz-halogen regenerative cycle bulbs.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q48 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q049
+    number: 49
+    module: transmission-electrical
+    topic: Metal Halide HID Popular Name
+    difficulty: easy
+    question: Metal halide type HID head lamps are popularly known as
+    options:
+      - Mercury vapour lamp
+      - Xenon lamp
+      - Low pressure sodium lamp
+      - High pressure sodium lamp
+    correctIndex: 1
+    explanation: Automotive High-Intensity Discharge (HID) metal-halide headlamps strike an electric arc inside a quartz capsule pressurized with XENON gas (~85 V AC ballast), hence popularly called Xenon headlamps.
+    memoryTip: Automotive HID = Metal halide arc in XENON gas -> "Xenon headlights"!
+    improvementArea: Review Halogen, Xenon HID, and LED automotive lighting specifications.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q49 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q050
+    number: 50
+    module: transmission-electrical
+    topic: Transfer Case Vehicle Application
+    difficulty: easy
+    question: Transfer case is used in
+    options:
+      - front wheel drive vehicles
+      - rear wheel drive vehicles
+      - four wheel drive vehicles
+      - all of the above
+    correctIndex: 2
+    explanation: Mounted behind the main transmission on 4WD/4x4 vehicles, a transfer case splits drive torque to both front and rear propeller shafts (and often offers High/Low range gearing).
+    memoryTip: 2 axles driven (4WD/AWD) -> TRANSFER CASE splits torque front & rear!
+    improvementArea: Distinguish transfer case (4WD part-time/low-range) from centre differential (full-time AWD).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q50 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q051
+    number: 51
+    module: driving-regulations
+    topic: VIN Full Form
+    difficulty: easy
+    question: VIN stands for
+    options:
+      - Vehicle Information Numerals
+      - Vehicle Identification Numerals
+      - Vehicle Identification Number
+      - Vehicle Index Number
+    correctIndex: 2
+    explanation: VIN stands for Vehicle Identification Number — an internationally standardized 17-character alphanumeric code stamped on chassis/body (ISO 3779 / AIS) uniquely identifying every motor vehicle.
+    memoryTip: VIN = Vehicle Identification Number (17 characters global standard)!
+    improvementArea: Check WMI (first 3 digits), VDS (digits 4–9), and VIS (digits 10–17 including model year).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q51 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q052
+    number: 52
+    module: fluid-mechanics
+    topic: Metric SI Unit of Pressure
+    difficulty: easy
+    question: In metric system pressure is measured in
+    options:
+      - Pascal
+      - PSI
+      - erg
+      - Newton per metre
+    correctIndex: 0
+    explanation: SI (metric) unit of pressure is the Pascal (1 Pa = 1 N/m²). PSI is imperial (lbf/in²), erg is CGS work/energy, and N/m is surface tension/spring stiffness.
+    memoryTip: Metric Pressure = Pascal (1 Pa = 1 N/m²); 1 bar = 10⁵ Pa!
+    improvementArea: 'Practice unit conversions: Pa, kPa, bar, kgf/cm², mmHg, atm, and PSI.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q52 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q053
+    number: 53
+    module: industrial-production
+    topic: Workshop Cutting vs Driving Tools
+    difficulty: easy
+    question: Which of the following is not a cutting tool?
+    options:
+      - Hand file
+      - Drill
+      - Chisel
+      - Screw driver
+    correctIndex: 3
+    explanation: Files, twist drills, and cold chisels remove metal chips by cutting/shearing action, whereas a screwdriver is a tightening/driving hand tool, NOT a cutting tool.
+    memoryTip: File, drill, chisel cut chips; Screwdriver only turns fasteners!
+    improvementArea: Classify hand tools into holding, marking, cutting, striking, and driving groups.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q53 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q054
+    number: 54
+    module: industrial-production
+    topic: Tube Flaring Process
+    difficulty: easy
+    question: Flaring operation is usually done on
+    options:
+      - Metal tube
+      - Metal channel
+      - Rubber hoses
+      - Flat plates
+    correctIndex: 0
+    explanation: Flaring expands the end of ductile copper, bundy-weld steel, or aluminium brake/fuel metal tubing into a 37° or 45° cone (single/double flare) to form a high-pressure leak-proof union joint.
+    memoryTip: Brake/fuel lines = METAL TUBES get flared cones for union nuts!
+    improvementArea: Compare flaring, swaging, beading, and brazing on automotive fluid lines.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q54 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q055
+    number: 55
+    module: industrial-production
+    topic: Bench Vice Classification
+    difficulty: easy
+    question: Bench vice is a
+    options:
+      - Holding tool
+      - Filing tool
+      - Marking tool
+      - None of the above
+    correctIndex: 0
+    explanation: A bench vice rigidly clamps workpieces between fixed and movable serrated jaws during sawing, filing, chipping, or threading — classifying it as a workshop work-holding tool.
+    memoryTip: Vice = holds work steady = HOLDING device!
+    improvementArea: 'Revise types of vices: bench, pipe, pin, leg, hand, and machine vices.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q55 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q056
+    number: 56
+    module: strength-of-materials
+    topic: SI Unit of Acceleration
+    difficulty: easy
+    question: The unit of acceleration is
+    options:
+      - m/s
+      - m²/s
+      - m·s
+      - m/s²
+    correctIndex: 3
+    explanation: 'Acceleration is rate of change of velocity per unit time: (m/s) / s = m/s². Note m/s is velocity and m²/s is kinematic viscosity.'
+    memoryTip: Velocity = m/s; Acceleration = m/s²; Kinematic viscosity = m²/s!
+    improvementArea: Keep kinematic units distinct across mechanics and fluid mechanics.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q56 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q057
+    number: 57
+    module: strength-of-materials
+    topic: Youngs Modulus Formula
+    difficulty: easy
+    question: Young's modulus is
+    options:
+      - Shear stress/Shear strain
+      - Volumetric strain/Volumetric stress
+      - Tensile stress/Tensile strain
+      - Shear strain/Shear stress
+    correctIndex: 2
+    explanation: Within the elastic limit, Young’s Modulus (E) = Normal (Tensile or Compressive) Stress / Longitudinal Strain. Shear stress/shear strain defines Modulus of Rigidity (G).
+    memoryTip: E (Young’s) = Normal Stress / Normal Strain; G = Shear; K = Bulk!
+    improvementArea: Keep E, G, K, and Poisson’s ratio ν definitions and relations memorized.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q57 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q058
+    number: 58
+    module: machine-elements-boilers
+    topic: Coefficient of Friction Ratio
+    difficulty: easy
+    question: Co-efficient of friction is equal to
+    options:
+      - Sine angle of friction
+      - Limiting friction/Normal reaction
+      - Normal reaction/Limiting friction
+      - None of the above
+    correctIndex: 1
+    explanation: By Coulomb’s law of dry friction, coefficient of static friction μ = F_max / N = Limiting Friction / Normal Reaction (= tan φ, where φ is angle of friction, NOT sin φ).
+    memoryTip: μ = F / N = Limiting Friction / Normal Reaction = tan φ!
+    improvementArea: Review angle of friction vs angle of repose (= tan⁻¹ μ).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q58 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q059
+    number: 59
+    module: transmission-electrical
+    topic: Megger Measurement Purpose
+    difficulty: easy
+    question: Megger is an instrument used to measure
+    options:
+      - resistance
+      - voltage
+      - current
+      - temperature
+    correctIndex: 0
+    explanation: A Megger (mega-ohmmeter) applies high DC test voltage (500–1000 V) from a hand-cranked/electronic generator to measure very high insulation RESISTANCE (mega-ohms) of windings and cables.
+    memoryTip: MEG-ger = MEGA-OHMs = high insulation RESISTANCE!
+    improvementArea: Distinguish multimeter, clamp meter, growler (armature short test), and megger.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q59 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q060
+    number: 60
+    module: machine-elements-boilers
+    topic: Scissors Lever Order Class
+    difficulty: easy
+    question: Scissors is an example of
+    options:
+      - First order lever
+      - Second order lever
+      - Third order lever
+      - Curved lever
+    correctIndex: 0
+    explanation: In a pair of scissors, the central pivot (Fulcrum F) sits between the Effort (handles E) and Load (blades cutting paper L), matching Effort–Fulcrum–Load -> First-order lever.
+    memoryTip: 'Remember "FLE 1-2-3" (middle item!): Class 1 = Fulcrum middle (Scissors/Crowbar); Class 2 = Load middle (Wheelbarrow); Class 3 = Effort middle (Tweezers/Tongs).'
+    improvementArea: Practice identifying Class 1, 2, 3 levers in workshop tools and vehicle pedals.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q60 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q061
+    number: 61
+    module: strength-of-materials
+    topic: Factor of Safety Formula
+    difficulty: easy
+    question: Factor of safety is equal to
+    options:
+      - Ultimate stress/cross section area
+      - Ultimate load/cross section area
+      - Stress/Strain
+      - Ultimate stress/working stress
+    correctIndex: 3
+    explanation: Factor of Safety (FoS) = Ultimate (or Yield) Stress / Permissible Working Stress, always > 1 to guarantee safe load capacity.
+    memoryTip: FoS = Strength (Ultimate or Yield) / Working Stress (> 1 always)!
+    improvementArea: Note ductile materials base FoS on Yield stress while brittle materials use Ultimate stress.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q61 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q062
+    number: 62
+    module: thermal-engineering
+    topic: Specific Heat Capacity Definition
+    difficulty: easy
+    question: The quantity of heat required to raise the temperature of unit mass of substance through 1°C is called
+    options:
+      - Latent heat
+      - Fahrenheit heat
+      - Specific heat
+      - None of the above
+    correctIndex: 2
+    explanation: Specific heat capacity c (J/kg·K or kJ/kg·K) is the heat needed to warm 1 kg (unit mass) by 1 °C or 1 K without a phase change (Q = m·c·ΔT).
+    memoryTip: Temperature rise of unit mass by 1° = SPECIFIC heat; Phase change at constant T = LATENT heat!
+    improvementArea: Compare Sensible heat (c_p, c_v) vs Latent heat in thermodynamics problems.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q62 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q063
+    number: 63
+    module: engine-systems
+    topic: Turbocharger Wastegate Purpose
+    difficulty: easy
+    question: The function of waste gate in turbo charger is to
+    options:
+      - limit boost pressure
+      - increase boost pressure
+      - to cool the air
+      - reduce emission
+    correctIndex: 0
+    explanation: A wastegate bypasses excess exhaust gas around the turbocharger turbine wheel once intake manifold boost reaches its calibrated set pressure, preventing engine over-boost and knock.
+    memoryTip: Wastegate = Boost LIMITER valve (vents extra exhaust away from turbine)!
+    improvementArea: Compare turbocharger wastegate (exhaust side) vs blow-off/dump valve (compressor intake side).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q63 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q064
+    number: 64
+    module: engine-systems
+    topic: Wastegate Assembly Components
+    difficulty: medium
+    question: Which of the following is not a part of waste gate assembly?
+    options:
+      - Diaphragm
+      - Diaphragm spring
+      - Valve
+      - Turbine
+    correctIndex: 3
+    explanation: A wastegate actuator uses a boost-sensing diaphragm, return spring, pushrod, and bypass valve/flapper; the Turbine is the turbocharger rotor assembly itself, NOT part of the wastegate actuator.
+    memoryTip: Wastegate = Diaphragm + Spring + Bypass Valve (Turbine is the main rotor alongside it!).
+    improvementArea: Review wastegate and VGT (variable geometry turbocharger) actuator layouts.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q64 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q065
+    number: 65
+    module: engine-systems
+    topic: Morse Test Engine Applicability
+    difficulty: easy
+    question: Morse test is not applicable to
+    options:
+      - Four stroke multi cylinder engine
+      - Multi cylinder petrol engine
+      - Multi cylinder diesel engine
+      - Four stroke single cylinder engine
+    correctIndex: 3
+    explanation: The Morse test determines Indicated Power of a MULTI-cylinder engine by cutting out one cylinder at a time and reading Brake Power drop at constant speed — impossible on a single-cylinder engine (engine stops!).
+    memoryTip: Morse test shorts out cylinders one by one -> impossible on a SINGLE-cylinder engine!
+    improvementArea: Compare Willans line (diesel single/multi), Morse test (multi-cyl IP), and Motoring test.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q65 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q066
+    number: 66
+    module: engine-systems
+    topic: Prony Brake Measurement Quantity
+    difficulty: easy
+    question: Prony brake is used to measure
+    options:
+      - IP
+      - BP
+      - FP
+      - none of the above
+    correctIndex: 1
+    explanation: A Prony brake is a mechanical friction absorption dynamometer bolted onto the engine output flywheel/pulley to measure BRAKE POWER (BP = 2πNT / 60).
+    memoryTip: Dynamometers (Prony, rope, hydraulic, eddy-current) measure shaft output = BRAKE Power (BP)!
+    improvementArea: Classify IP, BP, and FP measurement methods cleanly.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q66 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q067
+    number: 67
+    module: thermal-engineering
+    topic: Chemical Name of Refrigerant R-134a
+    difficulty: hard
+    question: The chemical name of R-134a is
+    options:
+      - Dichloro difluoro methane
+      - Tetrafluoro methane
+      - Chloro fluoro methane
+      - Carbon tetra fluoride
+    correctIndex: null
+    isDeleted: true
+    explanation: DELETED in Official Final Key (fky-175-16.pdf, Alpha A). R-134a (HFC-134a, CF₃CH₂F) is 1,1,1,2-tetrafluoroETHANE — all four options listed METHANE derivatives (Option A is R-12, Option B/D is R-14), so PSC deleted the question.
+    memoryTip: R-134a = 1,1,1,2-tetrafluoroETHANE (ethane, NOT methane! R-12 = dichlorodifluoromethane).
+    improvementArea: 'Learn ASHRAE refrigerant numbering rule: R-(C−1)(H+1)(F) — 134a => C=2 (ethane), H=2, F=4!'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q67 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: Marked "X" (Deleted) in Official Final Key fky-175-16.pdf because R-134a is tetrafluoroETHANE, which was absent from all options.
+  - id: psc175-2016-q068
+    number: 68
+    module: chassis-brakes
+    topic: ABS Tone Ring Application
+    difficulty: easy
+    question: The toner ring (tone ring) is used in
+    options:
+      - Torque converter
+      - Lubrication system
+      - ABS
+      - Air conditioning system
+    correctIndex: 2
+    explanation: A toothed wheel speed sensor reluctor ring — called a tone ring / exciter ring — rotates with each wheel hub/axle so an inductive or Hall-effect ABS sensor tracks wheel deceleration and lockup.
+    memoryTip: Toothed ring + hub magnetic pickup = ABS wheel speed signal!
+    improvementArea: 'Review ABS components: wheel speed sensors, tone rings, ECU, and hydraulic modulator valves.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q68 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q069
+    number: 69
+    module: engine-systems
+    topic: Stress in Valve Tappet During Opening
+    difficulty: easy
+    question: The type of stresses mainly developed in tappet during valve opening is
+    options:
+      - Tensile stress
+      - Compressive stress
+      - Shear stress
+      - Torsional stress
+    correctIndex: 1
+    explanation: When the cam lobe pushes against the tappet/lifter to compress the valve spring and unseat the valve against cylinder pressure, the tappet/pushrod acts as an axially compressed column under COMPRESSIVE stress.
+    memoryTip: Cam PUSHES tappet -> Pushrod/Tappet undergoes COMPRESSION!
+    improvementArea: 'Identify primary stresses in engine parts: connecting rod (compression/buckling), pushrod/tappet (compression), crankpin (bending + torsion).'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q69 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q070
+    number: 70
+    module: transmission-electrical
+    topic: Full-Floating Rear Axle Load Distribution
+    difficulty: medium
+    question: In full floating type rear axle driving torque is carried by
+    options:
+      - Axle shaft
+      - Axle casing
+      - Bearing
+      - Bearing and axle casing
+    correctIndex: 0
+    explanation: In a full-floating rear axle (heavy trucks/buses), two outer bearings mounted on the axle housing support 100% of vehicle weight & cornering bending loads, leaving the AXLE SHAFT to transmit ONLY pure torsional driving torque.
+    memoryTip: Full-floating = Housing & Bearings take ALL weight; Axle shaft carries ONLY driving TORQUE!
+    improvementArea: Compare Semi-floating (weight+bending+torque), Three-quarter floating, and Full-floating axles.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q70 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q071
+    number: 71
+    module: engine-systems
+    topic: Thermosyphon Cooling Principle
+    difficulty: easy
+    question: Thermosyphon cooling system works due to
+    options:
+      - Pump force
+      - Humidity difference of system
+      - Difference in density of coolant
+      - None of the above
+    correctIndex: 2
+    explanation: Without a water pump, hot coolant around cylinders becomes lighter (lower density) and rises naturally into the radiator top tank, while cooled denser water sinks back down to the engine jackets.
+    memoryTip: Thermo-SYPHON = Heat buoyancy (hot coolant less DENSE rises, cold denser sinks)!
+    improvementArea: Contrast pump-assisted pressurized cooling vs natural-circulation thermosyphon cooling.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q71 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q072
+    number: 72
+    module: engine-systems
+    topic: Wankel Rotary Engine Operating Cycle
+    difficulty: easy
+    question: Wankel engine operates upon
+    options:
+      - Brayton cycle
+      - Diesel cycle
+      - Otto cycle
+      - Atkinson cycle
+    correctIndex: 2
+    explanation: Felix Wankel’s triangular-rotor spark-ignition rotary engine runs a four-phase Intake–Compression–Combustion–Exhaust sequence thermodynamically equivalent to the 4-stroke OTTO cycle.
+    memoryTip: Wankel = Spark-ignition rotary -> runs on the OTTO cycle!
+    improvementArea: Remember 1 rotor turn = 3 power pulses (output eccentric shaft turns 3× rotor RPM).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q72 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q073
+    number: 73
+    module: engine-systems
+    topic: Firing Order Phase Deduction (1-3-4-2)
+    difficulty: medium
+    question: Firing order of a four stroke four cylinder in line engine is 1-3-4-2. If second cylinder is in compression stroke, what process is progressing in first cylinder?
+    options:
+      - Suction
+      - Compression
+      - Power
+      - Exhaust
+    correctIndex: 0
+    explanation: With firing sequence 1 → 3 → 4 → 2 → (1), each cylinder lags the previous by 180° (1 stroke). If Cyl 2 is in Compression (about to fire next), Cyl 4 is Power, Cyl 3 is Exhaust, and Cyl 1 (which fires right AFTER Cyl 2) is currently in SUCTION.
+    memoryTip: 'Walk backward along firing order 1-3-4-2: Comp (#2) -> Power (#4) -> Exhaust (#3) -> Suction (#1)!'
+    improvementArea: Practice stroke-table deduction problems for 4-cyl (1-3-4-2, 1-2-4-3) and 6-cyl (1-5-3-6-2-4) firing orders.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q73 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q074
+    number: 74
+    module: transmission-electrical
+    topic: Lead-Acid Battery Electrolyte
+    difficulty: easy
+    question: The electrolyte used in lead acid battery is
+    options:
+      - PbO₂
+      - PbO
+      - PbSO₄
+      - H₂SO₄
+    correctIndex: 3
+    explanation: 'Lead-acid storage batteries use dilute sulphuric acid (H₂SO₄ + distilled water). Note: PbO₂ is the positive plate active material, Pb is negative sponge lead, and PbSO₄ forms during discharge.'
+    memoryTip: Battery acid = H₂SO₄ (~35% acid + 65% water by weight at ~1.28 SG)!
+    improvementArea: Memorize plate materials (+ PbO₂ brown, − Pb grey) and discharge product (PbSO₄).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q74 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q075
+    number: 75
+    module: chassis-brakes
+    topic: Tyre Slip Angle Definition
+    difficulty: medium
+    question: The angle through which the wheel has to turn to sustain the side force is called
+    options:
+      - Camber angle
+      - Slip angle
+      - Rake angle
+      - None of the above
+    correctIndex: 1
+    explanation: Cornering side force deforms the tyre tread/carcass so the vehicle’s actual path diverges from the wheel’s pointing plane by the SLIP ANGLE (typically 2°–8° during cornering).
+    memoryTip: Side force bends tread so path lags wheel plane = SLIP ANGLE!
+    improvementArea: Revise cornering force vs slip angle, self-aligning torque, camber, caster, and kingpin inclination.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q75 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q076
+    number: 76
+    module: chassis-brakes
+    topic: Break-Away Capsule Safety Device
+    difficulty: medium
+    question: Break away capsule is a safety device associated with
+    options:
+      - Brake
+      - Airbag
+      - Engine
+      - Steering column
+    correctIndex: 3
+    explanation: In an energy-absorbing collapsible steering column, calibrated break-away capsules (shear pins/brackets) hold the column rigid normally, then fracture during frontal crash impact so the steering shaft telescopes safely away from the driver.
+    memoryTip: Crash impact shears BREAK-AWAY CAPSULES -> Collapsible STEERING COLUMN drops safely!
+    improvementArea: 'Review passive safety systems: collapsible steering columns, seatbelts, pretensioners, airbags, ABS/ESC.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q76 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q077
+    number: 77
+    module: chassis-brakes
+    topic: Typical Kingpin Inclination Angle
+    difficulty: easy
+    question: The king pin inclination is usually
+    options:
+      - 2°
+      - 15°
+      - 4°
+      - 8°
+    correctIndex: 3
+    explanation: In standard steering geometry textbooks (and Kerala PSC key fky-175-16.pdf), Kingpin Inclination (KPI / SAI) typically lies in the 4°–8° range, with 8° (7°–8°) cited directly as the standard nominal value.
+    memoryTip: KPI (Steering Axis Inclination) ≈ 7°–8° (combines with camber for smaller scrub radius & self-centring!).
+    improvementArea: 'Memorize typical wheel alignment specs: Camber (0–2°), Caster (2–4°), KPI (~7–8°), Toe-in (2–4 mm).'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q77 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q078
+    number: 78
+    module: transmission-electrical
+    topic: Conductors vs Insulators
+    difficulty: easy
+    question: Which of the following is not an insulator?
+    options:
+      - Mica
+      - Silver
+      - Rubber
+      - Porcelain
+    correctIndex: 1
+    explanation: Silver is the most electrically conductive metal known (even better than copper!), whereas mica, rubber, and porcelain are electrical insulators.
+    memoryTip: 'Silver = #1 best metal conductor; Mica/Rubber/Porcelain = Insulators!'
+    improvementArea: 'Rank top electrical conductors: Silver > Copper > Gold > Aluminium.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q78 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q079
+    number: 79
+    module: transmission-electrical
+    topic: Delco Eye Battery Indicator
+    difficulty: easy
+    question: Delco eye is associated with
+    options:
+      - Battery
+      - Shock absorber
+      - Leaf spring
+      - Navigation system
+    correctIndex: 0
+    explanation: GM’s "Delco Freedom Eye" (now standard "magic eye" charge indicator) is a built-in optical hydrometer ball in a maintenance-free battery top cover that glows green when charged and dark when needing charge.
+    memoryTip: Delco Magic Eye = tiny green floating ball hydrometer built right into the BATTERY lid!
+    improvementArea: 'Identify battery testing tools: Hydrometer, Magic Eye, High-rate discharge cell tester.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q79 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q080
+    number: 80
+    module: chassis-brakes
+    topic: Vehicle Total Distance Instrument
+    difficulty: easy
+    question: The total distance covered by vehicles is recorded in
+    options:
+      - Speedometer
+      - Tachometer
+      - Odometer
+      - None of the above
+    correctIndex: 2
+    explanation: An ODOMETER integrates axle/wheel turns to log cumulative distance (km/miles); Speedometer shows instantaneous speed, and Tachometer shows engine RPM.
+    memoryTip: Odometer = Distance (km); Speedometer = km/h; Tachometer = Engine RPM!
+    improvementArea: Keep dashboard cluster gauges and sensor drives (mechanical cable vs Hall-effect VSS) clear.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q80 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q081
+    number: 81
+    module: general-knowledge
+    topic: Sree Narayana Guru No-Caste Proclamation Year
+    difficulty: medium
+    question: In which year did Sree Narayana Guru emphatically declare that he did not hold any affinity or allegiance to any religion, caste or creed?
+    options:
+      - '1915'
+      - '1916'
+      - '1917'
+      - '1918'
+    correctIndex: 1
+    explanation: In May 1916 (Prabuddhakeralam statement / "Naam Jathiyum Mathavum Illa" proclamation), Sree Narayana Guru publicly declared that he did not belong to any particular caste or religion.
+    memoryTip: 'Remember Guru’s key dates: 1888 Aruvippuram; 1903 SNDP; 1916 "No caste/religion" declaration!'
+    improvementArea: Revise Kerala Renaissance timeline dates (1888, 1903, 1916, 1924 Vaikom, 1936 Temple Entry).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q81 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q082
+    number: 82
+    module: general-knowledge
+    topic: Indian Monsoon & Winter Climate Barrier
+    difficulty: easy
+    question: The _____ act as a barrier against the cold winds blowing from Central Asia and prevent them from reaching India.
+    options:
+      - Himalayas
+      - Prairies
+      - Bay of Bengal
+      - Andes
+    correctIndex: 0
+    explanation: The high Himalayan mountain range blocks freezing Siberian/Central Asian continental winds in winter and forces moisture-laden SW monsoon winds to rise and bring rain across India.
+    memoryTip: Northern wall protecting India from Central Asian winter winds = HIMALAYAS!
+    improvementArea: Review Indian physical geography mountain barriers and monsoon mechanisms.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q82 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q083
+    number: 83
+    module: general-knowledge
+    topic: 2nd International Yoga Day Date
+    difficulty: easy
+    question: The Prime Minister of India launched the IInd International Yoga Day celebrations in Chandigarh on
+    options:
+      - June 19, 2016
+      - June 23, 2016
+      - June 25, 2016
+      - June 21, 2016
+    correctIndex: 3
+    explanation: International Day of Yoga is observed globally every year on June 21 (Summer Solstice); the 2nd edition was led by PM Narendra Modi in Chandigarh on June 21, 2016.
+    memoryTip: International Yoga Day is ALWAYS June 21 (longest day of the year in Northern Hemisphere)!
+    improvementArea: Keep UN international days and recurring June/July national observances memorized.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q83 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q084
+    number: 84
+    module: general-knowledge
+    topic: Hindustan Republican Association Founder
+    difficulty: medium
+    question: The revolutionary organisation Hindustan Democratic Federation, actively involved in the Kakori case, was founded by
+    options:
+      - Barindra Kumar Ghosh
+      - Madanlal Dhingra
+      - Sachindra Sanyal
+      - Lala Hardayal
+    correctIndex: 2
+    explanation: Sachindra Nath Sanyal (with Ram Prasad Bismil and Jogesh Chandra Chatterjee) founded the Hindustan Republican Association (HRA, termed "Hindustan Democratic Federation" in this PSC paper) in Kanpur in 1924, which executed the 1925 Kakori train action.
+    memoryTip: Kakori / HRA (1924) -> Sachindra Sanyal (wrote Bandi Jeevan) & Ram Prasad Bismil!
+    improvementArea: 'Revise revolutionary organisations: Anushilan Samiti, Abhinav Bharat, Ghadar, HRA/HSRA.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q84 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q085
+    number: 85
+    module: general-knowledge
+    topic: 2016 US Presidential Election Nominee
+    difficulty: easy
+    question: The Republican presidential nominee of the 2016 election in the United States of America
+    options:
+      - Mark Burns
+      - Hillary Clinton
+      - Mike Pence
+      - Donald Trump
+    correctIndex: 3
+    explanation: Donald Trump won the 2016 Republican Party nomination (with Mike Pence as VP running mate) and defeated Democratic nominee Hillary Clinton.
+    memoryTip: '2016 US Election: Republican = Donald Trump; Democrat = Hillary Clinton.'
+    improvementArea: Track key contemporary national/international events when practicing archived 2016 PSC GK sections.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q85 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q086
+    number: 86
+    module: general-knowledge
+    topic: Ayyankali Uroottambalam School Admission
+    difficulty: easy
+    question: Mahatma Ayyankali took a lower caste girl to get admission in a school at Uroottambalam. What was her name?
+    options:
+      - Sujatha
+      - Panchami
+      - Kannaki
+      - Chirutha
+    correctIndex: 1
+    explanation: Mahatma Ayyankali escorted young Pulaya girl Panchami to the government primary school at Ooruttambalam (Uroottambalam, Thiruvananthapuram) in 1910/1914, sparking historic educational rights agitation and the 90-day agricultural strike.
+    memoryTip: Ooruttambalam school girl + Ayyankali = PANCHAMI!
+    improvementArea: 'Review Ayyankali’s milestones: Villuvandi (1893), SJPS (1907), Ooruttambalam/Panchami, Kallumala (1915).'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q86 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q087
+    number: 87
+    module: general-knowledge
+    topic: World Tea Producer & Exporter Question
+    difficulty: medium
+    question: _____ is the largest producer and exporter of tea in the world.
+    options:
+      - U.S.A.
+      - Brazil
+      - India
+      - China
+    correctIndex: null
+    isDeleted: true
+    explanation: DELETED in Official Final Key (fky-175-16.pdf, Alpha A). Because China is the largest PRODUCER of tea while Kenya/Sri Lanka/China often led different annual EXPORT metrics (volume vs value), combining "largest producer AND exporter" made the question ambiguous.
+    memoryTip: 'Tea trivia split: Largest producer = CHINA; Leading exporter by volume in many years = KENYA/CHINA/SRI LANKA.'
+    improvementArea: Separate top "producer" vs top "exporter" agricultural rankings in geography.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q87 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: Marked "X" (Deleted) in Official Final Key fky-175-16.pdf due to mismatch between largest tea producer (China) and exporter rankings.
+  - id: psc175-2016-q088
+    number: 88
+    module: general-knowledge
+    topic: Black Pagoda Monument Identification
+    difficulty: easy
+    question: Which is known as the 'Black Pagoda'?
+    options:
+      - Sun Temple of Konark
+      - Lingaraj Temple, Bhuvaneshwar
+      - Sree Padmanabha Temple
+      - Raja Rajeshwara Temple
+    correctIndex: 0
+    explanation: The 13th-century Sun Temple at Konark (Odisha), built by King Narasimhadeva I, was nicknamed the "Black Pagoda" by European sailors due to its dark stone tower visible from the Bay of Bengal (Jagannath Puri was "White Pagoda").
+    memoryTip: Black Pagoda = KONARK Sun Temple (Odisha); White Pagoda = Puri Jagannath!
+    improvementArea: Memorize UNESCO World Heritage monuments of India and their traditional sobriquets.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q88 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q089
+    number: 89
+    module: general-knowledge
+    topic: President of Turkey (2016 Context)
+    difficulty: easy
+    question: Name the President of Turkey
+    options:
+      - Burak Ackapar
+      - Recep Tayyip Erdogan
+      - Binali Yildirim
+      - General Bekir Ercan Van
+    correctIndex: 1
+    explanation: Recep Tayyip Erdoğan has served as President of Turkey since August 2014 (Binali Yildirim served as Prime Minister in 2016).
+    memoryTip: President of Turkey = Recep Tayyip Erdoğan.
+    improvementArea: Keep track of heads of state frequently asked in PSC international GK sections.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q89 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q090
+    number: 90
+    module: general-knowledge
+    topic: Antharjana Samajam Leadership
+    difficulty: medium
+    question: The leader of 'Antharjana Samajam' organised under the patronage of V.T. Bhattatirippad
+    options:
+      - Lekshmikutty Antharjanam
+      - Koikkal Narayaniamma
+      - Lekshmibai Thampuratty
+      - Parvathy Nenminimangalam
+    correctIndex: 3
+    explanation: Parvathy Nenminimangalam spearheaded the Yogashema Sabha Antharjana Samajam women’s wing alongside V. T. Bhattathiripad and Arya Pallam, leading widow remarriage and the historic marakkuda (veil/umbrella) boycott among Namboothiri women.
+    memoryTip: V.T. Bhattathiripad + Antharjana Samajam leader = PARVATHY NENMINIMANGALAM (with Arya Pallam)!
+    improvementArea: 'Review women pioneers of Kerala Renaissance: Parvathy Nenminimangalam, Arya Pallam, Lalitha Prabhu, Akkamma Cherian.'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q90 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q091
+    number: 91
+    module: general-knowledge
+    topic: Surya Sen & Chittagong Armoury Raid
+    difficulty: easy
+    question: The great revolutionary Surya Sen was famous for
+    options:
+      - Lahore conspiracy case
+      - Demand for complete independence
+      - Chittagong Armed Raid
+      - Movement against Jallianwala Bagh
+    correctIndex: 2
+    explanation: '"Masterda" Surya Sen led the Indian Republican Army in the daring Chittagong Armoury Raid on April 18, 1930 in Bengal.'
+    memoryTip: Masterda Surya Sen (1930) = CHITTAGONG Armed Raid! (Bhagat Singh/Saunders = Lahore Conspiracy).
+    improvementArea: Match revolutionary leaders (Surya Sen, Bhagat Singh, Chandrashekhar Azad, Udham Singh) with their events.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q91 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q092
+    number: 92
+    module: general-knowledge
+    topic: First Bank Nationalisation Year in India
+    difficulty: easy
+    question: Banks of India were nationalised for the first time in the year
+    options:
+      - '1969'
+      - '1968'
+      - '1967'
+      - '1966'
+    correctIndex: 0
+    explanation: Fourteen major Indian commercial banks with deposits ≥ ₹50 crore were nationalised on July 19, 1969 (followed by 6 more in 1980).
+    memoryTip: 1st nationalisation = 14 banks in 1969; 2nd = 6 banks in 1980!
+    improvementArea: 'Revise Indian banking milestones: RBI (1935), SBI (1955), Bank Nationalisation (1969 & 1980).'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q92 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q093
+    number: 93
+    module: general-knowledge
+    topic: Historical Tradition in Puranas
+    difficulty: hard
+    question: Name the Purana which contains the most systematic record of ancient Indian historical tradition
+    options:
+      - Skanda Purana
+      - Markandeya Purana
+      - Agni Purana
+      - Vishnu Purana
+    correctIndex: 2
+    explanation: Per Kerala PSC Final Answer Key (fky-175-16.pdf, Alpha A), Option C (Agni Purana) is marked official. However, standard historians (V. A. Smith, F. E. Pargiter) highlight Matsya, Vayu, and Vishnu Puranas for systematic royal/dynastic historical genealogies (while Agni Purana is an encyclopedic compilation).
+    memoryTip: 'For PSC 175/2016 key recall: Agni Purana (fky-175-16.pdf), while mainstream history notes Vishnu/Matsya/Vayu for dynastic lists!'
+    improvementArea: Always verify PSC static GK answers against official final keys while understanding standard textbook nuances.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q93 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: Official Final Key (fky-175-16.pdf) marked Option C (Agni Purana). Mainstream historiography (V. A. Smith / F. E. Pargiter) generally cites Vishnu, Vayu, and Matsya Puranas for systematic dynastic genealogies. Preserved as Option C for scoring against official PSC key.
+  - id: psc175-2016-q094
+    number: 94
+    module: general-knowledge
+    topic: Economic Drain Theory Exponent
+    difficulty: easy
+    question: Who first expounded the theory of 'Economic Drain' of India during the British rule?
+    options:
+      - Dadabhai Naoroji
+      - Shyamji Krishna Varma
+      - Abul Kalam Azad
+      - Bala Gangadhar Tilak
+    correctIndex: 0
+    explanation: Dadabhai Naoroji ("Grand Old Man of India") formulated the Economic Drain of Wealth theory in his 1867 paper and landmark book *Poverty and Un-British Rule in India* (1901).
+    memoryTip: Drain of Wealth = Dadabhai Naoroji (also 1st Indian MP in Britain)!
+    improvementArea: Review moderate-era economic critiques (Naoroji, R.C. Dutt, M.G. Ranade).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q94 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q095
+    number: 95
+    module: general-knowledge
+    topic: First Woman Prime Minister of UK
+    difficulty: easy
+    question: The first woman Prime Minister of Great Britain
+    options:
+      - Margaret Alva
+      - Theresa May
+      - Marisol Touraine
+      - None of the above
+    correctIndex: 3
+    explanation: Margaret Thatcher (1979–1990) was Great Britain’s first woman Prime Minister. Theresa May (option B) was the SECOND woman PM (2016–2019); since Thatcher is absent, Option D ("None of the above") is correct!
+    memoryTip: 'TRAP CHECK: Margaret THATCHER (1979) ≠ Margaret ALVA (Option A)! Theresa May was #2 -> None of the above!'
+    improvementArea: Read similar-sounding names carefully — Margaret Alva was a decoy for Margaret Thatcher.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q95 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q096
+    number: 96
+    module: general-knowledge
+    topic: Dr Palpu Treatment of Tiyas Author
+    difficulty: easy
+    question: Name the author of 'Treatment of Tiyas' in Travancore
+    options:
+      - K. Ayyappan
+      - Dr. Palpu
+      - K. Kelappan
+      - Changanacheri Parameswaran Pillai
+    correctIndex: 1
+    explanation: In 1896 Dr. Padmanabhan Palpu authored *Treatment of Tiyas in Travancore* (and submitted the Ezhava Memorial signed by 13,176 people) exposing caste exclusion from Travancore government service.
+    memoryTip: Ezhava Memorial & "Treatment of Tiyas in Travancore" = Dr. PALPU!
+    improvementArea: Distinguish Malayali Memorial (1891, G.P. Pillai) vs Ezhava Memorial (1896, Dr. Palpu).
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q96 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q097
+    number: 97
+    module: general-knowledge
+    topic: Copa America Centenario 2016 Winner
+    difficulty: easy
+    question: The country that won the Copa America football tournament, 2016
+    options:
+      - Argentina
+      - Brazil
+      - Chile
+      - Mexico
+    correctIndex: 2
+    explanation: Chile defeated Argentina 4–2 on penalties (after 0–0 extra time) on June 26, 2016 in New Jersey to retain the Copa América Centenario title.
+    memoryTip: 2016 Copa América Centenario (100th yr) = CHILE beat Argentina on penalties!
+    improvementArea: Review major sports winners and hosts when solving archived PSC current-affairs sets.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q97 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q098
+    number: 98
+    module: general-knowledge
+    topic: Kanpur Bolshevik Conspiracy Case (1924)
+    difficulty: medium
+    question: During the freedom struggle Kanpur conspiracy case was against
+    options:
+      - Communist movement
+      - Ghaddar movement
+      - HSRA
+      - INA
+    correctIndex: 0
+    explanation: The Kanpur Bolshevik Conspiracy Case (1924) targeted early Indian Communist leaders including M. N. Roy, S. A. Dange, Muzaffar Ahmed, Shaukat Usmani, and Nalini Gupta (later followed by Meerut Conspiracy Case, 1929).
+    memoryTip: Kanpur (1924) & Meerut (1929) Conspiracy Cases = against COMMUNIST leaders!
+    improvementArea: Compare Alipore (1908), Lahore (1915/1929), Kakori (1925), Kanpur (1924), and Meerut (1929) cases.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q98 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q099
+    number: 99
+    module: general-knowledge
+    topic: Original Name of Vagbhatananda
+    difficulty: easy
+    question: The real name of Vagbhatananda is
+    options:
+      - Kunjiraman
+      - Kunjanandan
+      - Kunju Pillai
+      - Kunjikkannan
+    correctIndex: 3
+    explanation: Swami Vagbhatananda (V. K. Kunjikkannan Gurukkal, born 1885 at Patyam, Kannur), founder of Atmavidya Sangham, had the given name Kunjikkannan.
+    memoryTip: Vagbhatananda = V.K. KUNJIKKANNAN (Atmavidya Sangham, "Unarthupattu")!
+    improvementArea: 'Revise original/given names of Kerala social reformers: Kunjan Pillai (Chattampi), Nanu (Narayana Guru), Kunjikkannan (Vagbhatananda).'
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q99 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: psc175-2016-q100
+    number: 100
+    module: general-knowledge
+    topic: Capital City of Peru
+    difficulty: easy
+    question: Which is the capital of Peru?
+    options:
+      - Santiago
+      - Lima
+      - La Paz
+      - Havana
+    correctIndex: 1
+    explanation: Lima is the capital and largest city of Peru (Santiago = Chile, La Paz = Bolivia administrative capital, Havana = Cuba).
+    memoryTip: Peru -> Lima; Chile -> Santiago; Bolivia -> La Paz/Sucre; Cuba -> Havana.
+    improvementArea: Refresh world capitals, currencies, and South American geography pairs.
+    source:
+      siteName: Kerala PSC Official (175/2016 + Final Key)
+      url: https://www.keralapsc.gov.in/sites/default/files/2018-08/175-2016.pdf
+      reference: Kerala PSC Official Paper 175/2016 (23.12.2016) Q100 & Final Key fky-175-16.pdf (Alpha A)
+      verifiedAt: '2026-12-08'
+      status: verified

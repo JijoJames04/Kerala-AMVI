@@ -1,0 +1,296 @@
+# Entri Practice Set — Kerala PSC AMVI Mock Test 2026 (13 Questions)
+# Cross-verified against MV Act 2019 Amendment & CMVR norms
+
+slug: entri-amvi-mock-2026
+title: Entri — Kerala PSC AMVI Mock Test 2026 (Model Set)
+subtitle: Current-Pattern AMVI Model Questions (13 Qs) · CRDI, HEV, MV Act 2019 & BS-VI Norms · Attributed to Entri
+paperType: practice-bank
+categoryNo: Site Mock · Entri 2026
+totalQuestions: 13
+totalMarks: 13
+durationSeconds: 720
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 13
+sourceCollectionNote: Compiled from Entri AMVI Mock Test 2026 model questions & solutions, cross-checked against Motor Vehicles Act (2019 Amendment) and automotive textbooks.
+officialLinks:
+  - label: Entri — Kerala PSC AMVI Mock Test 2026
+    url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+    fileNote: 13 model MCQs with explanations
+lastVerified: '2026-12-08'
+order: 6
+questions:
+  - id: entri26-q001
+    number: 1
+    module: modern-tech-emissions
+    topic: CRDI High-Pressure Fuel Injection
+    difficulty: easy
+    question: Which of the following fuel injection systems is commonly used in modern diesel vehicles for precise, high-pressure fuel delivery?
+    options:
+      - Carburettor System
+      - Common Rail Direct Injection (CRDI) System
+      - Mechanical Fuel Pump System
+      - Gravity Feed System
+    correctIndex: 1
+    explanation: CRDI maintains fuel in a shared high-pressure accumulator rail (~1,600–2,000 bar) and actuates solenoid or piezo injectors electronically for cleaner, multi-pulse combustion.
+    memoryTip: CRDI = Common pressurized RAIL feeding ECU-controlled direct diesel injectors!
+    improvementArea: Contrast conventional distributor/inline diesel injection pumps against electronic CRDI rails.
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q002
+    number: 2
+    module: engine-systems
+    topic: Cooling Thermostat Temperature Control
+    difficulty: easy
+    question: What is the primary function of the thermostat in an automobile cooling system?
+    options:
+      - Increase coolant pressure
+      - Control engine temperature by regulating coolant flow
+      - Lubricate the water pump
+      - Cool the radiator directly
+    correctIndex: 1
+    explanation: A wax-pellet thermostat stays closed during cold start so the engine warms up rapidly via internal bypass, then opens (~80–90 °C) to circulate hot coolant through the radiator.
+    memoryTip: Thermostat = thermal gatekeeper keeping engine warm at cold start & cool at peak load!
+    improvementArea: Review radiator pressure cap (~1.1 bar raising boiling point) vs thermostat bypass loop roles.
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q003
+    number: 3
+    module: engine-systems
+    topic: SAE Multigrade Engine Oil Viscosity
+    difficulty: easy
+    question: What does the SAE number printed on engine oil (e.g., SAE 20W-50) indicate?
+    options:
+      - Oil colour and grade
+      - Oil viscosity characteristics
+      - Flash point of oil
+      - Density of oil
+    correctIndex: 1
+    explanation: 'SAE (Society of Automotive Engineers) oil numbers specify kinematic viscosity: the "W" (Winter) rating tracks cold cranking/pumping flow (~20W) and the second number (50) gives viscosity at 100 °C operating temperature.'
+    memoryTip: '"W" = Winter (cold crank flow); Second number = Hot viscosity at 100 °C -> SAE = VISCOSITY!'
+    improvementArea: Differentiate SAE viscosity grades (e.g. 5W-30, 20W-50) from API performance ratings (SN/CK-4).
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q004
+    number: 4
+    module: chassis-brakes
+    topic: Anti-Lock Braking System Purpose
+    difficulty: easy
+    question: 'Anti-lock Braking System (ABS) in vehicles prevents:'
+    options:
+      - Brake overheating
+      - Wheel locking during braking
+      - Brake fluid leakage
+      - Excessive tyre wear
+    correctIndex: 1
+    explanation: Using wheel-speed tone rings and rapid solenoid pressure modulation, ABS prevents tyre lock-up and skidding during panic stops, preserving steering authority around obstacles.
+    memoryTip: ABS = Anti-LOCK -> Keeps wheels rolling near ~15–20% slip so you CAN STEER under hard braking!
+    improvementArea: Review ABS, EBD (electronic brakeforce distribution), and ESC stability integration.
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q005
+    number: 5
+    module: transmission-electrical
+    topic: Synchromesh Gearbox Matching Function
+    difficulty: easy
+    question: 'In a vehicle gearbox, synchromesh units are used to:'
+    options:
+      - Increase engine speed
+      - Match gear and shaft speeds before engagement
+      - Reduce fuel consumption
+      - Improve braking efficiency
+    correctIndex: 1
+    explanation: Before positive dog teeth lock together, brass conical synchroniser rings create friction to equalise the rotational speed of the free-spinning mainshaft gear and the splined synchroniser hub.
+    memoryTip: Synchro = SYNCHRONIZE RPM via brass cone friction -> crunch-free gear shifting!
+    improvementArea: Compare sliding-mesh, constant-mesh (dog clutch), and synchromesh gearboxes.
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q006
+    number: 6
+    module: chassis-brakes
+    topic: Ackermann True-Rolling Steering Principle
+    difficulty: medium
+    question: 'Ackermann steering geometry is designed to ensure:'
+    options:
+      - Equal steering angles for both front wheels
+      - Maximum tyre pressure
+      - Front wheels roll without slipping while turning
+      - Reduced steering wheel effort only
+    correctIndex: 2
+    explanation: By angling steering arms inward toward the rear axle centreline, Ackermann geometry turns the INNER front wheel through a sharper angle than the OUTER wheel so all four wheels share one instantaneous turn centre with zero scrub.
+    memoryTip: Tighter inner turn angle -> concentric turning circles -> ZERO tyre side-slip while turning!
+    improvementArea: Know the Ackermann condition formula cot(φ_out) − cot(φ_in) = Track / Wheelbase.
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q007
+    number: 7
+    module: modern-tech-emissions
+    topic: HEV Regenerative Braking Energy Recovery
+    difficulty: easy
+    question: 'In a Hybrid Electric Vehicle (HEV), the regenerative braking system converts:'
+    options:
+      - Electrical energy into heat energy
+      - Chemical energy into mechanical energy
+      - Kinetic energy into electrical energy
+      - Solar energy into electrical energy
+    correctIndex: 2
+    explanation: During deceleration/coasting, the traction motor switches to generator mode using wheel momentum, converting vehicle kinetic energy into electrical energy stored back in the HV battery.
+    memoryTip: Friction brakes waste kinetic energy as HEAT; Regen brakes convert KINETIC -> ELECTRICAL power!
+    improvementArea: Review series, parallel, and power-split HEV architectures plus regenerative braking limits.
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q008
+    number: 8
+    module: mv-act-taxation
+    topic: PUC Certificate Legal Requirement
+    difficulty: easy
+    question: 'Under the Motor Vehicles Act, a Pollution Under Control (PUC) certificate is mandatory for vehicles to verify compliance with:'
+    options:
+      - Road tax regulations
+      - Fuel economy standards
+      - Emission standards
+      - Vehicle insurance requirements
+    correctIndex: 2
+    explanation: Under CMVR Rule 115 / MV Act, every in-use motor vehicle (after initial 1 year for new vehicles) must hold a valid PUC certificate proving tailpipe CO/HC (petrol) or smoke opacity (diesel) stay within prescribed statutory limits.
+    memoryTip: PUC = Exhaust Gas / Smoke compliance -> EMISSION STANDARDS (CMVR Rule 115)!
+    improvementArea: Memorize PUC validity rules (1 yr for new vehicles, then 6 months/1 yr per BS norm/class) & Sec 190(2) penalty.
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q009
+    number: 9
+    module: mv-act-taxation
+    topic: Section 185 Drunk Driving Penalty (2019)
+    difficulty: medium
+    question: Under Section 185 of the Motor Vehicles Act, 1988 (as amended in 2019), what is the minimum fine for drunk driving for a first offence?
+    options:
+      - ₹2,000
+      - ₹5,000
+      - ₹10,000
+      - ₹20,000
+    correctIndex: 2
+    explanation: 'Under the Motor Vehicles (Amendment) Act, 2019, Section 185 raised the first-offence drunk-driving penalty (>30 mg/100 ml BAC) from ₹2,000 up to a fine of ₹10,000 and/or imprisonment up to 6 months (repeat offence within 2 yrs: ₹15,000 and/or up to 2 yrs).'
+    memoryTip: 'Section 185 (2019): 30 mg/100 ml BAC -> ₹10,000 first offence, ₹15,000 second offence!'
+    improvementArea: 'Drill 2019 MV Act fine revisions cleanly: Sec 185 (₹10k), Sec 194D no-helmet (₹1k), Sec 196 no-insurance (₹2k), Sec 181 no-licence (₹5k).'
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q010
+    number: 10
+    module: mv-act-taxation
+    topic: Vehicle Fitness Certificate Purpose
+    difficulty: easy
+    question: 'A vehicle fitness certificate issued by the Motor Vehicles Department certifies that the vehicle is:'
+    options:
+      - Properly insured
+      - Mechanically roadworthy and safe for operation
+      - Owned by the registered owner
+      - Tax-paid for the current year
+    correctIndex: 1
+    explanation: Form 38 Certificate of Fitness (Section 56, MV Act) attests that a transport (or re-registered >15 yr private) vehicle passes mechanical, braking, lighting, tyre, and emission inspection checks for safe public-road use.
+    memoryTip: Section 56 Fitness (Form 38) = Mechanically ROADWORTHY, safe brakes/lights/tyres & compliant emissions!
+    improvementArea: 'Revise Section 56 & CMVR Form 38 validity: new transport = 2 yrs initially, then annual up to 8 yrs (newer rules apply automated testing stations).'
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E10
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q011
+    number: 11
+    module: driving-regulations
+    topic: HPMV Driving Licence Category
+    difficulty: easy
+    question: Which licence category authorises a person to drive a Heavy Passenger Motor Vehicle (HPMV) in India?
+    options:
+      - LMV
+      - MCWG
+      - HPMV
+      - LMV-NT
+    correctIndex: 2
+    explanation: Section 10(2) of the MV Act classifies Heavy Passenger Motor Vehicle (buses/coaches exceeding GVW 12,000 kg) under the HPMV transport endorsement (now unified under Transport Vehicle endorsement, still tested as HPMV).
+    memoryTip: HPMV = Heavy Passenger Motor Vehicle (buses >12,000 kg); MCWG = Motorcycle With Gear!
+    improvementArea: Review MV Act Section 10 classes & minimum ages (16 gearless <50cc, 18 private, 20 transport).
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E11
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q012
+    number: 12
+    module: driving-regulations
+    topic: Urban Motor Vehicle Speed Limit Norm
+    difficulty: medium
+    question: According to the Motor Vehicles Act, what is the general speed limit for motor vehicles in residential/urban areas in India?
+    options:
+      - 20 km/h
+      - 30 km/h
+      - 50 km/h
+      - 80 km/h
+    correctIndex: 2
+    explanation: Under Section 112 of the MV Act and municipal road classifications, 50 km/h is commonly used as the standard general urban/municipal speed limit baseline (unless lower 25–30 km/h limits are notified in school/narrow zones, or 60–70 km/h on municipal arterials for M1 cars per MoRTH 2018).
+    memoryTip: Urban general default cited in AMVI coaching mocks = 50 km/h (Section 112 power to fix speed limits)!
+    improvementArea: 'Memorize MoRTH 2018 national speed limits: Expressways (120 car / 80 heavy), 4-lane NH (100 car), Municipal (70 car max unless signed lower).'
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E12
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: entri26-q013
+    number: 13
+    module: modern-tech-emissions
+    topic: Bharat Stage VI Implementation Date
+    difficulty: easy
+    question: 'India adopted Bharat Stage VI (BS6) emission norms nationwide from:'
+    options:
+      - 1 April 2018
+      - 1 April 2019
+      - 1 April 2020
+      - 1 January 2021
+    correctIndex: 2
+    explanation: To leapfrog vehicular pollution control, India skipped BS-V entirely and mandated nationwide registration/sale compliance with Bharat Stage VI (BS-VI) from 1 April 2020.
+    memoryTip: BS-IV (Apr 2017) -> Skipped BS-V -> BS-VI nationwide from 1 APRIL 2020!
+    improvementArea: Compare BS-VI petrol vs diesel NOₓ/PM limits (DPF + SCR mandatory on most BS-VI diesels).
+    source:
+      siteName: Entri — AMVI Mock Test 2026
+      url: https://entri.app/blog/kerala-psc-amvi-mock-test/
+      reference: Entri — "Kerala PSC AMVI Mock Test 2026" · Question E13
+      verifiedAt: '2026-12-08'
+      status: verified

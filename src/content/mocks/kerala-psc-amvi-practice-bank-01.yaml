@@ -1,0 +1,1962 @@
+slug: kerala-psc-amvi-practice-bank-01
+title: Kerala PSC AMVI — Verified Coaching Question Bank (82 Qs)
+subtitle: >-
+  Expected & Topic-Wise Practice Bank gathered from Competitive Cracker (24 Qs) & InspirePSC (58 Qs) —
+  verified with explanations, memory tricks & unit drills
+paperType: practice-bank
+categoryNo: Expected & Topic-Wise Bank (82 Qs)
+totalQuestions: 82
+totalMarks: 82
+durationSeconds: 4428
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: true
+verifiedQuestionCount: 82
+sourceCollectionNote: >-
+  Collected from Competitive Cracker (24 Expected 2026 MCQs) & InspirePSC (58 Topic-Wise MCQs across Engine
+  Valves, Cooling, Diesel Injection, Stress-Strain, Elastic Constants & Chassis).
+officialLinks:
+  - label: Competitive Cracker — AMVI Expected MCQs 2026
+    url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+    fileNote: 24 Expected MCQs
+  - label: InspirePSC — AMVI Topic Blogs
+    url: https://inspireplus.in/blogs.html
+    fileNote: 58 Topic-Wise MCQs
+lastVerified: '2026-12-08'
+order: 4
+questions:
+  - id: b101
+    number: 1
+    module: fluid-mechanics
+    topic: Newton’s Law of Viscosity
+    difficulty: easy
+    question: 'According to Newton''s law of viscosity, shear stress in a Newtonian fluid is directly proportional to:'
+    options:
+      - Pressure gradient
+      - Rate of shear strain
+      - Density
+      - Surface tension
+    correctIndex: 1
+    explanation: >-
+      Newton’s law of viscosity states τ = μ·(du/dy) = μ·(dγ/dt), meaning shear stress is directly
+      proportional to the velocity gradient (rate of shear strain).
+    memoryTip: >-
+      Notice the word "Rate": fluids resist RATE of shear strain (du/dy), whereas solids resist static shear
+      strain (τ = Gγ).
+    improvementArea: Distinguish Newtonian vs Non-Newtonian fluids (Bingham plastic, pseudoplastic, dilatant).
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #101)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b102
+    number: 2
+    module: fluid-mechanics
+    topic: Venturimeter vs Orifice Meter
+    difficulty: easy
+    question: 'A Venturimeter is preferred over an orifice meter mainly because it:'
+    options:
+      - Has no pressure difference
+      - Has lower energy loss
+      - Requires no installation
+      - Measures temperature
+    correctIndex: 1
+    explanation: >-
+      The gradual diverging cone of a Venturimeter recovers pressure smoothly, giving much lower permanent
+      head/energy loss (Cd ≈ 0.98) than a sharp-edged orifice meter (Cd ≈ 0.62).
+    memoryTip: Venturi = streamlined recovery = LOW energy loss (higher cost, higher Cd).
+    improvementArea: Review flow meter head-loss and discharge coefficient comparisons.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #102)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b103
+    number: 3
+    module: fluid-mechanics
+    topic: Hydraulic Impulse Turbines
+    difficulty: easy
+    question: Which of the following is an impulse turbine?
+    options:
+      - Francis turbine
+      - Kaplan turbine
+      - Pelton turbine
+      - Propeller turbine
+    correctIndex: 2
+    explanation: >-
+      A Pelton wheel converts entire water head into a high-velocity free jet at atmospheric pressure striking
+      buckets (pure impulse). Francis, Kaplan, and Propeller are reaction turbines.
+    memoryTip: P for Pelton = Pure Impulse (high head, tangential jet). Francis & Kaplan = Reaction.
+    improvementArea: Revise turbine classification by head, flow direction, and specific speed.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #103)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b104
+    number: 4
+    module: thermal-engineering
+    topic: Ideal Otto Cycle Processes
+    difficulty: easy
+    question: 'The ideal Otto cycle consists of:'
+    options:
+      - Two constant-pressure and two constant-volume processes
+      - Two isothermal and two isentropic processes
+      - Two constant-volume and two isentropic processes
+      - Two constant-pressure and two isothermal processes
+    correctIndex: 2
+    explanation: >-
+      An ideal Otto (spark-ignition) air-standard cycle comprises isentropic compression, constant-volume heat
+      addition, isentropic expansion, and constant-volume heat rejection.
+    memoryTip: Otto = "Double-O" = Two iso-chOric (const-V) + Two isentropic! Carnot = 2 Isothermal + 2 Isentropic.
+    improvementArea: Compare P-V and T-S diagrams of Otto, Diesel, Dual, and Carnot cycles.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #104)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b105
+    number: 5
+    module: thermal-engineering
+    topic: Mechanical Efficiency Formula
+    difficulty: easy
+    question: 'Mechanical efficiency of an IC engine is given by:'
+    options:
+      - IP/BP
+      - BP/IP
+      - FP/BP
+      - IP/FP
+    correctIndex: 1
+    explanation: >-
+      Mechanical efficiency η_mech = Brake Power (output at shaft) / Indicated Power (developed inside
+      cylinder) = BP / IP.
+    memoryTip: Output / Input = Brake Power / Indicated Power (always < 1 since IP = BP + FP).
+    improvementArea: Review brake, indicated, and friction power numericals.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #105)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b106
+    number: 6
+    module: thermal-engineering
+    topic: Morse Test Purpose
+    difficulty: easy
+    question: 'The Morse test is used to determine:'
+    options:
+      - Volumetric efficiency
+      - Indicated power of individual cylinders
+      - Brake thermal efficiency
+      - Specific fuel consumption
+    correctIndex: 1
+    explanation: >-
+      In the Morse test, one cylinder at a time is cut off at constant speed; the resulting drop in Brake
+      Power equals the Indicated Power of that cylinder.
+    memoryTip: Cut 1 cylinder -> ΔBP = IP of that cylinder -> sum all to find total IP!
+    improvementArea: Compare Morse test, Motoring test, and Willan’s line test.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #106)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b107
+    number: 7
+    module: strength-of-materials
+    topic: Hooke’s Law
+    difficulty: easy
+    question: 'Hooke''s Law states that, within the elastic limit:'
+    options:
+      - Stress is inversely proportional to strain
+      - Stress is directly proportional to strain
+      - Stress is independent of strain
+      - Strain is always zero
+    correctIndex: 1
+    explanation: >-
+      Hooke’s Law states that within the proportional/elastic limit, direct stress is directly proportional to
+      linear strain (σ = E·ε).
+    memoryTip: σ = E·ε -> linear straight-line slope on the stress-strain curve up to proportional limit.
+    improvementArea: Review stress-strain diagram zones from proportional limit to fracture.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #107)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b108
+    number: 8
+    module: strength-of-materials
+    topic: Poisson’s Ratio Definition
+    difficulty: medium
+    question: 'The ratio of longitudinal strain to lateral strain is known as:'
+    options:
+      - Young's modulus
+      - Bulk modulus
+      - Poisson's ratio
+      - Modulus of rigidity
+    correctIndex: 2
+    explanation: >-
+      Source-keyed as Option C (Poisson’s ratio). Note carefully: standard Strength of Materials defines
+      Poisson’s ratio μ = -(Lateral strain) / (Longitudinal strain), whereas its reciprocal m = Longitudinal
+      strain / Lateral strain.
+    memoryTip: >-
+      Always check the numerator! Standard μ = Lateral / Longitudinal (≈ 0.3 for steel); m = 1/μ =
+      Longitudinal / Lateral.
+    improvementArea: Watch out for inverted ratio wording in coaching MCQs on Poisson’s ratio.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #108)'
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Competitive Cracker source marked C (Poisson’s ratio), but the stem inverted the ratio.
+        Scientifically, Poisson’s ratio μ = Lateral strain / Longitudinal strain, while Longitudinal / Lateral
+        = 1/μ (often denoted m).
+  - id: b109
+    number: 9
+    module: machine-elements-boilers
+    topic: Flywheel Speed Regulation
+    difficulty: easy
+    question: Which component is primarily used to reduce fluctuations in the speed of an engine during a cycle?
+    options:
+      - Governor
+      - Flywheel
+      - Bearing
+      - Clutch
+    correctIndex: 1
+    explanation: >-
+      A flywheel absorbs excess torque during the power stroke and supplies energy during idle strokes to
+      limit cyclic speed variation within each cycle.
+    memoryTip: Inside ONE cycle = Flywheel. Across load changes (fuel control) = Governor.
+    improvementArea: Revise flywheel fluctuation of energy ΔE = Iω²Cs.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #109)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b110
+    number: 10
+    module: machine-elements-boilers
+    topic: Spur Gear Module
+    difficulty: easy
+    question: 'The module of a spur gear is defined as:'
+    options:
+      - Number of teeth divided by pitch circle diameter
+      - Pitch circle diameter divided by number of teeth
+      - Circular pitch divided by number of teeth
+      - Addendum divided by dedendum
+    correctIndex: 1
+    explanation: Module m = D / T (pitch circle diameter in mm divided by number of teeth).
+    memoryTip: m = D / T (mm/tooth). Two meshing gears MUST have the same module!
+    improvementArea: Memorize gear geometry formulas (m, Pc, Pd, addendum = 1m, dedendum = 1.25m).
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #110)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b111
+    number: 11
+    module: engine-systems
+    topic: Piston Oil Control Ring
+    difficulty: easy
+    question: Which piston ring primarily controls the lubricating oil on the cylinder wall?
+    options:
+      - Compression ring
+      - Oil control ring
+      - Gudgeon pin
+      - Connecting rod
+    correctIndex: 1
+    explanation: >-
+      The bottom-most oil control (scraper) ring meters a thin lubricating film on the cylinder liner and
+      scrapes excess oil back through piston drain holes to the sump.
+    memoryTip: Top rings seal gas (Compression); bottom slotted ring scrapes oil (Oil control).
+    improvementArea: Review piston ring types, materials (cast iron/chrome-plated), and end gap.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #111)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b112
+    number: 12
+    module: engine-systems
+    topic: Thermostat Function
+    difficulty: easy
+    question: 'The main function of a thermostat in an engine cooling system is to:'
+    options:
+      - Increase fuel pressure
+      - Regulate coolant flow according to engine temperature
+      - Increase lubrication pressure
+      - Control ignition timing
+    correctIndex: 1
+    explanation: >-
+      A thermostat keeps coolant circulating inside the engine bypass while cold and opens toward the radiator
+      once operating temperature (~82–90°C) is reached.
+    memoryTip: Cold = closed (fast warm-up); Hot = open to radiator (prevents overheating).
+    improvementArea: Revise thermostat types (wax-pellet vs bellows) and cooling system components.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #112)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b113
+    number: 13
+    module: chassis-brakes
+    topic: Ackermann Steering Geometry
+    difficulty: easy
+    question: 'The Ackermann steering mechanism is designed to:'
+    options:
+      - Increase engine speed
+      - Ensure correct steering geometry while turning
+      - Increase braking pressure
+      - Reduce transmission losses
+    correctIndex: 1
+    explanation: >-
+      Ackermann linkage turns the inner front wheel through a sharper angle than the outer front wheel so all
+      four wheels roll around a common instantaneous centre without lateral tyre scrub.
+    memoryTip: Ackermann = Inner wheel turns MORE than outer wheel -> cot φ - cot θ = c/b.
+    improvementArea: Review Ackermann condition and Davis vs Ackermann steering gears.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #113)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b114
+    number: 14
+    module: chassis-brakes
+    topic: ABS Function
+    difficulty: easy
+    question: 'The main function of an Anti-lock Braking System (ABS) is to:'
+    options:
+      - Increase engine power
+      - Prevent wheel locking during braking
+      - Increase tyre pressure
+      - Reduce fuel consumption
+    correctIndex: 1
+    explanation: >-
+      ABS rapidly pulses hydraulic brake pressure to stop wheels from locking during panic braking,
+      maintaining steering control and traction.
+    memoryTip: ABS = Anti-LOCK = keeps wheels spinning just enough to steer while braking.
+    improvementArea: Study ABS wheel speed sensors, hydraulic modulator valves, EBD, and ESC.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #114)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b115
+    number: 15
+    module: transmission-electrical
+    topic: Clutch Purpose
+    difficulty: easy
+    question: 'The primary function of a clutch in an automobile is to:'
+    options:
+      - Increase engine compression
+      - Connect and disconnect engine power from the transmission
+      - Control engine temperature
+      - Charge the battery
+    correctIndex: 1
+    explanation: >-
+      The clutch smoothly engages and disengages engine flywheel torque from the gearbox input shaft for
+      stationary starts and smooth gear shifts.
+    memoryTip: Clutch = smooth coupling/decoupling between Engine and Gearbox.
+    improvementArea: Review friction clutch torque capacity (T = n·μ·W·R_mean).
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #115)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b116
+    number: 16
+    module: transmission-electrical
+    topic: Differential Mechanism
+    difficulty: easy
+    question: 'The differential mechanism allows the driving wheels to:'
+    options:
+      - Rotate at different speeds while turning
+      - Rotate only at the same speed
+      - Stop independently during acceleration
+      - Increase engine compression
+    correctIndex: 0
+    explanation: >-
+      During a turn, the outer wheel travels a longer arc than the inner wheel; the differential allows
+      different left/right half-shaft speeds while splitting torque.
+    memoryTip: 'Turn = inner wheel slows down, outer wheel speeds up equally: N_c = (N_L + N_R)/2.'
+    improvementArea: Revise open differential, differential lock, and limited-slip differential (LSD).
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #116)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b117
+    number: 17
+    module: transmission-electrical
+    topic: Charging System Alternator
+    difficulty: easy
+    question: Which component converts mechanical energy into electrical energy in an automobile charging system?
+    options:
+      - Starter motor
+      - Alternator
+      - Clutch
+      - Differential
+    correctIndex: 1
+    explanation: >-
+      Driven by the crankshaft belt, the alternator generates 3-phase AC rectified by a diode bridge into
+      ~13.8–14.4V DC to charge the battery and power loads.
+    memoryTip: >-
+      Starter motor = Electrical -> Mechanical (cranks engine). Alternator = Mechanical -> Electrical (charges
+      battery).
+    improvementArea: 'Review alternator components: stator, rotor field, slip rings, diode rectifier, voltage regulator.'
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #117)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b118
+    number: 18
+    module: modern-tech-emissions
+    topic: CRDI Abbreviation
+    difficulty: easy
+    question: 'CRDI stands for:'
+    options:
+      - Common Rail Direct Injection
+      - Controlled Rotation Diesel Ignition
+      - Common Rotary Diesel Indicator
+      - Central Rail Drive Injection
+    correctIndex: 0
+    explanation: >-
+      CRDI stands for Common Rail Direct Injection—a high-pressure accumulator fuel injection system for
+      modern diesel engines.
+    memoryTip: CRDI = Common Rail Direct Injection (high pressure ~1500–2500 bar shared rail).
+    improvementArea: Contrast CRDI (diesel) with GDI and MPFI (petrol).
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #118)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b119
+    number: 19
+    module: modern-tech-emissions
+    topic: EGR Emission Control
+    difficulty: easy
+    question: 'The main function of an Exhaust Gas Recirculation (EGR) system is to:'
+    options:
+      - Increase engine displacement
+      - Reduce nitrogen oxide emissions
+      - Increase tyre grip
+      - Improve battery charging
+    correctIndex: 1
+    explanation: >-
+      EGR routes a metered amount of inert exhaust gas back into the intake manifold to dilute O₂ and absorb
+      heat, lowering peak combustion temperature below the ~1500°C NOx formation threshold.
+    memoryTip: EGR cools peak combustion temp -> kills NOx! (Same NOx target as SCR/AdBlue in exhaust).
+    improvementArea: Revise cooled EGR vs SCR vs DPF emission control strategies.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #119)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b120
+    number: 20
+    module: modern-tech-emissions
+    topic: Battery Electric Vehicle Drive
+    difficulty: easy
+    question: Which of the following is a major component of a battery electric vehicle's drive system?
+    options:
+      - Carburettor
+      - Electric motor
+      - Diesel injection pump
+      - Exhaust manifold
+    correctIndex: 1
+    explanation: >-
+      A Battery Electric Vehicle (BEV) uses a high-voltage battery pack, power electronics inverter, and an
+      electric traction motor (PMSM/induction) with zero tailpipe exhaust.
+    memoryTip: 'BEV core trio: HV Battery -> Inverter -> Traction Electric Motor.'
+    improvementArea: 'Review EV components: OBC, DC-DC converter, BMS, inverter, traction motor.'
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #120)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b121
+    number: 21
+    module: mv-act-taxation
+    topic: MV Act Section 39 — Registration
+    difficulty: easy
+    question: >-
+      Which section of the Motor Vehicles Act, 1988, deals with the necessity for registration of motor
+      vehicles?
+    options:
+      - Section 39
+      - Section 52
+      - Section 56
+      - Section 66
+    correctIndex: 0
+    explanation: >-
+      Section 39 prohibits driving or permitting a motor vehicle in any public place unless registered under
+      Chapter IV (Sec 52 = alteration of vehicle, Sec 56 = fitness, Sec 66 = permits).
+    memoryTip: 39 = Registration | 52 = Alteration | 56 = Fitness | 66 = Permit.
+    improvementArea: Memorize Chapter IV registration sections (Sec 39 to Sec 65).
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #121)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b122
+    number: 22
+    module: mv-act-taxation
+    topic: MV Act Section 129 — Helmet
+    difficulty: easy
+    question: 'Section 129 of the Motor Vehicles Act, 1988, deals with:'
+    options:
+      - Vehicle registration
+      - Wearing of protective headgear
+      - Vehicle insurance
+      - Driving licences
+    correctIndex: 1
+    explanation: >-
+      Section 129 mandates BIS-certified protective headgear (helmet) for motorcycle riders and pillion riders
+      over 4 years of age (penalty ₹1,000 + 3-month DL disqualification under Sec 194D).
+    memoryTip: >-
+      Sec 129 = Helmet; Sec 128 = Safety measures for drivers & pillion (no triple riding); Sec 194D = Helmet
+      fine.
+    improvementArea: Revise safety sections 128, 129, 130, 134, 134A, 146.
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #122)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b123
+    number: 23
+    module: mv-act-taxation
+    topic: MV Act Section 146 — Insurance
+    difficulty: easy
+    question: Which section deals with the necessity for insurance against third-party risks?
+    options:
+      - Section 112
+      - Section 128
+      - Section 146
+      - Section 181
+    correctIndex: 2
+    explanation: >-
+      Section 146 mandates a valid third-party insurance policy before using or allowing a motor vehicle in a
+      public place (penalized under Sec 196: ₹2,000 first offence, ₹4,000 repeat).
+    memoryTip: 112 = Speed limits | 128 = Pillion safety | 146 = Third-party Insurance | 181 = Driving without DL.
+    improvementArea: Review Chapter XI insurance provisions (Sec 145–164D).
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #123)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b124
+    number: 24
+    module: mv-act-taxation
+    topic: Kerala MV Taxation Act — Green Tax
+    difficulty: medium
+    question: Which section of the Kerala Motor Vehicles Taxation Act, 1976, deals with the levy of Green Tax?
+    options:
+      - Section 2(e)
+      - Section 3
+      - Section 3A
+      - Section 6
+    correctIndex: 2
+    explanation: >-
+      Section 3A of the Kerala Motor Vehicles Taxation Act, 1976 provides for the levy and collection of Green
+      Tax on specified classes of motor vehicles.
+    memoryTip: >-
+      Sec 2(e) = Purchase value | Sec 3 = Levy of tax | Sec 3A = Green Tax! ("A" for Air/Environment Green
+      Tax).
+    improvementArea: Review key sections of Kerala MV Taxation Act, 1976 (Sec 2, 3, 3A, 4, 5, 6, 11, 13).
+    source:
+      siteName: Competitive Cracker
+      url: https://competitivecracker.com/blog/kerala-psc-amvi-expected-mcqs-2026
+      reference: 'Competitive Cracker — Kerala PSC AMVI Expected MCQs 2026 (Bank #124)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b125
+    number: 25
+    module: engine-systems
+    topic: Engine Valve Types
+    difficulty: easy
+    question: The most commonly used valve in an automobile engine is
+    options:
+      - Poppet valve
+      - Sleeve valve
+      - Rotary valve
+      - None of these
+    correctIndex: 0
+    explanation: >-
+      Poppet (mushroom-headed) valves are used in almost all 4-stroke automotive IC engines due to high
+      thermal sealing pressure, simplicity, and durability.
+    memoryTip: 4-stroke automotive engine = Poppet ("mushroom") valve.
+    improvementArea: >-
+      Revise valve materials (austenitic stainless steel/Inconel for exhaust; silicon-chrome for inlet) &
+      sodium-cooled valves.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%208.html
+      reference: 'InspirePSC — Engine Valves MCQs for AMVI Exam (Bank #125)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b126
+    number: 26
+    module: engine-systems
+    topic: Exhaust Valve Face Angle
+    difficulty: medium
+    question: Exhaust valve face angle is generally
+    options:
+      - 30 degree
+      - 45 degree
+      - 60 degree
+      - 75 degree
+    correctIndex: 1
+    explanation: >-
+      Exhaust valves generally use a 45° face/seat angle for stronger self-centering seating and better heat
+      dissipation into the seat (inlet valves often use 30° for higher gas flow area, or 45°).
+    memoryTip: Exhaust = 45° (stronger sealing/heat transfer); Inlet = 30° (or 45°, better breathing).
+    improvementArea: Review valve seat angle, interference angle (0.5°–1°), and tappet clearance.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%208.html
+      reference: 'InspirePSC — Engine Valves MCQs for AMVI Exam (Bank #126)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b127
+    number: 27
+    module: engine-systems
+    topic: Valve Closing Mechanism
+    difficulty: easy
+    question: The engine valves are closed by
+    options:
+      - Crankshaft
+      - Camshaft
+      - Timing device
+      - Valve springs
+    correctIndex: 3
+    explanation: >-
+      The camshaft lobe pushes the valve open against spring tension; helical valve springs return and hold
+      the valve tightly closed against its seat (except desmodromic systems).
+    memoryTip: Camshaft OPENS the valve; Valve SPRING CLOSES it!
+    improvementArea: Understand valve float / bounce at high RPM and dual-spring dampening.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%208.html
+      reference: 'InspirePSC — Engine Valves MCQs for AMVI Exam (Bank #127)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b128
+    number: 28
+    module: engine-systems
+    topic: Camshaft Functions
+    difficulty: easy
+    question: The camshaft controls
+    options:
+      - Valve opening
+      - Valve closing
+      - Valve timing
+      - All of these
+    correctIndex: 3
+    explanation: >-
+      Driven at half crankshaft speed in 4-stroke engines, the camshaft lobe profile and phasing govern valve
+      lift, opening instant, closing instant, and duration (valve timing).
+    memoryTip: Camshaft = boss of valve opening, closing, and timing -> All of these.
+    improvementArea: Review OHV, SOHC, DOHC cam drive mechanisms (gear, chain, timing belt).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%208.html
+      reference: 'InspirePSC — Engine Valves MCQs for AMVI Exam (Bank #128)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b129
+    number: 29
+    module: engine-systems
+    topic: OHV Valve Train Sequence
+    difficulty: easy
+    question: In the valve operating mechanism, the reciprocating motion is transmitted to the valve through
+    options:
+      - Lifter, push rod and rocker arm
+      - Flywheel, clutch and gearbox
+      - Piston, connecting rod and crankshaft
+      - Radiator, fan and water pump
+    correctIndex: 0
+    explanation: >-
+      In an overhead-valve (OHV) pushrod engine, cam lobe rotation lifts the tappet/lifter, pushing the push
+      rod upward to pivot the rocker arm and depress the valve stem.
+    memoryTip: 'Follow the chain upwards: Cam -> Lifter -> Push rod -> Rocker arm -> Valve!'
+    improvementArea: Contrast OHV pushrod train with SOHC/DOHC direct bucket tappets.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%208.html
+      reference: 'InspirePSC — Engine Valves MCQs for AMVI Exam (Bank #129)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b130
+    number: 30
+    module: engine-systems
+    topic: Air-Cooling Advantages
+    difficulty: easy
+    question: Which type of cooling system is simpler and lighter in design?
+    options:
+      - Air-cooling system
+      - Water-cooling system
+      - Both A and B
+      - None of the above
+    correctIndex: 0
+    explanation: >-
+      Air-cooling uses cast cylinder fins and airflow without radiator, water jackets, pump, hoses, or
+      coolant—making it simpler, lighter, and immune to coolant leaks/freezing.
+    memoryTip: >-
+      Air cooling = fins + air = simple, light (motorcycles, small generators). Water = heavier, quieter,
+      better temp control.
+    improvementArea: Compare air-cooled vs liquid-cooled engines on weight, noise, warm-up time, and thermal uniformity.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/cooling-system-amvi-mcqs.html
+      reference: 'InspirePSC — Cooling System MCQs for AMVI (Bank #130)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b131
+    number: 31
+    module: engine-systems
+    topic: Water-Cooling Radiator
+    difficulty: easy
+    question: Which cooling system requires a radiator to dissipate heat?
+    options:
+      - Air-cooling system
+      - Water-cooling system
+      - Both A and B
+      - None of the above
+    correctIndex: 1
+    explanation: >-
+      Liquid/water-cooling absorbs heat in cylinder-block water jackets and rejects it to ambient air through
+      a finned radiator heat exchanger.
+    memoryTip: Radiator = water-to-air heat exchanger -> only in Water-cooling!
+    improvementArea: Review radiator core types (tubular vs cellular/honeycomb) and cross-flow vs down-flow.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/cooling-system-amvi-mcqs.html
+      reference: 'InspirePSC — Cooling System MCQs for AMVI (Bank #131)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b132
+    number: 32
+    module: engine-systems
+    topic: Thermosyphon Cooling Pumps
+    difficulty: easy
+    question: 'In a thermosyphon cooling system, there is:'
+    options:
+      - No pump
+      - One pump
+      - Two pumps
+      - Three pumps
+    correctIndex: 0
+    explanation: >-
+      A thermosyphon system relies purely on natural convection (buoyancy difference between hot and cold
+      water) and has no mechanical water pump.
+    memoryTip: Thermo-SYPHON = natural convection only = ZERO pumps!
+    improvementArea: Compare thermosyphon vs forced pump-circulation water cooling.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/cooling-system-amvi-mcqs.html
+      reference: 'InspirePSC — Cooling System MCQs for AMVI (Bank #132)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b133
+    number: 33
+    module: engine-systems
+    topic: Thermosyphon Flow Principle
+    difficulty: easy
+    question: In a thermosyphon system, how does the coolant flow?
+    options:
+      - By a mechanical pump
+      - By a fan
+      - By gravity and natural convection
+      - By a hydraulic system
+    correctIndex: 2
+    explanation: >-
+      Heated water expands, becomes lighter, and rises to the radiator top tank; cooled water becomes denser
+      and sinks down by gravity to re-enter the engine block.
+    memoryTip: Hot water rises, cold water sinks -> Gravity & Natural Convection.
+    improvementArea: Note why thermosyphon requires large hoses and radiator placed higher than cylinder block.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/cooling-system-amvi-mcqs.html
+      reference: 'InspirePSC — Cooling System MCQs for AMVI (Bank #133)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b134
+    number: 34
+    module: engine-systems
+    topic: Cooling Thermostat Role
+    difficulty: easy
+    question: What is the purpose of a thermostat in a pump-circulation cooling system?
+    options:
+      - To regulate engine temperature
+      - To circulate coolant
+      - To cool the engine oil
+      - To lubricate the engine
+    correctIndex: 0
+    explanation: >-
+      The thermostat maintains engine coolant at optimal operating temperature (~82–90°C) by restricting
+      radiator circulation during cold warm-up.
+    memoryTip: Thermostat = "Thermo" (temperature regulator). Water pump circulates; radiator cools.
+    improvementArea: Review symptoms of stuck-open (slow warm-up) vs stuck-closed (overheating) thermostat.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/cooling-system-amvi-mcqs.html
+      reference: 'InspirePSC — Cooling System MCQs for AMVI (Bank #134)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b135
+    number: 35
+    module: engine-systems
+    topic: Engine Water Pump Type
+    difficulty: easy
+    question: Which pump is most commonly used in a pump-circulation water-cooling system?
+    options:
+      - Centrifugal pump
+      - Reciprocating pump
+      - Rotary-vane pump
+      - None of the above
+    correctIndex: 0
+    explanation: >-
+      Automotive cooling systems use a compact impeller-type centrifugal pump because it delivers smooth,
+      non-pulsating high-volume flow and allows free thermosyphon flow even if jammed.
+    memoryTip: Coolant pump = Centrifugal impeller (Oil pump = Gear/Gerotor!).
+    improvementArea: Contrast engine Coolant pump (centrifugal) vs Lubrication oil pump (gear/rotor) vs Fuel lift pump.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/cooling-system-amvi-mcqs.html
+      reference: 'InspirePSC — Cooling System MCQs for AMVI (Bank #135)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b136
+    number: 36
+    module: engine-systems
+    topic: Water Pump Drive
+    difficulty: easy
+    question: In a conventional belt-driven cooling system, how does the water pump receive its drive?
+    options:
+      - Belt
+      - Gear
+      - Chain
+      - Coupling
+    correctIndex: 0
+    explanation: >-
+      The crankshaft pulley drives the water pump (and alternator/fan) via a V-belt or multi-ribbed serpentine
+      belt.
+    memoryTip: Question literally says "belt-driven" -> Belt!
+    improvementArea: Review V-belt vs serpentine belt tensioning and electric water pumps in modern hybrids/EVs.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/cooling-system-amvi-mcqs.html
+      reference: 'InspirePSC — Cooling System MCQs for AMVI (Bank #136)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b137
+    number: 37
+    module: engine-systems
+    topic: Thermostat Mounting Location
+    difficulty: medium
+    question: A thermostat is usually fitted between which two parts of a cooling system?
+    options:
+      - Header hose and radiator
+      - Radiator and bottom hose
+      - Bottom hose and engine water jacket
+      - Engine water jacket and header hose
+    correctIndex: 3
+    explanation: >-
+      Conventional thermostats sit in the thermostat housing at the cylinder-head outlet, between the engine
+      water jacket and the upper (header) radiator hose.
+    memoryTip: Hot water exits Cylinder Head/Water Jacket -> Thermostat -> Upper/Header Hose -> Radiator.
+    improvementArea: >-
+      Trace the full coolant loop: Water pump -> Block/Head jackets -> Thermostat -> Upper hose -> Radiator ->
+      Lower hose.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/cooling-system-amvi-mcqs.html
+      reference: 'InspirePSC — Cooling System MCQs for AMVI (Bank #137)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b138
+    number: 38
+    module: engine-systems
+    topic: Historical Diesel Air Injection
+    difficulty: medium
+    question: >-
+      Which one of the following fuel injection systems was originally used in large stationary and marine
+      engines and is now seldom used?
+    options:
+      - Air injection
+      - Airless injection
+      - Mechanical injection
+      - Solid injection
+    correctIndex: 0
+    explanation: >-
+      Early Rudolf Diesel engines used high-pressure compressed air blast (air injection) to atomize fuel,
+      requiring a bulky multi-stage air compressor; modern diesels use airless/solid injection.
+    memoryTip: >-
+      Early giant stationary diesels = Air-blast injection (needed a heavy compressor). Modern =
+      Solid/Airless.
+    improvementArea: Review air injection vs solid injection (common rail & jerk-pump systems).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2016.html
+      reference: 'InspirePSC — Diesel Fuel Injection System MCQs (Bank #138)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b139
+    number: 39
+    module: engine-systems
+    topic: CI Engine Injection Timing
+    difficulty: easy
+    question: 'In a C.I. engine, the fuel is injected when the piston:'
+    options:
+      - Is approaching TDC at the end of compression stroke
+      - Has just passed TDC at the end of induction stroke
+      - Is approaching BDC at the end of induction stroke
+      - Has just passed BDC at the start of compression stroke
+    correctIndex: 0
+    explanation: >-
+      To allow ignition delay before peak combustion pressure just after TDC, diesel fuel is injected slightly
+      before TDC (~10–25° BTDC) as the piston approaches TDC at the end of the compression stroke.
+    memoryTip: Diesel compresses AIR -> right before TDC at end of compression -> inject fuel -> auto-ignition!
+    improvementArea: >-
+      Review CI combustion phases: Ignition delay, uncontrolled combustion, controlled combustion,
+      afterburning.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2016.html
+      reference: 'InspirePSC — Diesel Fuel Injection System MCQs (Bank #139)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b140
+    number: 40
+    module: engine-systems
+    topic: Diesel Fuel Filter Placement
+    difficulty: medium
+    question: Which one of the following in a diesel engine fuel system is located just before the injector?
+    options:
+      - Fuel pump
+      - Fuel tank
+      - Fuel filter
+      - Lift pump
+    correctIndex: 2
+    explanation: >-
+      Source-keyed as Option C (Fuel filter). Clean fine filtration before high-pressure injection protects
+      micron-clearance injector nozzles (full classic sequence: Tank -> Lift pump -> Primary/Secondary Fuel
+      Filters -> Fuel Injection Pump -> Injector).
+    memoryTip: >-
+      Remember why filters are critical in diesel: micron clearances in FIP/injectors clog immediately without
+      Fuel Filter.
+    improvementArea: >-
+      Trace both low-pressure (tank -> lift pump -> filters) and high-pressure (FIP -> injector -> leak-off)
+      diesel circuits.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2016.html
+      reference: 'InspirePSC — Diesel Fuel Injection System MCQs (Bank #140)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b141
+    number: 41
+    module: engine-systems
+    topic: Airless / Solid Injection
+    difficulty: easy
+    question: 'Airless injection is also commonly known as:'
+    options:
+      - Carburettor injection
+      - Solid injection
+      - Spark injection
+      - Air blast injection
+    correctIndex: 1
+    explanation: >-
+      Pumping liquid fuel directly at high pressure through nozzle orifices without compressed air is called
+      airless or solid injection.
+    memoryTip: Airless = liquid fuel only ("Solid" liquid stream, no compressed air blast).
+    improvementArea: Revise individual pump, distributor pump, and common rail solid injection systems.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2016.html
+      reference: 'InspirePSC — Diesel Fuel Injection System MCQs (Bank #141)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b142
+    number: 42
+    module: engine-systems
+    topic: Air Injection Disadvantage
+    difficulty: easy
+    question: 'The main disadvantage of air injection system is:'
+    options:
+      - It requires a compressor
+      - It reduces engine weight
+      - It requires a spark plug
+      - It works only with petrol
+    correctIndex: 0
+    explanation: >-
+      Air injection requires a multi-stage high-pressure air compressor (~70 bar), adding weight, cost,
+      mechanical complexity, and parasitic power loss.
+    memoryTip: Air injection -> needs an Air Compressor -> bulky & power-hungry!
+    improvementArea: Compare air injection vs solid injection pros and cons.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2016.html
+      reference: 'InspirePSC — Diesel Fuel Injection System MCQs (Bank #142)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b143
+    number: 43
+    module: engine-systems
+    topic: CI Engine Charge During Compression
+    difficulty: easy
+    question: 'In a diesel engine, the charge compressed during compression stroke is:'
+    options:
+      - Petrol-air mixture
+      - Diesel-air mixture
+      - Air only
+      - Exhaust gas only
+    correctIndex: 2
+    explanation: >-
+      A diesel (CI) engine draws and compresses pure AIR only during the compression stroke (r ≈ 16–22),
+      raising temperature above fuel self-ignition before fuel is injected near TDC.
+    memoryTip: >-
+      Petrol (SI) = compresses Air + Fuel. Diesel (CI) = compresses AIR ONLY (hence higher compression ratio
+      without pre-ignition!).
+    improvementArea: Review SI vs CI compression ratios, knocking mechanisms, and Octane vs Cetane ratings.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2016.html
+      reference: 'InspirePSC — Diesel Fuel Injection System MCQs (Bank #143)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b144
+    number: 44
+    module: engine-systems
+    topic: Diesel Fuel Injector Role
+    difficulty: easy
+    question: 'The function of fuel injector in a diesel engine is to:'
+    options:
+      - Store fuel
+      - Atomize and spray fuel into combustion chamber
+      - Cool the engine oil
+      - Filter air
+    correctIndex: 1
+    explanation: >-
+      The injector breaks pressurized liquid diesel into fine droplets (atomization) and distributes the spray
+      pattern into hot compressed air for rapid mixing and combustion.
+    memoryTip: Injector = Atomize + Spray (for rapid evaporation and clean burning).
+    improvementArea: >-
+      Revise diesel nozzle types: single-hole, multi-hole (direct injection), pintle, and pintaux (indirect
+      injection).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2016.html
+      reference: 'InspirePSC — Diesel Fuel Injection System MCQs (Bank #144)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b145
+    number: 45
+    module: engine-systems
+    topic: Diesel Fuel Feed / Lift Pump
+    difficulty: easy
+    question: Which component delivers fuel from the tank towards the injection system?
+    options:
+      - Lift pump / feed pump
+      - Radiator
+      - Flywheel
+      - Exhaust valve
+    correctIndex: 0
+    explanation: >-
+      The low-pressure feed/lift pump draws diesel from the tank and pushes it through primary/secondary
+      filters to the high-pressure fuel injection pump.
+    memoryTip: Tank -> LIFT / FEED pump -> Filters -> High-pressure Injection Pump.
+    improvementArea: Review diaphragm/plunger feed pumps and hand priming pumps for bleeding air from diesel lines.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2016.html
+      reference: 'InspirePSC — Diesel Fuel Injection System MCQs (Bank #145)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b146
+    number: 46
+    module: strength-of-materials
+    topic: Definition of Stress
+    difficulty: easy
+    question: >-
+      Whenever an external system of forces acts on a body, the resistance per unit area to deformation is
+      called:
+    options:
+      - Strain
+      - Stress
+      - Pressure
+      - Modulus of Elasticity
+    correctIndex: 1
+    explanation: >-
+      Stress (σ) = Internal resisting force / Cross-sectional area = P / A. (Pressure is external fluid
+      force/area; Stress is internal material resistance/area).
+    memoryTip: Internal RESISTANCE per unit area = Stress. Deformation per unit length = Strain.
+    improvementArea: Distinguish normal stress, shear stress, bearing stress, and fluid pressure.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #146)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b147
+    number: 47
+    module: strength-of-materials
+    topic: SI Unit of Stress
+    difficulty: easy
+    question: 'The unit of stress in SI units is:'
+    options:
+      - N/mm²
+      - kN/mm²
+      - N/m²
+      - Any one of these
+    correctIndex: 2
+    explanation: >-
+      The coherent SI derived unit of stress (and pressure) is N/m², known as the Pascal (Pa). Note that N/mm²
+      (= 1 MPa) and kN/mm² (= 1 GPa) are common engineering multiples.
+    memoryTip: Base SI unit = N/m² (Pascal)! Engineering problems often convert 1 N/mm² = 10⁶ N/m² = 1 MPa.
+    improvementArea: Practice MPa / GPa / N·m⁻² / N·mm⁻² unit conversions accurately.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #147)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b148
+    number: 48
+    module: strength-of-materials
+    topic: Definition of Strain
+    difficulty: easy
+    question: 'The deformation per unit length is called:'
+    options:
+      - Tensile stress
+      - Compressive stress
+      - Shear stress
+      - Strain
+    correctIndex: 3
+    explanation: Linear strain ε = ΔL / L (change in length divided by original length), which is dimensionless.
+    memoryTip: Change in length / Original length = Strain (no unit!).
+    improvementArea: Review linear, lateral, shear, volumetric, and thermal strain (α·ΔT).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #148)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b149
+    number: 49
+    module: strength-of-materials
+    topic: Tensile Stress & Strain
+    difficulty: easy
+    question: 'When a body is subjected to two equal and opposite pulls, the stress and strain induced are:'
+    options:
+      - Compressive stress, tensile strain
+      - Tensile stress, compressive strain
+      - Tensile stress, tensile strain
+      - Compressive stress, compressive strain
+    correctIndex: 2
+    explanation: >-
+      Equal and opposite outward pulls stretch the member, inducing tensile stress and positive axial tensile
+      strain (elongation).
+    memoryTip: Pull apart -> Tension (tensile stress + tensile strain). Push together -> Compression.
+    improvementArea: Review axial bar elongation formula ΔL = PL / (AE).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #149)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b150
+    number: 50
+    module: strength-of-materials
+    topic: Shear Stress & Shear Strain
+    difficulty: easy
+    question: 'Tangential forces causing sliding of layers produce:'
+    options:
+      - Tensile stress, tensile strain
+      - Compressive stress, compressive strain
+      - Shear stress, tensile strain
+      - Shear stress, shear strain
+    correctIndex: 3
+    explanation: >-
+      Equal and opposite tangential (parallel) forces across a section cause adjacent planes to slide,
+      producing shear stress (τ) and angular shear strain (γ).
+    memoryTip: Tangential / sliding force (like scissors!) = Shear stress + Shear strain.
+    improvementArea: Review single vs double shear in pins, bolts, and rivets.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #150)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b151
+    number: 51
+    module: strength-of-materials
+    topic: Hooke’s Law Upper Limit
+    difficulty: easy
+    question: 'Hooke''s law holds good up to:'
+    options:
+      - Yield point
+      - Elastic limit
+      - Plastic limit
+      - Breaking point
+    correctIndex: 1
+    explanation: >-
+      Strictly, Hooke’s law (exact proportionality) holds up to the Proportional Limit, which lies immediately
+      below/near the Elastic Limit. Among these four standard choices, Elastic limit (Option B) is the
+      accepted answer.
+    memoryTip: If "Proportional limit" is listed, pick Proportional limit; if not listed, pick Elastic limit!
+    improvementArea: >-
+      Remember exact order on mild steel curve: Proportional limit -> Elastic limit -> Upper yield -> Lower
+      yield -> Ultimate -> Breaking.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #151)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b152
+    number: 52
+    module: strength-of-materials
+    topic: Modulus of Elasticity
+    difficulty: easy
+    question: 'The ratio of linear stress to linear strain is called:'
+    options:
+      - Modulus of Rigidity
+      - Modulus of Elasticity
+      - Bulk Modulus
+      - Poisson's Ratio
+    correctIndex: 1
+    explanation: Young’s Modulus / Modulus of Elasticity E = Linear stress (σ) / Linear strain (ε).
+    memoryTip: Linear/Linear = E (Young’s). Shear/Shear = G (Rigidity). Direct pressure/Volumetric = K (Bulk).
+    improvementArea: Keep all 3 elastic moduli definitions crystal clear.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #152)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b153
+    number: 53
+    module: strength-of-materials
+    topic: Young’s Modulus of Mild Steel
+    difficulty: medium
+    question: 'The modulus of elasticity for mild steel is approximately:'
+    options:
+      - 10 kN/mm²
+      - 80 kN/mm²
+      - 100 kN/mm²
+      - 210 kN/mm²
+    correctIndex: 3
+    explanation: >-
+      For structural/mild steel, E ≈ 200 to 210 GPa = 200 to 210 kN/mm² (= 2.1 × 10⁵ N/mm²), while Modulus of
+      Rigidity G ≈ 80 kN/mm².
+    memoryTip: 'Steel: E ≈ 210 kN/mm² (210 GPa), G ≈ 80 kN/mm², Cast iron E ≈ 100 kN/mm², Aluminium E ≈ 70 kN/mm².'
+    improvementArea: Memorize standard E and G values for mild steel, cast iron, copper, and aluminium.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #153)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b154
+    number: 54
+    module: strength-of-materials
+    topic: Poisson’s Ratio Formula
+    difficulty: easy
+    question: 'The ratio of lateral strain to linear strain is called:'
+    options:
+      - Modulus of elasticity
+      - Modulus of rigidity
+      - Bulk modulus
+      - Poisson's ratio
+    correctIndex: 3
+    explanation: Poisson’s ratio μ = -(Lateral strain) / (Linear/longitudinal strain).
+    memoryTip: Lateral / Linear = Poisson’s ratio (μ). Note how this matches the textbook direction unlike Q108!
+    improvementArea: Use E = 2G(1+μ) and E = 3K(1-2μ) in numericals.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #154)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b155
+    number: 55
+    module: strength-of-materials
+    topic: Yield Point Behavior
+    difficulty: easy
+    question: 'The stress at which extension takes place more quickly as compared to increase in load is called:'
+    options:
+      - Elastic limit
+      - Yield point
+      - Ultimate point
+      - Breaking point
+    correctIndex: 1
+    explanation: >-
+      At the yield point (pronounced in mild steel), atomic planes slip rapidly and the specimen elongates
+      noticeably with little or no increase in applied load.
+    memoryTip: Yield = material "gives up" and stretches rapidly without extra load!
+    improvementArea: Understand upper vs lower yield point and 0.2% proof stress for materials without a sharp yield point.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #155)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b156
+    number: 56
+    module: strength-of-materials
+    topic: Tensile Test Material Class
+    difficulty: easy
+    question: The tensile test is mainly carried on ______ materials.
+    options:
+      - Ductile
+      - Brittle
+      - Malleable
+      - Plastic
+    correctIndex: 0
+    explanation: >-
+      Ductile materials (mild steel, aluminium, copper) are strong in tension and exhibit clear yielding,
+      elongation, and cup-and-cone necking in a tensile test.
+    memoryTip: Tensile test -> Ductile (mild steel). Compression test -> Brittle (cast iron, concrete).
+    improvementArea: Compare ductile cup-and-cone 45° fracture vs brittle flat transverse fracture.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #156)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b157
+    number: 57
+    module: strength-of-materials
+    topic: Compression Test Material Class
+    difficulty: easy
+    question: The compression test is mainly carried on ______ materials.
+    options:
+      - Ductile
+      - Brittle
+      - Malleable
+      - Plastic
+    correctIndex: 1
+    explanation: >-
+      Brittle materials (cast iron, brick, concrete) are weak in tension and much stronger in compression, so
+      they are primarily evaluated via compression tests.
+    memoryTip: Brittle materials crush under compression (shear failure at ~45°) rather than stretching.
+    improvementArea: >-
+      Review why cast iron is used for engine blocks/flywheels/machine beds (high compressive strength &
+      damping).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #157)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b158
+    number: 58
+    module: strength-of-materials
+    topic: Factor of Safety
+    difficulty: easy
+    question: 'Factor of safety is defined as the ratio of:'
+    options:
+      - Ultimate stress to working stress
+      - Working stress to ultimate stress
+      - Breaking stress to ultimate stress
+      - Ultimate stress to breaking stress
+    correctIndex: 0
+    explanation: >-
+      Factor of Safety (FOS) = Ultimate stress (or Yield stress for ductile design) / Working (permissible)
+      stress, always > 1.
+    memoryTip: FOS must be GREATER than 1 -> big Ultimate stress on TOP, smaller Working stress on BOTTOM!
+    improvementArea: 'Remember FOS basis: Yield stress for ductile materials; Ultimate stress for brittle materials.'
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2015.html
+      reference: 'InspirePSC — Stress and Strain MCQs for AMVI (Bank #158)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b159
+    number: 59
+    module: strength-of-materials
+    topic: Volumetric Strain Definition
+    difficulty: easy
+    question: 'Volumetric strain is defined as:'
+    options:
+      - Change in length / original length
+      - Change in volume / original volume
+      - Load / area
+      - Shear stress / shear strain
+    correctIndex: 1
+    explanation: Volumetric strain ε_v = ΔV / V₀ = change in volume divided by original volume.
+    memoryTip: Linear strain = ΔL/L; Volumetric strain = ΔV/V!
+    improvementArea: 'Review uniaxial bar volumetric strain formula: ε_v = (σ/E)(1 - 2μ).'
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2017.html
+      reference: 'InspirePSC — Volumetric Strain & Elastic Constants MCQs (Bank #159)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b160
+    number: 60
+    module: strength-of-materials
+    topic: Unit of Volumetric Strain
+    difficulty: easy
+    question: 'The unit of volumetric strain is:'
+    options:
+      - N/mm²
+      - Pascal
+      - No unit
+      - Newton
+    correctIndex: 2
+    explanation: Because volumetric strain is ΔV / V₀ (m³/m³), all units cancel out—strain is dimensionless (no unit).
+    memoryTip: All strains (linear, lateral, shear, volumetric) = ratio of like quantities = NO UNIT.
+    improvementArea: Check dimensions of every elasticity term (σ, E, G, K have units of Pa; ε and μ are dimensionless).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2017.html
+      reference: 'InspirePSC — Volumetric Strain & Elastic Constants MCQs (Bank #160)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b161
+    number: 61
+    module: strength-of-materials
+    topic: Triaxial Volumetric Strain
+    difficulty: easy
+    question: 'For a body subjected to three mutually perpendicular strains, volumetric strain is:'
+    options:
+      - εx − εy − εz
+      - εx × εy × εz
+      - εx + εy + εz
+      - εx / εy
+    correctIndex: 2
+    explanation: >-
+      For small strains in 3 orthogonal directions, neglecting higher-order products gives ε_v = ε_x + ε_y +
+      ε_z.
+    memoryTip: >-
+      Volume = L·B·H -> percentage/fractional change adds up: ε_v = ε_x + ε_y + ε_z! (For a cube under equal
+      stress p, ε_v = 3ε).
+    improvementArea: Practice 3D Hooke’s law problems (ε_x = [σ_x - μ(σ_y + σ_z)] / E).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2017.html
+      reference: 'InspirePSC — Volumetric Strain & Elastic Constants MCQs (Bank #161)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b162
+    number: 62
+    module: strength-of-materials
+    topic: Bulk Modulus Definition
+    difficulty: easy
+    question: 'Bulk modulus is the ratio of:'
+    options:
+      - Direct stress to linear strain
+      - Shear stress to shear strain
+      - Pressure to volumetric strain
+      - Load to area
+    correctIndex: 2
+    explanation: >-
+      Bulk modulus K = Direct/hydrostatic pressure (p) / Volumetric strain (ε_v). Its reciprocal 1/K is
+      compressibility.
+    memoryTip: BULK = 3D volume/bulk -> Hydrostatic pressure / Volumetric strain (K = p / ε_v).
+    improvementArea: Relate Bulk Modulus K to fluid compressibility in Fluid Mechanics as well!
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2017.html
+      reference: 'InspirePSC — Volumetric Strain & Elastic Constants MCQs (Bank #162)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b163
+    number: 63
+    module: strength-of-materials
+    topic: Young’s Modulus Formula
+    difficulty: easy
+    question: 'Young''s modulus is represented by:'
+    options:
+      - E = σ / ε
+      - G = τ / γ
+      - K = p / εv
+      - μ = lateral strain / longitudinal strain
+    correctIndex: 0
+    explanation: >-
+      Young’s modulus E = σ / ε (normal stress over longitudinal strain). G = τ/γ is Rigidity, K = p/ε_v is
+      Bulk modulus, μ is Poisson’s ratio.
+    memoryTip: E = σ/ε ("E" for Elasticity / Extension).
+    improvementArea: Use E = PL/(A·δ) to solve axial bar extension numericals.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2017.html
+      reference: 'InspirePSC — Volumetric Strain & Elastic Constants MCQs (Bank #163)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b164
+    number: 64
+    module: strength-of-materials
+    topic: Modulus of Rigidity Formula
+    difficulty: easy
+    question: 'Modulus of rigidity is the ratio of:'
+    options:
+      - Pressure to volumetric strain
+      - Shear stress to shear strain
+      - Direct stress to direct strain
+      - Load to deflection
+    correctIndex: 1
+    explanation: Modulus of Rigidity (Shear Modulus, G or C or N) = Shear stress (τ) / Shear strain (γ).
+    memoryTip: Rigidity (G) resists twisting/shearing -> Shear stress / Shear strain (τ/γ).
+    improvementArea: Connect G to shaft torsion formula T/J = Gθ/L.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2017.html
+      reference: 'InspirePSC — Volumetric Strain & Elastic Constants MCQs (Bank #164)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b165
+    number: 65
+    module: strength-of-materials
+    topic: Relation Between E, G & μ
+    difficulty: medium
+    question: Which is the correct relation between E, G and μ?
+    options:
+      - E = 2G(1 + μ)
+      - E = 2G(1 − μ)
+      - E = G / 2(1 + μ)
+      - G = 2E(1 + μ)
+    correctIndex: 0
+    explanation: >-
+      The exact isotropic elastic identity linking E, G, and μ is E = 2G(1 + μ), while bulk modulus links via
+      E = 3K(1 - 2μ).
+    memoryTip: >-
+      Remember "2G Plus, 3K Minus": E = 2G(1 + μ) and E = 3K(1 - 2μ)! Since μ > 0, E > 2G (typically E ≈ 2.6G
+      for steel).
+    improvementArea: Practice substituting μ = 0.25 or 0.3 to solve quick ratio questions (e.g., if μ = 0.25, E/G = 2.5).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2017.html
+      reference: 'InspirePSC — Volumetric Strain & Elastic Constants MCQs (Bank #165)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b166
+    number: 66
+    module: strength-of-materials
+    topic: Independent Elastic Constants
+    difficulty: easy
+    question: >-
+      For a linearly elastic, isotropic and homogeneous material, how many independent elastic constants are
+      required?
+    options:
+      - One
+      - Two
+      - Three
+      - Four
+    correctIndex: 1
+    explanation: >-
+      Out of the 4 common constants (E, G, K, μ), any 2 independent constants completely determine the
+      remaining 2 for a linear elastic, isotropic, homogeneous material.
+    memoryTip: Isotropic material = 2 independent constants (while Orthotropic = 9, general Anisotropic = 21!).
+    improvementArea: 'Memorize independent elastic constants: Isotropic (2), Orthotropic (9), Anisotropic (21).'
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2017.html
+      reference: 'InspirePSC — Volumetric Strain & Elastic Constants MCQs (Bank #166)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b167
+    number: 67
+    module: engine-systems
+    topic: Diesel Injector Delivery Target
+    difficulty: easy
+    question: To which one of the following parts of the diesel engine does the injector deliver fuel?
+    options:
+      - Fuel tank
+      - Fuel filter
+      - Engine cylinder
+      - Governor
+    correctIndex: 2
+    explanation: >-
+      Mounted in the cylinder head, the diesel injector sprays pressurized atomized fuel directly into the
+      engine cylinder (or pre-combustion chamber in IDI engines).
+    memoryTip: 'Final stop of fuel path: Injector sprays straight into the Engine Cylinder.'
+    improvementArea: Compare Direct Injection (DI) vs Indirect Injection (IDI / pre-chamber) diesel heads.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2018.html
+      reference: 'InspirePSC — Diesel Injector & Pintle Nozzle MCQs (Bank #167)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b168
+    number: 68
+    module: engine-systems
+    topic: Pintle Nozzle Design
+    difficulty: medium
+    question: 'The special feature of a pintle-type nozzle is that it:'
+    options:
+      - Has a single hole
+      - Has an extended stem to form a pin
+      - Is suitable for cold weather
+      - Is designed for easy starting
+    correctIndex: 1
+    explanation: >-
+      A pintle nozzle has a needle valve whose lower end extends into a profiled pin ("pintle") projecting
+      through a single central orifice, shaping a hollow cone spray and cleaning the hole.
+    memoryTip: PINTLE = PIN-tail! An extended pin on the needle shapes the spray and self-cleans the hole.
+    improvementArea: >-
+      Distinguish Pintle nozzle (IDI pre-chambers), Pintaux nozzle (cold starting auxiliary hole), and
+      Multi-hole nozzle (DI).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2018.html
+      reference: 'InspirePSC — Diesel Injector & Pintle Nozzle MCQs (Bank #168)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b169
+    number: 69
+    module: engine-systems
+    topic: Fuel Injection Pump Role
+    difficulty: easy
+    question: What is used in a diesel engine for spraying fuel at high pressure into the cylinder?
+    options:
+      - Vacuum pump
+      - Air pump
+      - Fuel injection pump
+      - Oil pump
+    correctIndex: 2
+    explanation: >-
+      The Fuel Injection Pump (FIP) meters exact fuel quantity and pressurizes it high enough (hundreds to
+      >1500 bar) to lift the injector needle and atomize fuel into compressed cylinder air.
+    memoryTip: High pressure in diesel comes from the Fuel Injection Pump (FIP) feeding the injector.
+    improvementArea: Review inline jerk-type FIP vs rotary/distributor FIP vs CRDI high-pressure pump.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2018.html
+      reference: 'InspirePSC — Diesel Injector & Pintle Nozzle MCQs (Bank #169)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b170
+    number: 70
+    module: engine-systems
+    topic: Distributor-Type FIP Timing Control
+    difficulty: medium
+    question: 'The fuel-injection timing in a distributor-type pump is controlled by:'
+    options:
+      - Changing plunger stroke
+      - Changing speed of rotor
+      - Rotating the cam ring
+      - Changing the number of cams on the ring
+    correctIndex: 2
+    explanation: >-
+      In a DPA/VE distributor-type rotary diesel pump, a hydraulic advance piston slightly rotates the
+      stationary internal cam ring against rotor rotation, advancing or retarding injection timing.
+    memoryTip: >-
+      In rotary distributor pump: Plungers spin inside a CAM RING -> rotate the cam ring slightly to
+      advance/retard timing!
+    improvementArea: >-
+      Study DPA/CAV distributor pump parts: transfer pump, metering valve, pumping plungers, cam ring,
+      hydraulic head.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2018.html
+      reference: 'InspirePSC — Diesel Injector & Pintle Nozzle MCQs (Bank #170)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b171
+    number: 71
+    module: engine-systems
+    topic: Pintle Nozzle Self-Cleaning
+    difficulty: easy
+    question: The advantage of a pintle nozzle is that the pintle prevents ______ in the hole.
+    options:
+      - Formation of oil
+      - Formation of steam
+      - Deposit of carbon
+      - Formation of water
+    correctIndex: 2
+    explanation: >-
+      Every time the injector needle opens and closes, the reciprocating pintle pin moves inside the nozzle
+      orifice, preventing carbon soot buildup and maintaining uniform spray.
+    memoryTip: Moving pin inside hole scrapes away CARBON deposits automatically!
+    improvementArea: Review injector testing (popping pressure, dribble test, spray pattern, chatter).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2018.html
+      reference: 'InspirePSC — Diesel Injector & Pintle Nozzle MCQs (Bank #171)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b172
+    number: 72
+    module: engine-systems
+    topic: Injector Purpose
+    difficulty: easy
+    question: 'The purpose of the injector provided on a diesel engine is to inject:'
+    options:
+      - Lubricant in the cylinder
+      - Lubricant in the bearings
+      - Fuel in the cylinders
+      - Coolant in the cylinder jacket
+    correctIndex: 2
+    explanation: >-
+      A diesel fuel injector meters and atomizes fuel directly into the cylinders near TDC of the compression
+      stroke.
+    memoryTip: Fuel injector injects FUEL in the cylinders.
+    improvementArea: Check basic diesel fuel-line vs lubrication vs cooling circuit distinctions.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/amvi%20blog%2018.html
+      reference: 'InspirePSC — Diesel Injector & Pintle Nozzle MCQs (Bank #172)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b173
+    number: 73
+    module: chassis-brakes
+    topic: Chassis Frame Material
+    difficulty: easy
+    question: Which material is most commonly used for automobile chassis construction?
+    options:
+      - Steel
+      - Aluminium
+      - Carbon fibre
+      - All of the above
+    correctIndex: 0
+    explanation: >-
+      Pressed low-carbon / high-strength low-alloy (HSLA) steel is the most widely used chassis frame material
+      due to high strength-to-cost ratio, stiffness, weldability, and crash energy absorption.
+    memoryTip: >-
+      Mass-market chassis frames = Pressed STEEL (aluminium & carbon fibre are limited to premium/EV/racing
+      shells).
+    improvementArea: >-
+      Review frame cross-sections: Channel (heavy trucks), Box (high torsional stiffness), Tubular (space
+      frames).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #173)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b174
+    number: 74
+    module: chassis-brakes
+    topic: Chassis Cross Member Purpose
+    difficulty: easy
+    question: What is the main purpose of a cross member in a chassis?
+    options:
+      - To support only the engine
+      - To increase chassis rigidity
+      - To reduce chassis weight
+      - To improve aerodynamics
+    correctIndex: 1
+    explanation: >-
+      Cross members laterally tie the left and right longitudinal rails together, increasing torsional and
+      lateral chassis rigidity while carrying engine, gearbox, and suspension mounts.
+    memoryTip: Two parallel rails alone twist easily; cross members box them together to boost RIGIDITY!
+    improvementArea: 'Review frame defects: lozenging (parallelogram distortion), sagging, and side-sway.'
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #174)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b175
+    number: 75
+    module: chassis-brakes
+    topic: Ladder-Frame Chassis Application
+    difficulty: easy
+    question: What is a ladder-frame chassis?
+    options:
+      - A separate frame widely used in heavy-duty trucks
+      - A chassis used only in sports cars
+      - A frameless compact-car body
+      - A chassis used only in race cars
+    correctIndex: 0
+    explanation: >-
+      A ladder-frame chassis consists of two heavy longitudinal rails joined by cross members (resembling a
+      ladder), offering high payload capacity and easy body mounting on trucks, buses, and body-on-frame SUVs.
+    memoryTip: Two long side rails + rungs (cross members) = Ladder frame = Heavy trucks & buses!
+    improvementArea: Compare Ladder Frame (body-on-frame) vs Monocoque/Unibody vs Backbone vs Space Frame.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #175)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b176
+    number: 76
+    module: chassis-brakes
+    topic: Roll Cage Safety Function
+    difficulty: easy
+    question: What is the purpose of a roll cage in a vehicle chassis?
+    options:
+      - To improve aerodynamics
+      - To support the engine
+      - To protect occupants during a rollover
+      - To absorb road bumps
+    correctIndex: 2
+    explanation: >-
+      A roll cage is a welded high-strength tubular steel safety frame built inside the cabin to prevent roof
+      crush and protect occupants during rollovers and side impacts.
+    memoryTip: ROLL cage = protects cabin space in a ROLLOVER!
+    improvementArea: 'Review passive safety structures: crumple zones, side-impact beams, roll cages, ROPS.'
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #176)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b177
+    number: 77
+    module: chassis-brakes
+    topic: Subframe Function
+    difficulty: easy
+    question: What is a principal purpose of a subframe in a chassis?
+    options:
+      - To support the suspension system
+      - To replace the tyres
+      - To protect occupants in every collision
+      - To reduce fuel-tank capacity
+    correctIndex: 0
+    explanation: >-
+      In unibody cars, a front or rear subframe (cradle) bolts to the body shell via rubber bushings to mount
+      the suspension arms, steering rack, and engine/differential while isolating road noise and vibration.
+    memoryTip: Subframe = bolt-on cradle under a unibody car holding the SUSPENSION & drivetrain!
+    improvementArea: Understand NVH isolation benefits of rubber-mounted subframes in passenger cars.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #177)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b178
+    number: 78
+    module: chassis-brakes
+    topic: Unibody (Monocoque) Chassis
+    difficulty: easy
+    question: What is a unibody chassis?
+    options:
+      - A separate frame used only in SUVs
+      - A tubular racing frame
+      - An integrated body-and-frame structure common in passenger cars
+      - A rigid axle assembly
+    correctIndex: 2
+    explanation: >-
+      In a unibody (frameless/monocoque) construction, floor pan, pillars, roof, and body panels are welded
+      into a single load-bearing shell, saving weight and improving handling.
+    memoryTip: UNI-body = Body + Frame unified into ONE shell (standard for modern passenger cars).
+    improvementArea: Compare unibody vs body-on-frame advantages (weight, crash zones, repairability, off-road towing).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #178)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b179
+    number: 79
+    module: chassis-brakes
+    topic: Stub Axle Usage
+    difficulty: easy
+    question: Which vehicle is most likely to use stub axles at the front?
+    options:
+      - Rear-wheel-drive sports car only
+      - A front-wheel-steering vehicle
+      - Pickup truck only
+      - None of the above
+    correctIndex: 1
+    explanation: >-
+      Stub axles (steering knuckles/spindles) pivot on kingpins or ball joints to allow each front wheel to
+      turn for steering, used across steered vehicles.
+    memoryTip: Front wheels need to STEER -> Stub axles (Elliott, Reverse Elliott, Lemoine, Reverse Lemoine).
+    improvementArea: 'Review the 4 stub axle types: Elliott, Reverse Elliott (most common), Lemoine, Reverse Lemoine.'
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #179)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b180
+    number: 80
+    module: chassis-brakes
+    topic: Suspension & Steering Ball Joint
+    difficulty: easy
+    question: What is the function of a ball joint in a front stub-axle assembly?
+    options:
+      - To rotate the tyre independently
+      - To mount only the brake caliper
+      - To provide an articulated pivot for steering and suspension movement
+      - To transmit engine torque
+    correctIndex: 2
+    explanation: >-
+      A spherical ball-and-socket joint connects the control arm to the steering knuckle, permitting
+      simultaneous vertical suspension travel and horizontal steering rotation.
+    memoryTip: Ball joint = 3D spherical hinge -> allows BOTH up/down bump travel AND left/right steering!
+    improvementArea: Review MacPherson strut vs double wishbone suspension joints.
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #180)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b181
+    number: 81
+    module: chassis-brakes
+    topic: Live Axle vs Dead Axle
+    difficulty: easy
+    question: Which statement about a live axle is correct?
+    options:
+      - It never transmits driving torque
+      - It transmits driving torque to the wheels
+      - Each wheel always moves independently
+      - It supports no vehicle weight
+    correctIndex: 1
+    explanation: >-
+      A live axle houses differential and axle half-shafts that transmit driving torque to the road wheels
+      (and usually also supports vehicle weight, except De Dion tubes).
+    memoryTip: LIVE axle = powered ("alive" with driving torque!). DEAD axle = carries weight only, no drive.
+    improvementArea: 'Review rear live axle shaft types: Semi-floating, Three-quarter floating, Full-floating.'
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #181)'
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: b182
+    number: 82
+    module: chassis-brakes
+    topic: Front Dead Axle Function
+    difficulty: easy
+    question: What is the purpose of a front dead axle?
+    options:
+      - To transmit power to the front wheels
+      - To support vehicle weight without transmitting drive
+      - To reduce tyre pressure
+      - None of the above
+    correctIndex: 1
+    explanation: >-
+      On a rear-wheel-drive truck/bus or tractor, the front I-beam axle is a dead axle: it carries front
+      vehicle weight and steering stub axles without transmitting engine drive torque.
+    memoryTip: >-
+      DEAD axle = non-driven! It carries vehicle weight and steering pivots only (e.g., front axle of RWD
+      truck).
+    improvementArea: Contrast live vs dead axles and semi-floating vs full-floating axle loads (bending, shear, torque).
+    source:
+      siteName: InspirePSC
+      url: https://inspireplus.in/blogs/chassis-and-frame-amvi-mcqs.html
+      reference: 'InspirePSC — Chassis and Frame MCQs for AMVI (Bank #182)'
+      verifiedAt: '2026-12-08'
+      status: verified

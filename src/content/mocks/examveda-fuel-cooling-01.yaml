@@ -1,0 +1,446 @@
+# Examveda Unit V/VIII Bank — Fuel Supply (10 Qs) & Cooling/Lubrication (10 Qs)
+# Technically verified against IC engine & cooling textbooks
+
+slug: examveda-fuel-cooling-01
+title: Examveda — Fuel Supply, Cooling & Lubrication (20 Qs)
+subtitle: AMVI Unit V/VIII Targeted Practice · CRDI, Alcohol Cetane, Radiator Cap, Fan Belt & Thermal Conductivity · Examveda Bank
+paperType: practice-bank
+categoryNo: Unit V · Fuel, Cooling & Lube
+totalQuestions: 20
+totalMarks: 20
+durationSeconds: 1080
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 20
+sourceCollectionNote: 'Compiled from Examveda Automobile Engineering sets: "Fuel Supply System" (10 Qs) & "Cooling and Lubrication in Automobile" (10 Qs).'
+officialLinks:
+  - label: Examveda — Fuel Supply System
+    url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+    fileNote: Questions 1–10
+  - label: Examveda — Cooling & Lubrication
+    url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+    fileNote: Questions 11–20
+lastVerified: '2026-12-08'
+order: 10
+questions:
+  - id: evfc-q001
+    number: 1
+    module: engine-systems
+    topic: Fuel Self-Ignition Temperature & Knocking
+    difficulty: medium
+    question: A fuel will detonate less if it has
+    options:
+      - Higher self ignition temperature
+      - Lower self ignition temperature
+      - Unpredictable
+      - None of the above
+    correctIndex: 0
+    explanation: In spark-ignition (petrol) engines, detonation happens when unburned end-gas spontaneously auto-ignites before the flame front arrives — fuels with a HIGHER Self-Ignition Temperature (SIT, i.e. high Octane) resist premature knock.
+    memoryTip: SI Petrol Knock Resistance (High Octane) = HIGHER Self-Ignition Temperature! (CI Diesel is opposite!).
+    improvementArea: 'Remember opposite ignition requirements: Petrol wants HIGH SIT (no pre-knock); Diesel wants LOW SIT (short delay).'
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q002
+    number: 2
+    module: engine-systems
+    topic: Electric Fuel Pump Mechanisms
+    difficulty: easy
+    question: The type of electric fuel pump is
+    options:
+      - Diaphragm type
+      - Bellows type
+      - Both A and B
+      - None of these
+    correctIndex: 2
+    explanation: Classic external electric low-pressure fuel lift pumps (like SU/Autopulse designs) use solenoid-actuated reciprocating DIAPHRAGM or flexible metallic BELLOWS chambers (modern EFI uses in-tank turbine/roller pumps).
+    memoryTip: Electric mechanical-pulse lift pumps = Diaphragm OR Bellows -> Both A and B!
+    improvementArea: Compare mechanical cam-driven diaphragm pumps vs electric SU/roller-vane in-tank EFI pumps.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q003
+    number: 3
+    module: engine-systems
+    topic: IC Engine Combustion Location
+    difficulty: easy
+    question: In an IC engine fuel is burnt
+    options:
+      - Outside the cylinder
+      - Inside the cylinder
+      - Not burnt anywhere
+      - None of the above
+    correctIndex: 1
+    explanation: An Internal Combustion (IC) engine oxidizes fuel directly INSIDE the working cylinder/combustion chamber so expanding products directly drive the piston (unlike external combustion steam/Stirling engines).
+    memoryTip: I.C. = INTERNAL Combustion = burns INSIDE cylinder!
+    improvementArea: 'Classify heat engines: IC (Otto/Diesel/Gas turbine) vs EC (Steam boiler/Stirling).'
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q004
+    number: 4
+    module: engine-systems
+    topic: Automotive Fuel Line Materials
+    difficulty: easy
+    question: What is the material for fuel lines?
+    options:
+      - Copper
+      - Steel
+      - Both A and B
+      - None of these
+    correctIndex: 2
+    explanation: Rigid underbody fuel supply/return lines use corrosion-resistant coated STEEL (Bundy-weld) or annealed COPPER tubing connected with flexible elastomeric hoses near the vibrating engine.
+    memoryTip: Rigid fuel pipes = Coated STEEL or annealed COPPER -> Both A and B!
+    improvementArea: Distinguish rigid fuel lines (steel/copper/nylon) from high-pressure CRDI stainless steel rails.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q005
+    number: 5
+    module: modern-tech-emissions
+    topic: Why Alcohols Struggle in Diesel Engines
+    difficulty: medium
+    question: Alcohols are unsuitable as diesel engine fuels because
+    options:
+      - The cetane number of alcohol fuels is very low which prevents their ignition by compression
+      - The cetane number of alcohol fuels is very high which prevents their ignition by compression
+      - Both A and B
+      - None of the above
+    correctIndex: 0
+    explanation: Methanol and ethanol possess high octane (~100+) but ultra-low cetane numbers (~3–15), making them refuse to auto-ignite reliably by compression heating alone in CI diesel engines without ignition improvers or glow assistance.
+    memoryTip: Alcohols have high OCTANE -> ultra-LOW CETANE -> won’t compression-ignite cleanly in diesels!
+    improvementArea: Revise Octane vs Cetane trade-off for petrol, diesel, ethanol/E20, and biodiesel.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q006
+    number: 6
+    module: modern-tech-emissions
+    topic: Common Rail Constant High Pressure System
+    difficulty: easy
+    question: Which diesel system supplies high-pressure diesel fuel to all of the injectors all of the time?
+    options:
+      - Distributor type fuel injection system
+      - Inline pump fuel injection system
+      - Common rail fuel injection system
+      - Rotary fuel injection system
+    correctIndex: 2
+    explanation: A Common Rail Fuel Injection (CRDI) pump continuously keeps a shared manifold rail pressurized independently of engine RPM, delivering constant high-pressure fuel to every injector ready for electronic solenoid/piezo actuation.
+    memoryTip: Pressure stored continuously in one manifold feeding ALL injectors = COMMON RAIL!
+    improvementArea: Compare inline Jerk pumps, rotary distributor pumps, unit injectors, and CRDI.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q007
+    number: 7
+    module: engine-systems
+    topic: Primary Automotive Fuel Feed Method
+    difficulty: easy
+    question: The most widely used fuel supply system for car engines is the
+    options:
+      - Gravity system
+      - Pressure system
+      - Vacuum system
+      - Pump system
+    correctIndex: 3
+    explanation: With fuel tanks mounted safely under the rear floor below engine height, modern and classic cars use a forced PUMP fuel supply system (while gravity feed is confined mostly to motorcycles).
+    memoryTip: Car fuel tank sits low at the back -> needs a PUMP system to feed engine!
+    improvementArea: 'List the 4 classic fuel-feed layouts: Gravity (bikes), Vacuum (vintage), Pressure, and Pump (cars).'
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q008
+    number: 8
+    module: engine-systems
+    topic: Petrol Engine Induction & Feed Components
+    difficulty: easy
+    question: Which of the following is the fuel feed system of a petrol engine?
+    options:
+      - Carburettor
+      - Intake manifold
+      - Fuel lines
+      - All are correct
+    correctIndex: 3
+    explanation: In a traditional SI engine, fuel lines convey petrol from tank to carburettor, the carburettor atomizes and meters it into air, and the intake manifold distributes the air-fuel charge to each cylinder.
+    memoryTip: Petrol induction & feed path = Fuel lines -> Carburettor -> Intake manifold -> All!
+    improvementArea: Trace full fuel + air path differences between carburetted, MPFI port-injected, and GDI engines.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q009
+    number: 9
+    module: engine-systems
+    topic: Positive-Displacement & Dynamic Superchargers
+    difficulty: easy
+    question: Which of the following is correct for superchargers?
+    options:
+      - Centrifugal type
+      - Vane type
+      - Roots air blower type
+      - All are correct
+    correctIndex: 3
+    explanation: Mechanically crank-driven superchargers boost intake air density using centrifugal impellers, sliding-vane rotors, twin-lobe/three-lobe Roots blowers, or Lysholm twin-screw compressors.
+    memoryTip: 'Supercharger families: Centrifugal, Vane, Roots blower -> All are correct!'
+    improvementArea: Distinguish mechanically driven Superchargers vs exhaust-driven Turbochargers.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q010
+    number: 10
+    module: modern-tech-emissions
+    topic: Common Gasoline Fuel Additives
+    difficulty: easy
+    question: What is the gasoline additive?
+    options:
+      - Tetraethyl lead
+      - Oxidation inhibitors
+      - Anti-icers
+      - All are correct
+    correctIndex: 3
+    explanation: Gasoline blends historically/currently employ anti-knock additives (historically TEL, now MTBE/ethanol/manganese blends), oxidation/gum inhibitors, anti-icers, corrosion inhibitors, and injector detergents.
+    memoryTip: Petrol additives cover anti-knock + gum oxidation inhibitors + anti-icers -> All!
+    improvementArea: Know environmental phase-out of Tetraethyl Lead (TEL) due to catalyst poisoning and neurotoxicity.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-fuel-supply-system/
+      reference: Examveda — "Fuel Supply System" · Q10
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q011
+    number: 11
+    module: engine-systems
+    topic: Consequences of Engine Overheating
+    difficulty: easy
+    question: Running engine too hot will result in
+    options:
+      - Pre-ignition
+      - Detonation
+      - Knocking
+      - All are correct
+    correctIndex: 3
+    explanation: Excess cylinder head/valve hotspot temperatures trigger premature surface ignition (pre-ignition), violent end-gas auto-ignition (detonation/knocking), oil film breakdown, and piston seizure.
+    memoryTip: Overheated cylinder -> glowing hotspots + end-gas auto-ignition = Pre-ignition, Detonation & Knocking!
+    improvementArea: Distinguish Pre-ignition (before spark) vs Detonation/Knock (after spark in unburned end gas).
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q11
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q012
+    number: 12
+    module: engine-systems
+    topic: Engine Pump Cooling Loop Classification
+    difficulty: medium
+    question: The type of pump circulation system is
+    options:
+      - Open system
+      - High pressure system
+      - Both A and B
+      - None of these
+    correctIndex: 3
+    explanation: Automotive forced-circulation cooling systems are CLOSED, LOW-PRESSURE pressurized loops (typically 0.9–1.2 bar gauge above atmospheric, neither an open atmospheric loop nor an industrial high-pressure hydraulic system).
+    memoryTip: Car water cooling = CLOSED + mild low pressure (~1 bar) -> neither Open nor High-pressure!
+    improvementArea: Review pressurized closed cooling loop physics (1 bar pressure raises water boiling point to ~120 °C).
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q12
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q013
+    number: 13
+    module: engine-systems
+    topic: Two-Way Radiator Pressure Cap Valves
+    difficulty: easy
+    question: The radiator cap contains a
+    options:
+      - Pressure valve
+      - Thermostat valve
+      - Blow-off valve
+      - Pressure and vacuum valve
+    correctIndex: 3
+    explanation: 'A radiator cap incorporates TWO spring-loaded valves: a PRESSURE relief valve opening at ~0.9–1.2 bar to vent hot expansion into the overflow tank, and a smaller VACUUM valve letting coolant siphon back as the engine cools without collapsing radiator hoses.'
+    memoryTip: 'Radiator cap = 2-way guard: PRESSURE valve (hot out) + VACUUM valve (cool back in)!'
+    improvementArea: Understand what happens if either the pressure spring or vacuum valve sticks.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q13
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q014
+    number: 14
+    module: engine-systems
+    topic: Causes of Poor Coolant Circulation
+    difficulty: easy
+    question: What is the possible cause of poor circulation?
+    options:
+      - Restriction in system
+      - Loose fan belt
+      - Both
+      - None
+    correctIndex: 2
+    explanation: Sludge/scale blockages (or stuck-closed thermostat) restrict flow, while a loose/slipping water-pump drive belt slows impeller RPM — both cause overheating via poor coolant circulation.
+    memoryTip: Slow coolant flow = clogged passages/radiator OR slipping water-pump fan belt -> Both!
+    improvementArea: 'Troubleshoot cooling symptoms systematically: belt, thermostat, radiator fins, cap, head gasket.'
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q14
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q015
+    number: 15
+    module: engine-systems
+    topic: Radiator Cooling Fan Blade Configurations
+    difficulty: easy
+    question: Fan is fitted behind radiator which can have ______ blades.
+    options:
+      - '4'
+      - '5'
+      - '6'
+      - Any of them
+    correctIndex: 3
+    explanation: Radiator cooling fans commonly use 4, 5, 6, or asymmetrical multi-blade profiles (odd or unevenly pitched blades reduce acoustic resonance/whine) depending on engine cooling airflow requirements.
+    memoryTip: Radiator fans use 4, 5, 6, or more blades depending on airflow & noise -> Any of them!
+    improvementArea: Compare rigid belt-driven fans, thermostatic viscous-clutch fans, and ECU electric shroud fans.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q15
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q016
+    number: 16
+    module: engine-systems
+    topic: Physical State Classification of Lubricants
+    difficulty: easy
+    question: How are lubricants classified?
+    options:
+      - Liquid
+      - Semi-liquid
+      - Solid
+      - All of these
+    correctIndex: 3
+    explanation: Engineering lubricants are categorized by physical state into Liquid (mineral/synthetic engine & gear oils), Semi-liquid/Semi-solid (chassis/bearing greases), and Solid (graphite, MoS₂, PTFE dry films).
+    memoryTip: 'Lubricants span all 3 states: Liquid (oil), Semi-solid (grease), Solid (graphite/MoS₂)!'
+    improvementArea: 'Match each lubricant class to vehicle zones: engine/gearbox (liquid), wheel hubs/U-joints (grease), dry locks (solid).'
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q16
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q017
+    number: 17
+    module: engine-systems
+    topic: Primary Driver of Oil Viscosity Shifts
+    difficulty: easy
+    question: The main cause for changes in oil viscosity is
+    options:
+      - Humidity
+      - Temperature
+      - Vibration
+      - Contamination
+    correctIndex: 1
+    explanation: Liquid lubricating oil viscosity drops sharply as TEMPERATURE rises (molecules gain kinetic energy to overcome cohesive shear), which is why Viscosity Index (VI) improvers and multigrade ratings (10W-30) matter.
+    memoryTip: Hot oil = THIN; Cold oil = THICK -> TEMPERATURE governs viscosity most strongly!
+    improvementArea: Relate Viscosity Index (VI) to multigrade polymer additives.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q17
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q018
+    number: 18
+    module: engine-systems
+    topic: Classification of Lard Oil
+    difficulty: easy
+    question: Lard oil is a
+    options:
+      - Solid lubricant
+      - Liquid lubricant
+      - Both A and B
+      - None of these
+    correctIndex: 1
+    explanation: Rendered animal/vegetable fatty cutting/compounding oils such as lard oil are LIQUID lubricants historically used in metalworking and boundary-lubrication oiliness compounding (now replaced in engines by mineral/synthetic oils).
+    memoryTip: Lard OIL = LIQUID lubricant (grease = semi-solid; graphite = solid)!
+    improvementArea: Distinguish mineral oils, synthetic PAO/ester oils, fatty oils (castor/lard), greases, and solid lubricants.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q18
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q019
+    number: 19
+    module: engine-systems
+    topic: Advantages of Liquid-Cooled Engines
+    difficulty: easy
+    question: What is the advantage of a water cooled system?
+    options:
+      - Quick transfer of heat
+      - Less engine sound
+      - Easier method to control temperature
+      - All of the above
+    correctIndex: 3
+    explanation: Water/glycol jackets transfer heat rapidly with uniform cylinder temperatures, dampen combustion/piston noise better than thin air fins, and permit tight thermostatic temperature control across climates.
+    memoryTip: Water cooling = faster uniform heat removal + quieter jackets + precise thermostat -> All!
+    improvementArea: Weigh liquid-cooled pros (quiet, compact spacing, precise T) vs air-cooled pros (light, zero leaks/freeze).
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q19
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evfc-q020
+    number: 20
+    module: engine-systems
+    topic: Best Thermal Conductor Among Engine Metals
+    difficulty: easy
+    question: Which of the following is a much better heat conductor?
+    options:
+      - Cast iron
+      - Steel
+      - Aluminium
+      - None of these
+    correctIndex: 2
+    explanation: Aluminium (~160–220 W/(m·K)) conducts heat roughly 3 to 4 times faster than cast iron or carbon steel (~45–55 W/(m·K)), letting aluminium cylinder heads and pistons reject combustion heat quickly to curb knock.
+    memoryTip: Thermal conductivity champion in engine blocks/heads/pistons = ALUMINIUM (~3–4× iron/steel)!
+    improvementArea: Understand why aluminium cylinder heads allow higher compression ratios than cast-iron heads.
+    source:
+      siteName: Examveda — Fuel & Cooling
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-cooling-and-lubrication-in-automobile/
+      reference: Examveda — "Cooling and Lubrication in Automobile" · Q20
+      verifiedAt: '2026-12-08'
+      status: verified

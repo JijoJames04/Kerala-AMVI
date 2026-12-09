@@ -1,0 +1,2489 @@
+slug: kerala-psc-mtsi-059-2025
+title: Kerala PSC MTSI 059/2025/OL — Official Paper & Provisional Key
+subtitle: >-
+  Complete 100-Question Motor Transport Sub Inspector Paper (Held 24.06.2025 · Cat. 090/2024) — High-overlap
+  AMVI technical, IC engines, EV & Driving Regulations 2017
+paperType: pyq-verified
+paperCode: 059/2025/OL
+categoryNo: 090/2024 (Motor Transport Sub Inspector)
+examDate: 24.06.2025
+totalQuestions: 100
+totalMarks: 100
+durationSeconds: 5400
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: true
+verifiedQuestionCount: 100
+sourceCollectionNote: >-
+  Parsed from Kerala PSC 059/2025/OL (24.06.2025) & Provisional Answer Key (59-2025.pdf); audited for
+  mechanics/thermal numerical edge cases (Q29, Q30, Q44 flagged for final key check).
+officialLinks:
+  - label: Official 059/2025/OL Question & Provisional Key PDF
+    url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+    fileNote: 59-2025.pdf · 100 Qs
+lastVerified: '2026-12-08'
+order: 2
+questions:
+  - id: q1
+    number: 1
+    module: industrial-production
+    topic: Scientific Management — Taylor
+    difficulty: easy
+    question: According to Frederick Taylor, what was the primary goal of scientific management?
+    options:
+      - To increase worker autonomy
+      - To prioritize social responsibility over profit
+      - To increase worker morale
+      - To increase efficiency and productivity
+    correctIndex: 3
+    explanation: >-
+      F.W. Taylor’s Scientific Management aimed to maximize industrial efficiency and worker/machine
+      productivity through time-and-motion study and standardized methods.
+    memoryTip: Taylor = Father of Scientific Management = Efficiency & Productivity.
+    improvementArea: Review Industrial Engineering management pioneers (Taylor, Gilbreth, Gantt, Fayol).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q2
+    number: 2
+    module: industrial-production
+    topic: Wage Concepts — Real Wage
+    difficulty: easy
+    question: Which type of wage reflects the actual purchasing power of money earned?
+    options:
+      - Prevailing Wage
+      - Nominal Wages
+      - Real Wage
+      - Minimum Wage
+    correctIndex: 2
+    explanation: >-
+      Nominal (money) wage is the cash amount paid; Real Wage adjusts nominal wages for price inflation,
+      measuring actual purchasing power of goods and services.
+    memoryTip: Nominal = Face cash value; Real = Actual buying power!
+    improvementArea: Distinguish Nominal, Real, Living, Fair, and Minimum wages.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q3
+    number: 3
+    module: industrial-production
+    topic: PERT vs CPM Comparison
+    difficulty: medium
+    question: Which of the following is NOT a key difference between PERT and CPM?
+    options:
+      - >-
+        PERT focuses on time management and risk assessment, while CPM emphasizes cost optimization and
+        resource allocation
+      - PERT uses probabilistic time estimates, while CPM uses deterministic estimates
+      - PERT is event-oriented and CPM is activity-oriented
+      - PERT allows for project crashing and CPM does not
+    correctIndex: 3
+    explanation: >-
+      Actually CPM (Critical Path Method) specifically supports time-cost trade-off / project crashing using
+      cost slopes, whereas PERT uses three probabilistic time estimates (to, tm, tp) without cost crashing—so
+      D states the opposite and is NOT true.
+    memoryTip: >-
+      Remember: CPM = Cost/Crashing + Deterministic + Activity-oriented; PERT = Probabilistic (3 times) +
+      Event-oriented!
+    improvementArea: Revise PERT expected time t_e = (t_o + 4t_m + t_p)/6 and CPM crashing slope.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q4
+    number: 4
+    module: industrial-production
+    topic: Transportation Problem — IBFS Methods
+    difficulty: medium
+    question: >-
+      Which of the following is not a method to find an initial basic feasible solution in a transportation
+      problem?
+    options:
+      - Least Cost Method (LCM)
+      - North-West Corner Rule
+      - MODI Method
+      - Vogel's Approximation Method
+    correctIndex: 2
+    explanation: >-
+      NWCR, LCM, and VAM find the Initial Basic Feasible Solution (IBFS); MODI (Modified Distribution / u-v
+      method) tests and optimizes an existing IBFS for optimality.
+    memoryTip: IBFS = NWCR, LCM, VAM. Optimality check = MODI & Stepping Stone!
+    improvementArea: Review OR Transportation & Assignment (Hungarian) methods.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q5
+    number: 5
+    module: industrial-production
+    topic: EOQ Inventory Sensitivity
+    difficulty: easy
+    question: What happens to the EOQ if the holding cost increases?
+    options:
+      - A decrease in EOQ
+      - An increase in EOQ
+      - No change in EOQ
+      - A decrease in ordering cost
+    correctIndex: 0
+    explanation: >-
+      Since EOQ = √(2·D·C_o / C_h), holding/carrying cost C_h is in the denominator—higher holding cost
+      reduces the optimal Economic Order Quantity.
+    memoryTip: 'EOQ = √(2·D·Co / Ch): Holding cost Ch is underneath -> Ch UP means EOQ DOWN!'
+    improvementArea: Practice EOQ sensitivity questions with demand D, ordering cost Co, and holding cost Ch.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q6
+    number: 6
+    module: industrial-production
+    topic: Continuous Production Systems
+    difficulty: easy
+    question: >-
+      Which production method is best suited for industries producing products like oil, chemicals, or
+      pharmaceuticals?
+    options:
+      - Serial production
+      - Mass production
+      - Batch production
+      - Continuous production
+    correctIndex: 3
+    explanation: >-
+      Refineries, chemical plants, and bulk process industries operate 24/7 with uninterrupted material flow
+      via Continuous (Process) Production.
+    memoryTip: Oil, chemicals, cement, steel -> 24/7 Continuous Flow Production.
+    improvementArea: Compare Job, Batch, Mass, and Continuous production layouts.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q7
+    number: 7
+    module: industrial-production
+    topic: Work Measurement — Normal Time
+    difficulty: easy
+    question: What is the correct formula to calculate normal time in time study?
+    options:
+      - Normal Time = Observed Time × (1 + Performance Rating)
+      - Normal Time = Observed Time × Performance Rating
+      - Normal Time = Standard Time × Performance Rating
+      - Normal Time = Observed Time / Performance Rating
+    correctIndex: 1
+    explanation: >-
+      Normal Time = Observed Time × (Performance Rating % / 100), and Standard Time = Normal Time × (1 +
+      Allowances) or Normal Time / (1 - Allowances).
+    memoryTip: Normal Time = Observed × Rating; Standard Time adds Personal/Fatigue/Delay Allowances!
+    improvementArea: 'Memorize Work Study formulas: Normal Time vs Standard Time.'
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q8
+    number: 8
+    module: industrial-production
+    topic: Quality Control — Control Charts
+    difficulty: easy
+    question: What is the purpose of a control chart in quality control?
+    options:
+      - To monitor the stability of a process over time
+      - To set acceptance criteria for products
+      - To make a statistically valid judgement about the quality of a lot
+      - To measure the average defect rate
+    correctIndex: 0
+    explanation: >-
+      Shewhart control charts (X-bar/R, p, c) plot sample statistics over time against UCL/LCL to distinguish
+      random common-cause variation from assignable causes (process stability).
+    memoryTip: Acceptance sampling judges a finished LOT; Control Chart monitors PROCESS STABILITY over time!
+    improvementArea: Review variable charts (X-bar, R) vs attribute charts (p, np, c, u).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q9
+    number: 9
+    module: industrial-production
+    topic: Quality Control vs Quality Assurance
+    difficulty: easy
+    question: What is the main difference between quality control (QC) and quality assurance (QA)?
+    options:
+      - QC is proactive, while QA is reactive
+      - QC focuses on identifying defects, while QA focuses on preventing them
+      - QC is prevention-oriented, while QA is detection and correction-oriented
+      - QA is product-oriented, while QC is process-oriented
+    correctIndex: 1
+    explanation: >-
+      QA is process-oriented and proactive (preventing defects via standards/audits); QC is product-oriented
+      and reactive (inspecting/testing outputs to detect defects).
+    memoryTip: QA = Assurance/Prevention (Process); QC = Control/Detection (Product).
+    improvementArea: Keep QA vs QC distinctions clear.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q10
+    number: 10
+    module: industrial-production
+    topic: Lathe Machining Time Formula
+    difficulty: easy
+    question: Which formula is used to calculate machining time in a lathe operation?
+    options:
+      - Time = Length × Feed × RPM
+      - Time = Feed / (Length × RPM)
+      - Time = RPM / (Length × Feed)
+      - Time = Length / (Feed × RPM)
+    correctIndex: 3
+    explanation: Feed velocity = f (mm/rev) × N (rev/min) = f·N (mm/min). Thus machining time T = Cut Length L / (f × N).
+    memoryTip: 'Time = Distance / Speed = Length / (Feed/rev × RPM)! Check units: mm / (mm/rev × rev/min) = min.'
+    improvementArea: Use dimensional unit checks on machining time & MRR formulas.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q10
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q11
+    number: 11
+    module: industrial-production
+    topic: Foundry Hand Tools — Gate Cutter
+    difficulty: easy
+    question: In foundry practice, which tool is used to make impressions for gates and runners in sand molds?
+    options:
+      - Rammers
+      - Trowels
+      - Gate cutter
+      - Strike-off bar
+    correctIndex: 2
+    explanation: >-
+      A U-shaped sheet-metal gate cutter scoops sand channels to form ingates/runners connecting the sprue
+      basin to the mould cavity.
+    memoryTip: Cut gates & runners = Gate cutter! (Strike-off bar levels top sand; Rammer packs sand).
+    improvementArea: Review foundry tools and gating system elements (pouring basin, sprue, runner, gate, riser).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q11
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q12
+    number: 12
+    module: industrial-production
+    topic: Welding Distortion / Warping Cause
+    difficulty: easy
+    question: In welding, excessive warping is mainly caused by
+    options:
+      - Slow cooling
+      - Fast cooling
+      - Uneven heating
+      - Uniform heating
+    correctIndex: 2
+    explanation: >-
+      Localized intense arc heat followed by non-uniform thermal expansion and contraction creates residual
+      stresses that distort/warp the weldment.
+    memoryTip: Warping = UNEVEN heating & cooling causing unequal expansion/contraction!
+    improvementArea: Review welding distortion control (back-step welding, skip welding, tacking, jigs).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q12
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q13
+    number: 13
+    module: industrial-production
+    topic: Orthogonal Metal Cutting
+    difficulty: easy
+    question: In orthogonal cutting, the cutting edge of the tool remains
+    options:
+      - Inclined to the direction of tool travel
+      - Perpendicular to the direction of tool travel
+      - Parallel to the direction of tool travel
+      - At an acute angle to tool travel
+    correctIndex: 1
+    explanation: >-
+      In 2D orthogonal cutting, the straight cutting edge is perpendicular (90°) to the direction of relative
+      tool travel/cutting velocity (in oblique cutting, it is inclined at angle i).
+    memoryTip: ORTHOgonal = ORTHO (90° perpendicular to tool travel)! Oblique = inclined.
+    improvementArea: Review Merchant’s force circle (orthogonal cutting only) and chip types.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q13
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q14
+    number: 14
+    module: industrial-production
+    topic: Gear Manufacturing — Hobbing
+    difficulty: easy
+    question: The method used to produce gears with precision using a rotating cutter is called
+    options:
+      - Gear grinding
+      - Gear casting
+      - Gear hobbing
+      - Gear molding
+    correctIndex: 2
+    explanation: >-
+      Gear hobbing uses a continuously rotating helical worm-like multipoint cutter (hob) synchronized with
+      the gear blank to generate accurate spur, helical, and worm gears.
+    memoryTip: Continuous rotating helical cutter = Gear HOBBING (faster & more accurate than indexing milling).
+    improvementArea: Compare gear forming vs generating methods (shaping, hobbing, broaching).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q14
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q15
+    number: 15
+    module: industrial-production
+    topic: Natural vs Artificial Abrasives
+    difficulty: easy
+    question: Which abrasive is naturally occurring?
+    options:
+      - Silicon carbide
+      - Aluminium oxide
+      - Diamond
+      - Boron carbide
+    correctIndex: 2
+    explanation: >-
+      Diamond (along with emery, corundum, quartz) is a naturally occurring abrasive (though synthetic diamond
+      also exists), whereas Silicon Carbide (SiC), Al₂O₃, and B₄C are manufactured abrasives.
+    memoryTip: Natural abrasives = Diamond, Corundum, Emery, Quartz. Artificial = SiC, Al₂O₃, CBN, Boron Carbide.
+    improvementArea: Review grinding wheel markings (abrasive type, grit, grade, structure, bond).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q15
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q16
+    number: 16
+    module: industrial-production
+    topic: Flexible Manufacturing Systems (FMS)
+    difficulty: easy
+    question: In flexible manufacturing systems, a 'cell' typically refers to
+    options:
+      - A manual workstation
+      - A group of CNC machines with automated material handling
+      - A single machine tool
+      - An inspection station
+    correctIndex: 1
+    explanation: >-
+      An FMS / FMC manufacturing cell groups CNC machine tools linked by automated material-handling systems
+      (robots/AGVs/conveyors) under central computer control.
+    memoryTip: FMS Cell = CNC machines + Automated material handling + Central computer.
+    improvementArea: Revise CIM, CAD/CAM, CNC, and FMS terminology.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q16
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q17
+    number: 17
+    module: industrial-production
+    topic: Ultrasonic NDT Frequency
+    difficulty: easy
+    question: In ultrasonic non-destructive testing, sound waves of which frequency range are used?
+    options:
+      - Below 20 Hz
+      - 20 Hz to 20 kHz
+      - Above 20 kHz
+      - 2 GHz
+    correctIndex: 2
+    explanation: >-
+      Audible sound is 20 Hz–20 kHz; ultrasonic NDT sends high-frequency sound waves (> 20 kHz, typically
+      0.5–15 MHz) into parts to detect internal cracks/flaws.
+    memoryTip: Infra = < 20 Hz | Audible = 20 Hz–20 kHz | ULTRA-sonic = > 20 kHz!
+    improvementArea: >-
+      Review NDT methods: Dye penetrant (surface), Magnetic particle (ferromagnetic), Ultrasonic & Radiography
+      (internal).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q17
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q18
+    number: 18
+    module: fluid-mechanics
+    topic: Specific Weight Definition
+    difficulty: easy
+    question: Specific weight of a fluid is defined as
+    options:
+      - Weight per unit volume
+      - Mass per unit volume
+      - Weight per unit area
+      - None of these
+    correctIndex: 0
+    explanation: >-
+      Specific weight (weight density) w or γ = Weight / Volume = ρ·g (N/m³). Mass per unit volume is Mass
+      Density ρ (kg/m³).
+    memoryTip: Specific WEIGHT = WEIGHT / Volume (N/m³). Mass Density = MASS / Volume (kg/m³).
+    improvementArea: Keep density (ρ), specific weight (γ = ρg), specific volume (1/ρ), and specific gravity distinct.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q18
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q19
+    number: 19
+    module: fluid-mechanics
+    topic: Gas Viscosity vs Temperature
+    difficulty: easy
+    question: The viscosity of a gas ______ with increase of temperature
+    options:
+      - Decreases
+      - Increases
+      - Remains unchanged
+      - First decreases then increases
+    correctIndex: 1
+    explanation: >-
+      In gases, viscosity comes from molecular momentum exchange across layers; heating speeds up molecules
+      and increases collisions, increasing gas viscosity (μ ∝ T^0.5–0.7).
+    memoryTip: Gases = Hotter -> faster molecular collisions -> Viscosity INCREASES! (Opposite of liquids).
+    improvementArea: Contrast liquid vs gas viscosity temperature curves.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q19
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q20
+    number: 20
+    module: fluid-mechanics
+    topic: Venturimeter Operating Principle
+    difficulty: easy
+    question: Venturi meter is working under the principle of
+    options:
+      - Newtons law of viscosity
+      - Bernoulli's principle
+      - Continuity principle
+      - Momentum principle
+    correctIndex: 1
+    explanation: >-
+      A Venturimeter relates velocity increase at the narrow throat to static pressure drop using Bernoulli’s
+      energy conservation equation (combined with Continuity).
+    memoryTip: Venturimeter & Orifice meter & Pitot tube = Bernoulli’s Principle!
+    improvementArea: Revise Bernoulli assumptions (steady, incompressible, inviscid/ideal, along a streamline).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q20
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q21
+    number: 21
+    module: fluid-mechanics
+    topic: Euler Turbine Equation Basis
+    difficulty: medium
+    question: Euler equation for water turbine is derived on the basis of
+    options:
+      - Rate of change of angular momentum
+      - Rate of change of linear momentum
+      - Conservation of mass
+      - Rate of change of velocity
+    correctIndex: 0
+    explanation: >-
+      Euler’s turbomachinery equation relates runner torque to the rate of change of angular momentum (moment
+      of momentum) of fluid entering and leaving the impeller/runner.
+    memoryTip: Rotating runner/impeller torque = Rate of change of ANGULAR momentum (T = ρQ(Vw₁r₁ ± Vw₂r₂))!
+    improvementArea: Review Euler’s head equation for turbines and centrifugal pumps.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q21
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q22
+    number: 22
+    module: fluid-mechanics
+    topic: Pipe Friction Formula — Darcy
+    difficulty: easy
+    question: The energy loss due to friction in a pipe is given by
+    options:
+      - Darcy's formula
+      - Reynold's number
+      - Newtons viscosity number
+      - Bernoulli's principle
+    correctIndex: 0
+    explanation: Pipe friction head loss is calculated using the Darcy-Weisbach formula hf = fLV²/(2gD) (or 4fLV²/(2gD)).
+    memoryTip: Pipe friction head loss = Darcy’s formula (or Chezy’s formula).
+    improvementArea: Review laminar pipe friction f = 16/Re (Fanning) or 64/Re (Darcy).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q22
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q23
+    number: 23
+    module: fluid-mechanics
+    topic: Cavitation Inception Condition
+    difficulty: easy
+    question: Chances of occurrence of cavitation are high if the
+    options:
+      - The pressure falls below vapor pressure
+      - The temperature becomes very low
+      - The Thomas cavitation parameter becomes very high
+      - Pressure becomes very high
+    correctIndex: 0
+    explanation: >-
+      Cavitation begins when local static fluid pressure drops to or below the liquid’s vapour pressure at
+      operating temperature (or when Thoma’s σ drops below critical σ_c).
+    memoryTip: Pressure < Vapour pressure = liquid boils cold = Cavitation!
+    improvementArea: Revise NPSH_available > NPSH_required rule for pumps.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q23
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q24
+    number: 24
+    module: fluid-mechanics
+    topic: Identical Pumps in Series
+    difficulty: easy
+    question: If two identical pumps connected in series the resulting head is
+    options:
+      - 2H
+      - H
+      - 4H
+      - 3H
+    correctIndex: 0
+    explanation: >-
+      Connecting two identical centrifugal pumps in series passes the same discharge Q sequentially through
+      both pumps, doubling the total head to 2H (parallel doubles discharge to 2Q at head H).
+    memoryTip: Series = adds HEAD (2H, same Q) | Parallel = adds DISCHARGE (2Q, same H)!
+    improvementArea: 'Remember electrical analogy: Series batteries add Voltage (Head); Parallel add Current (Flow).'
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q24
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q25
+    number: 25
+    module: fluid-mechanics
+    topic: Air Vessel Friction Work Saving
+    difficulty: medium
+    question: >-
+      When an air vessel is fitted to a single acting reciprocating pump the % of saving in work done against
+      friction is
+    options:
+      - 84.8%
+      - 39.2%
+      - 50%
+      - 100%
+    correctIndex: 0
+    explanation: >-
+      Fitting air vessels on suction/delivery pipes smooths pulsating flow to uniform velocity, saving 84.8%
+      friction work in single-acting pumps (and 39.2% in double-acting pumps).
+    memoryTip: 'Air vessel friction work saved: Single-acting = 84.8% (huge!) | Double-acting = 39.2%!'
+    improvementArea: Memorize both standard reciprocating pump air-vessel percentages (84.8% and 39.2%).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q25
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q26
+    number: 26
+    module: strength-of-materials
+    topic: Kinematics on Rough Inclined Plane
+    difficulty: medium
+    question: >-
+      A body of mass 50 kg slides down an inclined plane having a coefficient of friction μ, starting from
+      rest. If it attains a velocity of 10 m/s covering a distance S along the inclined plane, which statement
+      holds true?
+    options:
+      - g·cosθ − 2μg·sinθ = 5S
+      - 100(g·cosθ − 2μg·sinθ) = S
+      - S(g·sinθ − μg·cosθ) = 50
+      - 10(g·sinθ − μg·cosθ) = S
+    correctIndex: 2
+    explanation: >-
+      Downhill acceleration a = g(sin θ - μ cos θ). Using v² = u² + 2aS with u = 0, v = 10 m/s: 10² = 2·g(sin
+      θ - μ cos θ)·S -> S(g·sin θ - μg·cos θ) = 50.
+    memoryTip: Plug v=10 into v² = 2aS -> 100 = 2·a·S -> a·S = 50! Only Option C equals 50.
+    improvementArea: Practice kinematics + friction inclined plane equations.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q26
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q27
+    number: 27
+    module: strength-of-materials
+    topic: Moment of Inertia Properties
+    difficulty: easy
+    question: Identify the incorrect statement
+    options:
+      - >-
+        The polar moment of inertia is the sum of the moments of inertia of a lamina about its X and Y axes
+        along the plane of the lamina passing through the same point
+      - The polar moment of inertia of a thin disc with mass M and radius R is given by MR²
+      - >-
+        The kinetic energy of rotation of a body is half the moment of inertia when the angular velocity is
+        unity
+      - The moment of inertia depends on the distribution of mass in a body and the angular velocity
+    correctIndex: 3
+    explanation: >-
+      Moment of inertia (I = Σ m·r²) is purely a geometric/mass property depending on mass and its spatial
+      distribution around the axis—it NEVER depends on angular velocity ω. (Note: disc polar mass MOI about
+      central axis is ½MR², while thin ring is MR², though D is clearly physically false regardless).
+    memoryTip: MOI depends ONLY on Mass & Geometry (radius), NEVER on speed/angular velocity!
+    improvementArea: Review Perpendicular & Parallel Axis Theorems and standard mass MOI values.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q27
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q28
+    number: 28
+    module: strength-of-materials
+    topic: Volumetric Change Under Axial Tension
+    difficulty: medium
+    question: >-
+      A tensile load of 400 kN is applied along the length of a steel bar having Young's modulus 200 GPa and
+      Poisson's ratio of 0.25. What would be the resulting change of volume if the steel bar was initially 200
+      mm long, 50 mm wide and 40 mm thick?
+    options:
+      - 175 mm³
+      - 200 mm³
+      - 250 mm³
+      - 275 mm³
+    correctIndex: 1
+    explanation: >-
+      A = 50×40 = 2000 mm²; V = 200×2000 = 400,000 mm³; σ = 400,000 / 2000 = 200 MPa; ε_v = (σ/E)(1 - 2μ) =
+      (200/200,000)(1 - 0.5) = 0.0005; ΔV = V·ε_v = 400,000 × 0.0005 = 200 mm³.
+    memoryTip: >-
+      Quick math: ΔV = (P·L/E)·(1 - 2μ) (area cancels out!) = (400kN × 200mm / 200,000 N/mm²) × 0.5 = 400 ×
+      0.5 = 200 mm³!
+    improvementArea: Remember the neat shortcut ΔV = (P·L/E)(1 - 2μ) for uniform prismatic bars!
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q28
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q29
+    number: 29
+    module: strength-of-materials
+    topic: Overhanging Beam Contraflexure
+    difficulty: hard
+    question: >-
+      A horizontal beam of length 20 cm carrying a uniformly distributed load ω kg/m is supported at two
+      points, 5 cm from each end. Which statement is true?
+    options:
+      - The point of contraflexure will be at the centre
+      - The points of contraflexure will be at the end points
+      - The points of contraflexure will be where the supports are provided
+      - There will not be any points of contraflexure in this case
+    correctIndex: 2
+    explanation: >-
+      Per Official Provisional Key (59-2025.pdf), Option C was marked. Mathematically for symmetric overhangs
+      a = 5 cm and central span l = 10 cm, M_support = -wa²/2 = -12.5w and M_centre = w(l²/8 - a²/2) = w(12.5
+      - 12.5) = 0 (since l = 2a, BM never turns positive, so strictly Option D has no sign-changing
+      contraflexure!).
+    memoryTip: >-
+      Remember symmetric overhanging beam golden ratio: BM at centre = 0 when central span l = 2a (since l²/8
+      = a²/2 -> l = 2a)!
+    improvementArea: Practice overhanging beam BM sign-change conditions (l > 2a gives 2 points of contraflexure).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q29
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Official Provisional Key (59-2025.pdf) marked Option C. Mathematically, with overhang a = 5 cm and
+        span l = 10 cm (L = 20 cm), R = 10ω, so BM at supports is -ω(5)²/2 = -12.5ω (hogging), and between
+        supports M(x) = -ω(x-10)²/2 which equals 0 only tangentially at mid-span x = 10 cm without changing
+        sign (no true contraflexure: Option D, or mid-span zero Option A).
+  - id: q30
+    number: 30
+    module: strength-of-materials
+    topic: Fixed-End Shaft Torque Distribution
+    difficulty: hard
+    question: >-
+      A torque of 1000 Nm is applied at a section of a shaft 12 cm from one of its end. What would be the
+      fixing torque at the other end of the shaft if the shaft has a diameter of 5 cm and is 15 cm long with
+      both ends rigidly fixed?
+    options:
+      - 800 Nm
+      - 600 Nm
+      - 200 Nm
+      - None of the above
+    correctIndex: 0
+    explanation: >-
+      For a fixed-fixed uniform shaft, fixing torque splits inversely with distance: T₁ = T·b/L = 1000×(3/15)
+      = 200 Nm (far/12 cm end) and T₂ = T·a/L = 1000×(12/15) = 800 Nm (near/3 cm end). Official provisional
+      key picked 800 Nm (Option A).
+    memoryTip: >-
+      Fixed shaft/beam rule: The CLOSER support always takes the LARGER share (80% at 3 cm end, 20% at 12 cm
+      end)!
+    improvementArea: Read "one end" vs "other end" carefully and keep T_A = T·b/L and T_B = T·a/L ready.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q30
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Official Provisional Key (59-2025.pdf) marked Option A (800 Nm). Statically indeterminate fixed-fixed
+        shaft equations give T_near (3 cm end) = 1000×(12/15) = 800 Nm and T_far ("other end", 12 cm away) =
+        1000×(3/15) = 200 Nm (Option C).
+  - id: q31
+    number: 31
+    module: strength-of-materials
+    topic: Hollow vs Solid Shaft Torque Gain
+    difficulty: hard
+    question: >-
+      A hollow circular shaft has inner and outer diameters 10 cm and 20 cm respectively. If this is replaced
+      by a solid circular shaft of diameter 20 cm, how much more torque can be transmitted assuming the shear
+      stress in both cases not to exceed 64 N/mm²?
+    options:
+      - 2π × 10⁶ Nmm
+      - 4π × 10⁶ Nmm
+      - 5π × 10⁶ Nmm
+      - 8π × 10⁶ Nmm
+    correctIndex: 0
+    explanation: >-
+      At the same outer diameter D = 200 mm (inner d = 100 mm) and τ = 64 N/mm², ΔT = T_solid - T_hollow =
+      (π/16)·τ·(D³ - (D⁴ - d⁴)/D) = (π/16)·τ·(d⁴/D) = (π/16)×64×(100⁴ / 200) = 4π × (10⁸ / 200) = 2π × 10⁶ Nmm
+      (Option A).
+    memoryTip: >-
+      Subtle trap! Because τ_max is at outer diameter D (NOT at d), ΔT = (π/16)·τ·(d⁴/D), NOT (π/16)·τ·d³!
+      Plugging d=100, D=200 gives 2π × 10⁶ Nmm.
+    improvementArea: >-
+      Always compute Z_p = (π/16)·(D⁴ - d⁴)/D using outer radius R = D/2 — never use d³ for the removed inner
+      core at outer stress τ!
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q31
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q32
+    number: 32
+    module: machine-elements-boilers
+    topic: Watt Governor Height Percentage Change
+    difficulty: medium
+    question: >-
+      A Watt Governor has an angular velocity of 5 rad/s. Taking g as 10 m/s², the percentage change in
+      governor height when the angular velocity changes to 6 rad/s will be
+    options:
+      - 25%
+      - 5.5%
+      - 45%
+      - 30%
+    correctIndex: 3
+    explanation: >-
+      Since Watt governor height h = g / ω², h₁ = 10/25 = 0.40 m and h₂ = 10/36 ≈ 0.2778 m. Percentage drop =
+      (1 - 25/36) × 100% = 11/36 × 100% = 30.56% ≈ 30%.
+    memoryTip: 'Ratio trick (don’t even need g!): % change = (1 - (ω₁/ω₂)²) × 100 = (1 - 25/36) × 100 = 11/36 ≈ 30.5%!'
+    improvementArea: Practice percentage-change ratio shortcuts using h ∝ 1/ω².
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q32
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q33
+    number: 33
+    module: strength-of-materials
+    topic: Thin Cylinder Hoop vs Max Shear Stress
+    difficulty: medium
+    question: >-
+      The ratio of hoop stress to the maximum shear stress in the case of a thin cylinder subjected to
+      internal fluid pressure is
+    options:
+      - '2 : 1'
+      - '4 : 1'
+      - '1 : 2'
+      - '8 : 1'
+    correctIndex: 1
+    explanation: >-
+      For a thin cylinder, hoop stress σ_h = pd/(2t) and longitudinal stress σ_l = pd/(4t). Maximum in-plane
+      shear stress is (σ_h - σ_l)/2 = pd/(8t), giving σ_h : τ_max,in-plane = (pd/2t) : (pd/8t) = 4 : 1.
+    memoryTip: >-
+      Hoop = 2 × Longitudinal; In-plane τ_max = (σ₁ - σ₂)/2 = pd/(8t) -> Ratio = 4 : 1! (Absolute 3D τ_max =
+      pd/4t -> 2 : 1).
+    improvementArea: Distinguish in-plane max shear (4:1) vs absolute 3D max shear (2:1) in thin pressure vessels.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q33
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q34
+    number: 34
+    module: machine-elements-boilers
+    topic: Spur Gear Module Definition
+    difficulty: easy
+    question: Choose the correct statement
+    options:
+      - Module is the number of teeth per unit pitch circle diameter
+      - Circular pitch is the number of teeth per unit pitch circle diameter
+      - Module is the length of pitch circle diameter per unit number of teeth
+      - Circular pitch is the length of pitch circle diameter per unit number of teeth
+    correctIndex: 2
+    explanation: >-
+      Module m = Pitch Circle Diameter / Number of Teeth = D / T (length of PCD per tooth). Diametral pitch is
+      T / D (Option A/B).
+    memoryTip: Module = D / T (mm per tooth); Diametral pitch = T / D.
+    improvementArea: Review Module, Diametral Pitch, and Circular Pitch definitions.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q34
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q35
+    number: 35
+    module: strength-of-materials
+    topic: Euler Column Buckling Theory Assumptions
+    difficulty: medium
+    question: Which of the following is not true in Euler's column theory?
+    options:
+      - The column material is perfectly elastic and obeys Hooke's law
+      - Crippling load is the sum of applied forces and the self-weight of the column when it starts to buckle
+      - >-
+        Crippling load when both ends of the column are hinged will be four times the crippling load when one
+        end is fixed and the other is free
+      - All of the above
+    correctIndex: 1
+    explanation: >-
+      Euler’s ideal column theory explicitly neglects the self-weight of the column (Option B is false). Note:
+      C is true because L_eff(hinged-hinged) = L and L_eff(fixed-free) = 2L, so P_cr(hinged) /
+      P_cr(fixed-free) = (2L/L)² = 4.
+    memoryTip: >-
+      Euler’s theory neglects column SELF-WEIGHT (assumes perfectly straight, concentric load, Hooke’s law,
+      long column).
+    improvementArea: >-
+      Memorize Euler effective lengths: Both hinged (L), Both fixed (L/2), Fixed-hinged (L/√2), Fixed-free
+      (2L).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q35
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q36
+    number: 36
+    module: thermal-engineering
+    topic: Otto Cycle Efficiency Exponent
+    difficulty: easy
+    question: >-
+      Air standard efficiency of an Otto cycle is given by 1 − 1/rⁿ, where r is the compression ratio. The
+      value of n in this equation is
+    options:
+      - γ − 1
+      - γ + 1
+      - '1'
+      - γ
+    correctIndex: 0
+    explanation: >-
+      Air-standard Otto cycle efficiency is η_Otto = 1 - 1 / r^(γ - 1), so n = γ - 1 (≈ 0.4 for air with γ =
+      1.4).
+    memoryTip: η_Otto = 1 - 1 / r^(γ - 1) -> exponent is ALWAYS (γ - 1)!
+    improvementArea: Practice Otto efficiency calculation with r = 7–10 and γ = 1.4.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q36
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q37
+    number: 37
+    module: thermal-engineering
+    topic: Subcooling in Refrigeration
+    difficulty: easy
+    question: At what time does subcooling occur?
+    options:
+      - When the vapor has high latent heat
+      - When the vapor removes sensible heat from the refrigerant
+      - When the vapor has low latent heat
+      - When the vapor has high thermal conductivity
+    correctIndex: 1
+    explanation: >-
+      Subcooling (undercooling) cools saturated liquid refrigerant leaving the condenser below its saturation
+      condensing temperature by removing sensible heat, increasing refrigerating effect without extra
+      compressor work.
+    memoryTip: Latent heat = phase change at constant T; Sensible heat removal below T_sat = Subcooling!
+    improvementArea: Compare Subcooling (before expansion valve -> increases COP) vs Superheating (after evaporator).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q37
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q38
+    number: 38
+    module: thermal-engineering
+    topic: Vapor Compression Cycle Compressor Inlet
+    difficulty: easy
+    question: >-
+      In a simple vapor compression cycle, the refrigerant is in the form of dry saturated vapor before
+      entering
+    options:
+      - Condenser
+      - Compressor
+      - Evaporator
+      - None of the above
+    correctIndex: 1
+    explanation: >-
+      In a standard Vapour Compression Refrigeration System (VCRS), low-pressure dry saturated vapour leaves
+      the evaporator and enters the compressor (wet compression risks liquid slugging damage).
+    memoryTip: 'State cycle: Evaporator exit = Dry saturated VAPOUR -> enters COMPRESSOR!'
+    improvementArea: >-
+      Trace all 4 VCRS points on P-h and T-s charts (1: Dry vapour -> 2: Superheated HP -> 3: Saturated liquid
+      -> 4: Wet mixture).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q38
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q39
+    number: 39
+    module: thermal-engineering
+    topic: Relative Humidity Partial Pressure
+    difficulty: easy
+    question: >-
+      The relative humidity of ambient air at 300 K is 50% with a partial pressure of water vapor p_v. The
+      saturation pressure of water at 300 K is p_sat. The correct relation for the air-water mixture is
+    options:
+      - p_v = p_sat
+      - p_v = 3.5 p_sat
+      - p_v = 0.5 p_sat
+      - p_v = 0.622 p_sat
+    correctIndex: 2
+    explanation: Relative Humidity φ = p_v / p_sat (at dry-bulb temperature). For φ = 50% = 0.5, p_v = 0.5 × p_sat.
+    memoryTip: >-
+      RH = p_v / p_sat! (0.622 is the molecular-weight ratio used in Specific Humidity ω = 0.622·p_v / (P -
+      p_v)).
+    improvementArea: Distinguish Relative Humidity (φ) vs Specific Humidity / Humidity Ratio (ω).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q39
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q40
+    number: 40
+    module: thermal-engineering
+    topic: IC Engine Mechanical Efficiency
+    difficulty: easy
+    question: The ratio of B.H.P. to I.H.P. of an I.C. Engine is called
+    options:
+      - Volumetric efficiency
+      - Relative efficiency
+      - Thermal efficiency
+      - Mechanical efficiency
+    correctIndex: 3
+    explanation: Mechanical efficiency η_m = Brake Horsepower (BHP) / Indicated Horsepower (IHP).
+    memoryTip: BHP / IHP = Mechanical Efficiency (same ratio across 2015, 2023, and 2025 PSC papers!).
+    improvementArea: Review all IC engine efficiency formulas.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q40
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q41
+    number: 41
+    module: thermal-engineering
+    topic: Nusselt Number Physical Meaning
+    difficulty: medium
+    question: Which of the following non-dimensional terms is an estimate of Nusselt number?
+    options:
+      - Non-dimensional velocity gradient multiplied by Grashoff number
+      - Non-dimensional temperature gradient
+      - Non dimensional Buoyancy force
+      - Non-dimensional velocity gradient multiplied by Prandtl number
+    correctIndex: 1
+    explanation: >-
+      Physically, Nusselt number Nu = h·L / k equals the dimensionless fluid temperature gradient at the wall
+      surface (ratio of convective to conductive heat transfer across the fluid layer).
+    memoryTip: Nu = hL/k = Dimensionless TEMPERATURE gradient at the wall! (Prandtl = momentum/thermal diffusivity).
+    improvementArea: Memorize physical meanings of Nu, Pr, Re, Gr, Bi, and Pe numbers.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q41
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q42
+    number: 42
+    module: thermal-engineering
+    topic: Refrigeration Ideal Reference Cycle
+    difficulty: easy
+    question: Under which cycle does the vapor compression system work?
+    options:
+      - Joule cycle
+      - Rankine cycle
+      - Dual cycle
+      - Reversed Carnot cycle
+    correctIndex: 3
+    explanation: >-
+      Ideal vapour-compression refrigeration cycles are benchmarked against the Reversed Carnot cycle (while
+      Bell-Coleman air refrigeration works on the Reversed Brayton/Joule cycle).
+    memoryTip: Heat Engine = Carnot. Refrigerator = REVERSED Carnot!
+    improvementArea: Compare Reversed Carnot (VCRS ideal benchmark) vs Reversed Brayton (aircraft air refrigeration).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q42
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q43
+    number: 43
+    module: thermal-engineering
+    topic: SI Unit of Thermal Conductivity
+    difficulty: easy
+    question: The thermal conductivity in S.I. unit is expressed as
+    options:
+      - W/mK
+      - J/mK
+      - W/m²K
+      - Wm/K
+    correctIndex: 0
+    explanation: >-
+      From Fourier’s law Q = -k·A·(dT/dx): k = W / (m² × K/m) = W/(m·K). (Note: W/(m²·K) is the convective
+      heat transfer coefficient h!).
+    memoryTip: k = W / (m·K) (single m)! h = W / (m²·K) (m² for area)!
+    improvementArea: Keep units of k (W/m·K) and h (W/m²·K) crystal clear.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q43
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q44
+    number: 44
+    module: thermal-engineering
+    topic: Series Thermal Resistance & Temperature Drop
+    difficulty: medium
+    question: >-
+      Three metal walls at the same cross-sectional area having thermal resistance in the ratio 1:2:4 transfer
+      heat at the rate of 6000 W. For the same wall thickness, the temperature drops will be in the ratio
+    options:
+      - '1:2:4'
+      - '1:1:1'
+      - 1:1/2:1/4
+      - 1/4:1/2:1
+    correctIndex: 2
+    explanation: >-
+      Official Provisional Key marked Option C. Wait: by Fourier’s electrical analogy, Q = ΔT / R. In series
+      walls carrying equal heat Q = 6000 W, ΔT = Q·R, so ΔT₁ : ΔT₂ : ΔT₃ = R₁ : R₂ : R₃ = 1 : 2 : 4 (Option
+      A)! (Option C 1:1/2:1/4 occurs if *thermal conductivity k* ratios are 1:2:4, since R = L/kA).
+    memoryTip: 'Ohm’s Law Analogy: V = I·R -> ΔT = Q·R! Same Q means larger R gives larger ΔT (directly proportional)!'
+    improvementArea: >-
+      Double-check whether a question specifies thermal *resistance* R or thermal *conductivity* k before
+      inverting ratios.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q44
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Official Provisional Key (59-2025.pdf) marked Option C (1:1/2:1/4). Mathematically, for 3 walls in
+        series carrying the same heat flow Q = ΔT/R, ΔT = Q·R is directly proportional to resistance R ->
+        ratio 1:2:4 (Option A)! Option C would apply if thermal *conductivities* (k) were in ratio 1:2:4, not
+        thermal *resistances*.
+  - id: q45
+    number: 45
+    module: thermal-engineering
+    topic: Heat Exchanger LMTD
+    difficulty: easy
+    question: In the case of a heat exchanger, the value of logarithmic mean temperature difference should be
+    options:
+      - As large as possible
+      - As small as possible
+      - Constant
+      - Not a factor
+    correctIndex: 0
+    explanation: >-
+      Since heat transfer rate Q = U·A·LMTD, maximizing the Logarithmic Mean Temperature Difference (LMTD)
+      maximizes heat transfer or minimizes required heat-exchanger surface area A (counterflow achieves higher
+      LMTD than parallel flow).
+    memoryTip: Q = U·A·LMTD -> Larger LMTD means smaller, cheaper heat exchanger for the same heat duty!
+    improvementArea: Revise Counter-flow vs Parallel-flow heat exchanger LMTD & Effectiveness-NTU.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q45
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q46
+    number: 46
+    module: engine-systems
+    topic: Compression Ratio Numerical
+    difficulty: easy
+    question: >-
+      An internal combustion engine has a swept volume of 600 cm³ and a clearance volume of 60 cm³. What is
+      the compression ratio of the engine?
+    options:
+      - '6.6'
+      - '10'
+      - '11'
+      - '12'
+    correctIndex: 2
+    explanation: >-
+      Compression ratio r = Total volume / Clearance volume = (Vs + Vc) / Vc = (600 + 60) / 60 = 660 / 60 =
+      11.
+    memoryTip: DON’T forget to add Vc! r = (Vs / Vc) + 1 = (600 / 60) + 1 = 10 + 1 = 11!
+    improvementArea: Always add +1 when computing compression ratio from swept and clearance volumes.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q46
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q47
+    number: 47
+    module: engine-systems
+    topic: Valve Overlap Period Calculation
+    difficulty: easy
+    question: >-
+      In a 4-stroke petrol engine, the inlet valve opens 10° before TDC and closes 40° after BDC. The exhaust
+      valve opens 50° before BDC and closes 10° after TDC. What is the valve overlap period?
+    options:
+      - 10°
+      - 20°
+      - 30°
+      - 40°
+    correctIndex: 1
+    explanation: >-
+      Valve overlap occurs around TDC between exhaust and suction when BOTH inlet and exhaust valves are open
+      simultaneously: IVO (10° BTDC) + EVC (10° ATDC) = 20°.
+    memoryTip: Overlap = IVO(before TDC) + EVC(after TDC) = 10° + 10° = 20°! Ignore the BDC angles.
+    improvementArea: Practice computing total inlet open angle (IVO+180+IVC), exhaust open angle, and overlap.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q47
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q48
+    number: 48
+    module: engine-systems
+    topic: Creep Design in Engine Parts
+    difficulty: medium
+    question: Which one of the following engine components is least likely to be influenced by creep in its design?
+    options:
+      - Exhaust valve
+      - Piston crown
+      - Connecting rod
+      - Exhaust manifold
+    correctIndex: 2
+    explanation: >-
+      Creep is time-dependent plastic deformation under sustained stress at high temperatures (> ~0.4 T_melt).
+      Exhaust valves, piston crowns, and exhaust manifolds operate in extreme combustion/exhaust heat, whereas
+      the connecting rod runs much cooler (oil-cooled crankcase) and is governed by fatigue/buckling.
+    memoryTip: >-
+      High heat parts (exhaust valve, piston crown, exhaust manifold) suffer CREEP; cooler crankcase
+      Connecting Rod suffers FATIGUE/buckling!
+    improvementArea: >-
+      Link failure modes to engine parts: Creep (hot exhaust/turbine blades), Fatigue (crankshaft, con-rod,
+      springs).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q48
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q49
+    number: 49
+    module: modern-tech-emissions
+    topic: GDI Low vs High Fuel Pressure
+    difficulty: medium
+    question: >-
+      In a modern Gasoline Direct Injection (GDI) system, the fuel pump located at the fuel tank typically
+      operates at around _____ bar, while the pump near the fuel injector operates at approximately ____ bar,
+      respectively.
+    options:
+      - 200 and 5
+      - 5 and 200
+      - 5 and 5
+      - 200 and 200
+    correctIndex: 1
+    explanation: >-
+      In GDI petrol engines, an in-tank electric low-pressure pump feeds fuel at ~4–6 bar (~5 bar) to a
+      camshaft-driven high-pressure piston pump boosting rail pressure to ~150–350 bar (~200 bar).
+    memoryTip: Tank LP pump = ~5 bar; Cam-driven HP rail pump = ~200 bar -> "5 and 200" (Option B)!
+    improvementArea: 'Remember pressure ladder: MPFI (~3–5 bar) < GDI (~200 bar) < Diesel CRDI (~1500–2500 bar).'
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q49
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q50
+    number: 50
+    module: engine-systems
+    topic: Carburettor Primary Function
+    difficulty: easy
+    question: What is the primary function of a carburettor in a petrol engine?
+    options:
+      - To inject fuel at high pressure into the combustion chamber
+      - To mix air and fuel in the correct ratio before it enters the engine
+      - To compress the air-fuel mixture
+      - To control exhaust emissions using catalytic reactions
+    correctIndex: 1
+    explanation: >-
+      A carburettor meters and atomizes liquid petrol into the incoming airstream to supply the engine with a
+      homogeneous air-fuel mixture at the required ratio (~14.7:1 stoichiometric, richer at cold start/full
+      load).
+    memoryTip: Carburettor = Air + Petrol mixer outside the cylinder.
+    improvementArea: >-
+      Review carburettor air-fuel ratios for idling (rich ~12:1), cruising (lean ~16:1), and full power (rich
+      ~12.5:1).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q50
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q51
+    number: 51
+    module: engine-systems
+    topic: Carburettor Bernoulli Principle
+    difficulty: easy
+    question: The principle used by a carburettor to draw fuel into the air stream is
+    options:
+      - Bernoulli's principle
+      - Pascal's law
+      - Newton's third law
+      - Boyle's law
+    correctIndex: 0
+    explanation: >-
+      Air accelerating through the narrow venturi throat creates a static pressure drop according to
+      Bernoulli’s principle, drawing fuel from the atmospheric float bowl through the main jet.
+    memoryTip: Venturi vacuum suction = Bernoulli’s principle!
+    improvementArea: 'Connect fluid laws to auto systems: Bernoulli (Carburettor) vs Pascal (Hydraulic brakes/power steering).'
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q51
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q52
+    number: 52
+    module: modern-tech-emissions
+    topic: CRDI Injection Control — ECU
+    difficulty: easy
+    question: What controls the timing and duration of fuel injection in a CRDI system?
+    options:
+      - Injector solenoid
+      - High-pressure pump
+      - Engine governor
+      - Electronic Control Unit (ECU)
+    correctIndex: 3
+    explanation: >-
+      In CRDI, the Electronic Control Unit (ECU) processes sensor inputs (CKP, APP, MAF, rail pressure) and
+      sends timed electrical pulses to the solenoid/piezo injectors to control injection timing and duration.
+    memoryTip: CRDI Brain = ECU (Injector solenoid only executes the ECU’s pulse!).
+    improvementArea: Review CRDI closed-loop rail pressure & multi-injection (pilot/main/post) ECU control.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q52
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q53
+    number: 53
+    module: engine-systems
+    topic: Engine Oil SAE Cold Viscosity Grade
+    difficulty: easy
+    question: Which oil grade would be more suitable for extremely cold climates?
+    options:
+      - SAE 20W-50
+      - SAE 15W-40
+      - SAE 10W-40
+      - SAE 5W-30
+    correctIndex: 3
+    explanation: >-
+      In SAE multigrade ratings (e.g., 5W-30), the number before "W" (Winter) indicates cold-cranking
+      viscosity—the smaller the W number, the more fluid the oil stays at sub-zero temperatures.
+    memoryTip: Smaller "W" number = flows better in Winter! 5W beats 10W, 15W, and 20W.
+    improvementArea: Revise SAE multigrade oil specs and API service ratings (S-series petrol / C-series diesel).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q53
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q54
+    number: 54
+    module: engine-systems
+    topic: Thermostat Opening Temperature Range
+    difficulty: easy
+    question: What is the typical opening temperature range for a thermostat in a car engine?
+    options:
+      - 30°C - 50°C
+      - 50°C - 67°C
+      - 80°C - 92°C
+      - 99°C - 120°C
+    correctIndex: 2
+    explanation: >-
+      Automotive wax-pellet thermostats typically begin opening around 80–88°C and reach full opening near
+      92–95°C (keeping pressurized 50/50 glycol coolant well below its ~125°C boiling point).
+    memoryTip: Car thermostat opens right before water’s normal 100°C boil -> 80°C – 92°C!
+    improvementArea: Know radiator pressure cap relief (~1–1.2 bar) raising coolant boiling point above 120°C.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q54
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q55
+    number: 55
+    module: engine-systems
+    topic: Modern Engine Coolant Formulation
+    difficulty: easy
+    question: >-
+      Which coolant formulation is most commonly used in modern automotive engines to ensure efficient heat
+      transfer, freeze protection, and corrosion resistance for mixed metal engine blocks?
+    options:
+      - Distilled water with sodium silicate
+      - Ethylene glycol-water mixture with corrosion inhibitors
+      - Propylene glycol with mineral oil
+      - Alcohol-based coolant with zinc additives
+    correctIndex: 1
+    explanation: >-
+      Modern engines use a ~50:50 mixture of Ethylene Glycol and deionized water plus anti-corrosion
+      inhibitors (OAT/HOAT) to raise boiling point, lower freezing point, and protect aluminium/cast-iron
+      passages.
+    memoryTip: Standard modern engine coolant = Ethylene Glycol + Water + Corrosion inhibitors!
+    improvementArea: Revise coolant antifreeze mixing ratios and OAT vs IAT inhibitor types.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q55
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q56
+    number: 56
+    module: transmission-electrical
+    topic: Battery Capacity Discharge Time
+    difficulty: easy
+    question: >-
+      An automotive battery is rated at 60 Ah. If it supplies a constant current of 5 A, how long can it
+      theoretically supply this current before becoming fully discharged?
+    options:
+      - 6 hours
+      - 10 hours
+      - 12 hours
+      - 15 hours
+    correctIndex: 2
+    explanation: Capacity (Ah) = Current (A) × Time (h) -> Time = 60 Ah / 5 A = 12 hours.
+    memoryTip: 'Divide Ah by Amps: 60 / 5 = 12 hours!'
+    improvementArea: Review standard 20-hour battery Ah rating vs Peukert’s law at high discharge rates.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q56
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q57
+    number: 57
+    module: transmission-electrical
+    topic: Battery Charging Energy (Wh)
+    difficulty: easy
+    question: A 12V battery is charged with a current of 5 A for 4 hours. How much energy is supplied to the battery?
+    options:
+      - 20 Wh
+      - 48 Wh
+      - 240 Wh
+      - 60 Wh
+    correctIndex: 2
+    explanation: Power P = V × I = 12 V × 5 A = 60 W. Energy E = P × t = 60 W × 4 h = 240 Wh.
+    memoryTip: Energy (Wh) = Volts × Amps × Hours = 12 × 5 × 4 = 240 Wh!
+    improvementArea: Practice electrical energy (Wh/kWh) and power (W) numericals for EVs & 12V batteries.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q57
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q58
+    number: 58
+    module: modern-tech-emissions
+    topic: EV Traction Battery Chemistry
+    difficulty: easy
+    question: What type of battery is commonly used in electric vehicles (EVs)?
+    options:
+      - Lead-acid
+      - Nickel-metal hydride
+      - Lithium-ion
+      - Alkaline-manganese
+    correctIndex: 2
+    explanation: >-
+      Modern EVs use Lithium-ion (NMC, NCA, or LFP) battery packs for their high specific energy, high power
+      density, low self-discharge, and long cycle life.
+    memoryTip: Modern EVs = Lithium-ion (earlier HEVs like Gen-1 Prius used NiMH).
+    improvementArea: Compare Li-ion LFP vs NMC vs NiMH vs Lead-acid specific energy (Wh/kg).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q58
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q59
+    number: 59
+    module: transmission-electrical
+    topic: Modern Charging Device — Alternator
+    difficulty: easy
+    question: Which device is commonly used in modern automobiles to charge the battery and power electrical systems?
+    options:
+      - Generator
+      - Alternator
+      - Inverter
+      - Rectifier
+    correctIndex: 1
+    explanation: >-
+      Modern vehicles use an AC alternator with an internal diode rectifier bridge instead of an older DC
+      dynamo/generator because it charges efficiently even at engine idle RPM and has no commutator brushes.
+    memoryTip: Modern cars = Alternator (AC + built-in diode rectifier).
+    improvementArea: Review alternator advantages over DC dynamo (output at idle, lighter weight, no commutator wear).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q59
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q60
+    number: 60
+    module: transmission-electrical
+    topic: Spark Ignition Non-Component
+    difficulty: easy
+    question: Which of the following is not a component of the spark ignition system?
+    options:
+      - Spark plug
+      - Ignition coil
+      - Carburettor
+      - Distributor
+    correctIndex: 2
+    explanation: >-
+      Spark plug, ignition coil, and distributor belong to the Ignition system; the Carburettor belongs to the
+      Fuel Supply system.
+    memoryTip: Carburettor = FUEL system, NOT Ignition system!
+    improvementArea: Separate Fuel System parts from Ignition System parts clearly.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q60
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q61
+    number: 61
+    module: transmission-electrical
+    topic: High-Performance Spark Plug Electrode
+    difficulty: medium
+    question: Which material is commonly used for the center electrode in high-performance spark plugs?
+    options:
+      - Aluminium
+      - Copper
+      - Iridium
+      - Steel
+    correctIndex: 2
+    explanation: >-
+      Iridium (melting point ~2446°C, extremely hard and corrosion-resistant) allows ultra-fine 0.4–0.6 mm
+      centre electrodes that require lower firing voltage and last >100,000 km.
+    memoryTip: Premium long-life spark plugs = IRIDIUM (and Platinum)! Copper-core is standard.
+    improvementArea: Review spark plug heat range (hot vs cold plug insulator nose length) and electrode gap.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q61
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q62
+    number: 62
+    module: transmission-electrical
+    topic: Automotive Headlamp Bulb — H4
+    difficulty: medium
+    question: In automotive bulbs, what does 'H4' refer to?
+    options:
+      - Battery type
+      - Fuse rating
+      - Dual-filament headlamp bulb specification
+      - Light intensity unit
+    correctIndex: 2
+    explanation: >-
+      H4 (9003/HB2) is the standard ECE dual-filament halogen headlamp bulb containing both high-beam (60W)
+      and dipped/low-beam (55W) filaments in one capsule (H1/H7 are single-filament).
+    memoryTip: H4 = Dual-filament (High + Low beam in 1 bulb, 3 prongs)! H1 & H7 = Single filament (2 prongs).
+    improvementArea: Know common automotive bulb codes (H1, H4, H7, P21W) and relay circuits.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q62
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q63
+    number: 63
+    module: transmission-electrical
+    topic: Windshield Wiper Drive Mechanism
+    difficulty: easy
+    question: Which component converts the rotary motion of the wiper motor into oscillating motion of the wiper arms?
+    options:
+      - Relay switch
+      - Linkage mechanism
+      - Gearbox
+      - Washer pump
+    correctIndex: 1
+    explanation: >-
+      A worm-gear motor turns a crank coupled to a four-bar linkage mechanism (crank-rocker linkage) that
+      converts continuous 360° rotation into back-and-forth wiper blade oscillation.
+    memoryTip: Rotary motor -> 4-bar LINKAGE mechanism -> back-and-forth wiper sweep!
+    improvementArea: Review wiper motor park switch and intermittent relay operation.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q63
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q64
+    number: 64
+    module: transmission-electrical
+    topic: Coil-on-Plug (DLI / COP) Ignition
+    difficulty: easy
+    question: In a distributor-less ignition system (DLI), the ignition coil is
+    options:
+      - Shared by all cylinders
+      - Mounted directly on each spark plug
+      - Not required
+      - Used only during cold starts
+    correctIndex: 1
+    explanation: >-
+      In modern Coil-on-Plug (COP) distributor-less ignition systems, an individual compact ignition coil sits
+      directly atop each spark plug, eliminating the mechanical distributor and HT leads (or waste-spark
+      pairs).
+    memoryTip: DLI / COP = Coil-On-Plug = 1 individual coil directly on each spark plug!
+    improvementArea: Compare Distributor ignition, Waste-Spark DIS (1 coil per 2 cylinders), and Coil-on-Plug (COP).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q64
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q65
+    number: 65
+    module: transmission-electrical
+    topic: Diesel Glow Plug Function
+    difficulty: easy
+    question: Which of the following is not a function of the glow plug in a diesel engine?
+    options:
+      - Provide spark for ignition
+      - Assist cold starting
+      - Preheat the combustion chamber
+      - Improve combustion at low temperatures
+    correctIndex: 0
+    explanation: >-
+      Diesel engines are Compression Ignition (no spark!). Glow plugs are electric resistance heaters that
+      preheat cylinder/pre-chamber air to assist cold starting—they never produce a spark.
+    memoryTip: Diesels NEVER use sparks! Glow plugs HEAT air for cold starts.
+    improvementArea: Remember glow plug timer relay and pre-heating indicator lamp operation.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q65
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q66
+    number: 66
+    module: chassis-brakes
+    topic: Two-Wheeler Frame Types Matching
+    difficulty: hard
+    question: >-
+      Match two-wheeler frame types: A. Backbone B. Diamond C. Perimeter D. Step-through E. Trellis with 1.
+      Surround engine for cornering 2. Ease of access/rider comfort 3. Optimized weight/strength via multiple
+      tubes 4. Lightweight/cost-effective 5. High rigidity/stability
+    options:
+      - A1, B2, C3, D4, E5
+      - B1, C2, D3, E4, A5
+      - A4, B5, C1, D2, E3
+      - A2, B4, C5, D3, E1
+    correctIndex: 2
+    explanation: >-
+      A-4 Backbone (lightweight/cost-effective single spine); B-5 Diamond (stressed-member engine gives high
+      rigidity); C-1 Perimeter/Twin-spar (wraps around engine for sport cornering); D-2 Step-through (scooter
+      ease of mount); E-3 Trellis (triangulated steel tubes optimize strength-to-weight).
+    memoryTip: >-
+      Quick anchor match: Step-through (D) = scooter ease of access (2) | Trellis (E) = triangulated tubes (3)
+      -> D2 & E3 uniquely points to Option C!
+    improvementArea: Use 1-or-2 certain anchor matches to eliminate options quickly in 5-pair matching questions.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q66
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q67
+    number: 67
+    module: chassis-brakes
+    topic: Air Suspension Comfort & Stiffness
+    difficulty: easy
+    question: >-
+      Assertion (A): Air suspension systems provide a more comfortable ride than conventional suspension.
+      Reason (R): Air suspension allows dynamic adjustment of air spring stiffness based on load and road
+      conditions.
+    options:
+      - Both (A) and (R) are true, and (R) is the correct explanation of (A)
+      - Both (A) and (R) are true, but (R) is not the correct explanation of (A)
+      - (A) is true, but (R) is false
+      - (A) is false, but (R) is true
+    correctIndex: 0
+    explanation: >-
+      Air bellows automatically adjust pressure via leveling valves/ECAS as payload changes, keeping natural
+      frequency nearly constant (~1–1.5 Hz) and delivering superior ride comfort.
+    memoryTip: >-
+      Air springs self-level and vary stiffness with load -> keeps ride frequency constant -> A & R true, R
+      explains A!
+    improvementArea: 'Review air suspension components: compressor, air reservoir, leveling valve, air bellows.'
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q67
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q68
+    number: 68
+    module: chassis-brakes
+    topic: Steering Pitman Arm Function
+    difficulty: easy
+    question: What is the role of the Pitman arm in a steering gearbox?
+    options:
+      - To transmit motion from the steering wheel to the gearbox
+      - To transmit motion from the gearbox to the steering linkage
+      - To absorb road shocks
+      - To adjust the steering ratio
+    correctIndex: 1
+    explanation: >-
+      Splined to the steering gearbox sector/output shaft, the Pitman (drop) arm swings sideways/fore-aft to
+      push the drag link / centre link of the steering linkage.
+    memoryTip: 'Order: Steering wheel -> Column -> Gearbox -> PITMAN ARM -> Drag link -> Tie rods -> Stub axle!'
+    improvementArea: Trace steering linkage parts on recirculating-ball vs rack-and-pinion layouts.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q68
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q69
+    number: 69
+    module: chassis-brakes
+    topic: Excessive Toe-Out Tyre Wear
+    difficulty: medium
+    question: What is the effect of excessive toe-out on a vehicle?
+    options:
+      - Improved straight-line stability
+      - Increased tyre wear on the inner edges
+      - Reduced steering responsiveness
+      - Reduced oversteer during cornering
+    correctIndex: 1
+    explanation: >-
+      Excessive toe-out drags both tyres slightly inward as they roll, scrubbing rubber off the INNER edges of
+      the front tyres (excessive toe-in wears the OUTER edges; feathered edges indicate toe error).
+    memoryTip: Toe-OUT -> wears INNER edges ("Out wears In")! Toe-IN -> wears OUTER edges ("In wears Out")!
+    improvementArea: >-
+      Memorize tyre wear diagnostics: Underinflation (both edges), Overinflation (centre), Camber (one
+      shoulder), Toe (feathered inner/outer).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q69
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q70
+    number: 70
+    module: chassis-brakes
+    topic: ABS Braking on Wet Roads
+    difficulty: easy
+    question: How does ABS affect braking on wet roads compared to traditional braking systems?
+    options:
+      - It increases braking distance
+      - It locks the wheels to stop the vehicle faster
+      - It does not affect braking distance
+      - It reduces braking distance and improves control
+    correctIndex: 3
+    explanation: >-
+      On wet/slippery surfaces, locked wheels hydroplane/skid with much lower sliding friction; ABS preserves
+      peak rolling friction (~15% slip), reducing stopping distance and retaining steering control.
+    memoryTip: On wet roads, ABS = Shorter stopping distance + Full steering control!
+    improvementArea: >-
+      Note: On deep loose gravel/snow, a locked wheel wedge can shorten distance slightly, though steering
+      control still relies on ABS.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q70
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q71
+    number: 71
+    module: transmission-electrical
+    topic: Clutch Pedal Depressed Action
+    difficulty: easy
+    question: What happens when the clutch pedal is pressed in a vehicle with a multi-plate clutch?
+    options:
+      - The friction plates are engaged
+      - The friction plates are disengaged
+      - The engine power increases
+      - The transmission is locked
+    correctIndex: 1
+    explanation: >-
+      Depressing the clutch pedal pushes the release bearing against the diaphragm/pressure plate fingers,
+      relieving spring clamping force so the friction and steel plates disengage.
+    memoryTip: Press clutch pedal DOWN = DISENGAGE engine from gearbox (so you can shift gears)!
+    improvementArea: Review single-plate vs multi-plate (wet/dry) clutch actuation.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q71
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q72
+    number: 72
+    module: transmission-electrical
+    topic: Torque Converter Lock-Up / Coupling Point
+    difficulty: medium
+    question: >-
+      In a torque converter, what is the term used to describe the condition when the impeller and turbine
+      rotate at nearly the same speed?
+    options:
+      - Torque multiplication
+      - Stall speed
+      - Lock-up
+      - Slip
+    correctIndex: 2
+    explanation: >-
+      At highway cruising speeds when turbine speed approaches impeller speed (~90%+ coupling point), a
+      lock-up clutch mechanically locks the impeller and turbine together to eliminate hydraulic slip losses.
+    memoryTip: Stall = turbine stopped (max torque multiplication); Lock-up = impeller & turbine spin together 1:1!
+    improvementArea: >-
+      Review torque converter stages: Stall -> Acceleration (torque multiplication via Stator) -> Coupling
+      point -> Lock-up.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q72
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q73
+    number: 73
+    module: chassis-brakes
+    topic: Tyre Bead Function
+    difficulty: easy
+    question: What is the role of the bead in a tyre?
+    options:
+      - To ensure a secure fit between the tread and the sidewall
+      - To ensure a secure fit between the tyre and the wheel rim
+      - To reduce tyre wear
+      - To improve fuel efficiency
+    correctIndex: 1
+    explanation: >-
+      The tyre bead contains high-tensile braided steel wire bundles embedded in rubber that anchor the tyre
+      tightly onto the wheel rim flanges and seal air in tubeless tyres.
+    memoryTip: Bead = steel wire ring at the inner circle locking the tyre onto the WHEEL RIM.
+    improvementArea: 'Know tyre anatomy: Tread, Breaker/Belt plies, Carcass plies, Sidewall, Bead bundle, Inner liner.'
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q73
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q74
+    number: 74
+    module: engine-systems
+    topic: Turbocharger Turbine Power Source
+    difficulty: easy
+    question: In a turbocharged internal combustion engine, what powers the turbine connected to the compressor?
+    options:
+      - An external electric motor
+      - Rotation of the crankshaft
+      - Energy from exhaust gases
+      - Pressure of the intake air
+    correctIndex: 2
+    explanation: >-
+      Hot, expanding exhaust gases spin the turbocharger turbine wheel, which drives the coaxial intake
+      compressor wheel.
+    memoryTip: Turbocharger = driven by EXHAUST GASES!
+    improvementArea: Revise wastegate & variable geometry turbocharger (VGT) boost control.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q74
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q75
+    number: 75
+    module: engine-systems
+    topic: Detonation (Knocking) in SI Engines
+    difficulty: easy
+    question: Detonation in a spark-ignition engine results in
+    options:
+      - Reduced fuel consumption
+      - Smooth and stable combustion
+      - Increased thermal efficiency
+      - Knocking noise and mechanical damage
+    correctIndex: 3
+    explanation: >-
+      Detonation (auto-ignition of end-gas ahead of the spark flame front) generates violent high-frequency
+      pressure shockwaves causing metallic pinging/knocking noise, overheating, and piston/ring damage.
+    memoryTip: SI Knocking/Detonation = metallic ping + severe piston erosion/damage!
+    improvementArea: >-
+      Compare SI detonation (end-gas auto-ignition -> high Octane prevents) vs CI diesel knock (long ignition
+      delay -> high Cetane prevents).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q75
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q76
+    number: 76
+    module: engine-systems
+    topic: Reducing Diesel Knock Methods
+    difficulty: medium
+    question: >-
+      Which of the following is not a suitable method for reducing diesel knock in a compression ignition
+      engine?
+    options:
+      - Using high cetane number fuel
+      - Raising the intake air temperature
+      - Lowering the injection pressure
+      - Improving fuel atomization
+    correctIndex: 2
+    explanation: >-
+      Diesel knock is caused by excessive ignition delay; raising cetane number, preheating intake air,
+      raising compression ratio, and improving atomization (higher injection pressure) SHORTEN ignition delay
+      and reduce knock. Lowering injection pressure worsens atomization and increases knock.
+    memoryTip: >-
+      To cut Diesel Knock, SHORTEN ignition delay: High Cetane, Hot intake air, Fine atomization (HIGH
+      injection pressure, NOT lower!).
+    improvementArea: >-
+      Remember opposite knock cures: SI knock wants HIGHER Octane & cooler charge; CI knock wants HIGHER
+      Cetane & hotter/finer charge!
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q76
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q77
+    number: 77
+    module: thermal-engineering
+    topic: Available Energy (Exergy) Definition
+    difficulty: easy
+    question: What does the term 'available energy' (or exergy) signify in thermodynamics?
+    options:
+      - The total amount of heat energy supplied to the system
+      - The portion of energy actually converted into work during a process
+      - The maximum useful work from a system
+      - The minimum amount of work required to complete a thermodynamic cycle
+    correctIndex: 2
+    explanation: >-
+      Available energy (Exergy) is the maximum theoretical useful work obtainable as a system comes into
+      thermodynamic equilibrium with its dead-state environment via reversible processes.
+    memoryTip: Exergy / Available Energy = MAXIMUM useful work possible down to the dead state (T₀, P₀)!
+    improvementArea: Review Exergy (Availability), Irreversibility I = W_rev - W_actual = T₀·S_gen, and Gouy-Stodola theorem.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q77
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q78
+    number: 78
+    module: thermal-engineering
+    topic: Ideal Gas Isothermal Internal Energy
+    difficulty: easy
+    question: The internal energy change of an ideal gas during an isothermal process is
+    options:
+      - Internal energy remains constant
+      - Internal energy equals the heat supplied
+      - Internal energy equals the work done by the gas
+      - Internal energy decreases
+    correctIndex: 0
+    explanation: >-
+      By Joule’s Law, the internal energy U of an ideal gas is a function of temperature ONLY (dU = m·c_v·dT).
+      In an isothermal process, dT = 0 -> ΔU = 0 (internal energy remains constant).
+    memoryTip: Ideal Gas U depends ONLY on T -> Isothermal (constant T) means ΔU = 0 (so Q = W)!
+    improvementArea: 'Remember First Law special cases for ideal gases (Isothermal: Q=W; Isochoric: Q=ΔU; Adiabatic: -ΔU=W).'
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q78
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q79
+    number: 79
+    module: thermal-engineering
+    topic: Otto Cycle Isentropic Processes
+    difficulty: easy
+    question: Which two processes in an air-standard Otto-cycle are reversible and adiabatic (isentropic)?
+    options:
+      - Compression and expansion
+      - Heat addition and rejection
+      - Compression and heat rejection
+      - Expansion and heat addition
+    correctIndex: 0
+    explanation: >-
+      In Otto, Diesel, and Dual cycles alike, the Compression stroke (1–2) and Power/Expansion stroke (3–4)
+      are modeled as reversible adiabatic (isentropic) processes.
+    memoryTip: In ALL IC engine air-standard cycles (Otto, Diesel, Dual), Compression & Expansion are ISENTROPIC!
+    improvementArea: Sketch P-V and T-S diagrams showing 1–2 compression and 3–4 expansion vertical on T-S.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q79
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q80
+    number: 80
+    module: thermal-engineering
+    topic: Morse Test Procedure
+    difficulty: easy
+    question: In Morse test, the indicated power of a multi-cylinder engine can be determined by
+    options:
+      - Shutting down one cylinder at a time
+      - Measuring heat released
+      - Varying fuel supply to engine
+      - Using indicator diagrams
+    correctIndex: 0
+    explanation: >-
+      By cutting spark/fuel to one cylinder at a time while holding RPM constant with the dynamometer, the
+      brake power drop equals that cylinder’s indicated power.
+    memoryTip: Morse test = shut down 1 cylinder at a time at constant RPM!
+    improvementArea: Review assumptions and calculations in Morse test numericals.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q80
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q81
+    number: 81
+    module: engine-systems
+    topic: Engine Compression Test Diagnostic
+    difficulty: easy
+    question: Which of the following tests is used to detect worn piston rings or valves?
+    options:
+      - Emission test
+      - Compression test
+      - Tuning test
+      - Ignition test
+    correctIndex: 1
+    explanation: >-
+      A cylinder compression test (dry & wet squirt-oil check) measures peak cranking pressure to diagnose
+      worn piston rings, scored liners, burnt valves, or blown head gaskets.
+    memoryTip: Low compression that rises after adding oil = worn RINGS; stays low = leaking VALVES or head gasket!
+    improvementArea: Also review Cylinder Leakage (Leak-down) test and Vacuum gauge diagnostics.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q81
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q82
+    number: 82
+    module: engine-systems
+    topic: Bleeding Diesel Fuel System
+    difficulty: easy
+    question: Bleeding of a diesel fuel system is done to
+    options:
+      - Increase fuel pressure
+      - Remove dirt from injectors
+      - Eliminate air from fuel lines
+      - Improve timing
+    correctIndex: 2
+    explanation: >-
+      Air trapped in diesel fuel lines compresses instead of building opening pressure (air-lock), preventing
+      injection. Bleeding vents trapped air using priming pumps and bleed screws.
+    memoryTip: Bleeding fuel OR brake lines = purge trapped AIR bubbles!
+    improvementArea: Remember air-lock symptoms and diesel bleeding sequence (filter bleed screw -> FIP bleed screw).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q82
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q83
+    number: 83
+    module: engine-systems
+    topic: Diesel FIP Phasing
+    difficulty: medium
+    question: Phasing in diesel F.I. pumps ensures
+    options:
+      - Fuel is filtered before injection
+      - Pump and crankshaft rotate at same speed
+      - Injectors open at correct order and timing
+      - Engine oil pressure is maintained
+    correctIndex: 2
+    explanation: >-
+      On a diesel test bench, PHASING sets the exact angular intervals (e.g., 90° cam / 180° crank in 4-cyl)
+      at which each pump element begins delivery so every cylinder injects in exact firing order and timing
+      (CALIBRATION equalizes fuel quantity across elements).
+    memoryTip: Calibration = equal FUEL QUANTITY across cylinders; Phasing = equal ANGULAR TIMING / firing order!
+    improvementArea: Distinguish Calibration vs Phasing in inline diesel FIP test-bench adjustments.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q83
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q84
+    number: 84
+    module: chassis-brakes
+    topic: Tyre Wear on Both Outer Edges
+    difficulty: easy
+    question: Excessive tyre wear on both outer edges of the tread is usually a sign of
+    options:
+      - Overinflation
+      - Underinflation
+      - Excessive camber
+      - Misaligned toe angle
+    correctIndex: 1
+    explanation: >-
+      When a tyre is underinflated, the centre of the tread bows upward slightly off the road and the vehicle
+      weight concentrates on BOTH outer tread shoulders, wearing them rapidly.
+    memoryTip: Underinflated = BOTH outer edges wear! Overinflated = CENTRE wears! Camber = ONE edge wears!
+    improvementArea: Memorize all 4 classic tyre wear patterns.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q84
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q85
+    number: 85
+    module: chassis-brakes
+    topic: Steering Gearbox Play Adjustment
+    difficulty: medium
+    question: Play in the steering gearbox is usually corrected by adjusting
+    options:
+      - Toe-in angle
+      - Sector shaft clearance
+      - Kingpin inclination
+      - Torsion bar preload
+    correctIndex: 1
+    explanation: >-
+      Free play / backlash inside a worm-and-sector or recirculating-ball steering box is adjusted via the
+      sector-shaft (cross-shaft) lash adjuster screw and worm bearing preload.
+    memoryTip: Gearbox backlash = adjust SECTOR SHAFT mesh clearance (and worm bearing preload)!
+    improvementArea: Distinguish steering box lash adjustment from tie-rod toe alignment.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q85
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q86
+    number: 86
+    module: chassis-brakes
+    topic: Spongy Hydraulic Brake Pedal Cause
+    difficulty: easy
+    question: In hydraulic brakes, a spongy brake pedal is typically caused by
+    options:
+      - Overheated drums
+      - Worn-out wheel cylinder
+      - Air trapped in brake lines
+      - Improper tyre pressure
+    correctIndex: 2
+    explanation: >-
+      Brake fluid is virtually incompressible, whereas trapped air pockets compress easily under pedal
+      force—giving a soft, "spongy" pedal feel cured by brake bleeding.
+    memoryTip: Spongy/springy brake pedal = AIR trapped in hydraulic lines -> Bleed the brakes!
+    improvementArea: >-
+      Review brake troubleshooting: Spongy pedal (air), Low pedal (worn shoes/leak), Pulling (stuck
+      caliper/contaminated lining).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q86
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q87
+    number: 87
+    module: chassis-brakes
+    topic: Unitised Body Crash Safety & Weight
+    difficulty: easy
+    question: Which of the following body construction methods offers better crash safety and weight reduction?
+    options:
+      - Body-on-frame construction
+      - Unitised frame and body construction
+      - Channel frame construction
+      - Three-quarter floating frame
+    correctIndex: 1
+    explanation: >-
+      Unitised (unibody/monocoque) construction integrates structural crumple zones into a lighter, stiffer
+      body shell, improving passenger crash protection and fuel efficiency.
+    memoryTip: Unibody / Unitised = lighter + engineered crumple zones -> better crash safety!
+    improvementArea: Review active vs passive vehicle safety features.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q87
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q88
+    number: 88
+    module: chassis-brakes
+    topic: Fiberglass Composite Matrix
+    difficulty: easy
+    question: Fiberglass used in car body construction is a composite of glass fibres and
+    options:
+      - Copper
+      - Epoxy or resin matrix
+      - Teflon
+      - Carbon steel
+    correctIndex: 1
+    explanation: >-
+      Fiberglass (GFRP) consists of reinforcing glass fibres embedded within a thermosetting polymer resin
+      matrix (polyester or epoxy resin).
+    memoryTip: GFRP = Glass Fibres + Polymer Resin / Epoxy matrix.
+    improvementArea: Review lightweight automotive body materials (AHSS, aluminium alloys, CFRP, GFRP).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q88
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q89
+    number: 89
+    module: modern-tech-emissions
+    topic: AGV — Automatic Guided Vehicle
+    difficulty: easy
+    question: An AGV (Automatic Guided Vehicle) is most commonly used in
+    options:
+      - Passenger transport
+      - Urban roadways
+      - Industrial automation and cargo movement
+      - Highway patrolling
+    correctIndex: 2
+    explanation: >-
+      AGVs are driverless autonomous mobile carriers used inside factories, assembly lines, and warehouses
+      following floor wires, magnetic strips, QR codes, or LiDAR paths.
+    memoryTip: AGV = factory/warehouse automated material-handling robot.
+    improvementArea: Revise modern transport & industrial automation acronyms (AGV, EV, ADAS, V2X).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q89
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q90
+    number: 90
+    module: driving-regulations
+    topic: Highway Superelevation Purpose
+    difficulty: easy
+    question: Super elevation is provided in roads to counteract
+    options:
+      - Wind force
+      - Skidding on curves
+      - Passenger discomfort
+      - Dust accumulation
+    correctIndex: 1
+    explanation: >-
+      Road superelevation (banking) tilts the carriageway inward on horizontal curves to counteract outward
+      centrifugal force, preventing lateral skidding and vehicle overturning.
+    memoryTip: 'Superelevation equation: e + f = V² / (gR) -> counters centrifugal force & skidding on curves!'
+    improvementArea: Review highway geometric design basics (superelevation, sight distance, transition curves).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q90
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q91
+    number: 91
+    module: mv-act-taxation
+    topic: Good Samaritan Definition (Sec 134A)
+    difficulty: medium
+    question: >-
+      Who is a 'Good Samaritan' as envisaged in Section 134A of Motor Vehicles Act 1988? (i) providing medical
+      care to accident victims (ii) providing non-medical care/assistance at the scene (iii) providing legal
+      aid to the victim (iv) transporting victim to hospital
+    options:
+      - (i) and (ii) only
+      - (i), (ii) and (iv) only
+      - (i), (ii) and (iii) only
+      - (iv) only
+    correctIndex: 1
+    explanation: >-
+      Under Section 134A (inserted by MV Amendment Act, 2019), a Good Samaritan is a person who in good faith,
+      voluntarily and without expectation of reward, renders emergency medical or non-medical care/assistance
+      at the accident scene OR transports the victim to a hospital (legal aid is not part of the definition).
+    memoryTip: >-
+      Good Samaritan (Sec 134A) = Scene medical care + Non-medical help + Transport to hospital (NOT legal
+      aid!). Protected from civil/criminal liability.
+    improvementArea: >-
+      Review all 2019 Amendment additions: Sec 134A (Good Samaritan), Sec 161 (Hit-and-run compensation), Sec
+      199A (Juvenile).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q91
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q92
+    number: 92
+    module: mv-act-taxation
+    topic: Heavy Goods Vehicle GVW Threshold
+    difficulty: easy
+    question: A heavy goods vehicle means a goods vehicle whose gross vehicle weight exceeds
+    options:
+      - 7500 kg
+      - 13500 kg
+      - 12000 kg
+      - 16000 kg
+    correctIndex: 2
+    explanation: >-
+      Under Section 2(16) of the MV Act, 1988, a Heavy Goods Vehicle (HGV) is any goods carriage whose Gross
+      Vehicle Weight exceeds 12,000 kg (7,500–12,000 kg is Medium; ≤ 7,500 kg is Light).
+    memoryTip: 'GVW Thresholds: ≤ 7,500 kg (LMV) | 7,500–12,000 kg (Medium) | > 12,000 kg (Heavy)!'
+    improvementArea: Memorize GVW boundaries (7,500 kg and 12,000 kg) and unladen vs gross weight definitions.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q92
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q93
+    number: 93
+    module: driving-regulations
+    topic: Intersection Right-of-Way Priority
+    difficulty: easy
+    question: In an intersection of two major roads, preference should be given to
+    options:
+      - Vehicles coming from opposite side
+      - Vehicles having larger size
+      - Vehicles coming from left side
+      - Vehicles coming from right side
+    correctIndex: 3
+    explanation: >-
+      Under Regulation 9 of the Motor Vehicles (Driving) Regulations, 2017, on approaching an uncontrolled
+      intersection, the driver shall give way to traffic already in the intersection and to vehicles
+      approaching from the RIGHT side.
+    memoryTip: In left-hand-drive-side India, always yield to traffic on your RIGHT at uncontrolled junctions!
+    improvementArea: Revise Regulation 9 right-of-way rules (roundabouts, main vs minor road, pedestrian crossings).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q93
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q94
+    number: 94
+    module: driving-regulations
+    topic: Manual Hand Signals Without Indicators
+    difficulty: medium
+    question: >-
+      Which are the manual hand signals to be shown in vehicles not fitted with electrical/mechanical signal
+      devices? (i) Stop (ii) Right turn (iii) Slow down (iv) Left turn (v) Signal permitting to overtake
+    options:
+      - (i), (ii), (iii), (iv) and (v)
+      - (i), (ii), (iii) and (iv)
+      - (ii), (iii), (iv) and (v)
+      - (i), (ii), (iv) and (v)
+    correctIndex: 3
+    explanation: >-
+      Under Regulation 16 / Schedule of the MV (Driving) Regulations, 2017, the prescribed manual hand signals
+      when indicators are absent/inoperative cover: Stop, Right turn, Left turn, and Signal permitting
+      overtaking (or slow down/stop combined — Regulation 16 lists (i), (ii), (iv), and (v) as distinct hand
+      signals in this question).
+    memoryTip: >-
+      Remember the 4 classic right-arm driver hand signals tested in PSC (i, ii, iv, v): Stop, Right turn,
+      Left turn, Wave to overtake!
+    improvementArea: Review Regulation 16 of MV (Driving) Regulations, 2017 word-for-word.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q94
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q95
+    number: 95
+    module: driving-regulations
+    topic: Safe Following Distance Rule
+    difficulty: easy
+    question: What is safe distance?
+    options:
+      - 15 meters
+      - Sufficient distance so as to be able to stop safely
+      - Distance equivalent to the length of the vehicle going ahead
+      - 5 meters
+    correctIndex: 1
+    explanation: >-
+      Regulation 5(6) of the MV (Driving) Regulations, 2017 defines keeping a safe distance behind the vehicle
+      ahead as maintaining sufficient distance to avoid collision and stop safely if the front vehicle
+      suddenly slows or stops.
+    memoryTip: Safe distance is speed-dependent (not a fixed 5 m or 15 m!) -> sufficient distance to stop safely!
+    improvementArea: Note the 2-second rule (longer in rain/heavy vehicles) behind Regulation 5(6).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q95
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q96
+    number: 96
+    module: driving-regulations
+    topic: Broken-Down Vehicle Warning Triangle
+    difficulty: easy
+    question: >-
+      In case a vehicle with more than two wheels has broken down at a place where it can be recognised in
+      time as a stationary vehicle, the reflective traffic warning triangles shall be placed behind the broken
+      down vehicle at what distance?
+    options:
+      - 45 meters
+      - 50 meters
+      - 75 meters
+      - 100 meters
+    correctIndex: 1
+    explanation: >-
+      Under the MV (Driving) Regulations, 2017, reflective warning triangles must be placed 50 metres behind a
+      broken-down vehicle (>2 wheels) so oncoming traffic is alerted in time.
+    memoryTip: 50 metres behind! (Tested in both 045/2023 Q81 AND 059/2025 Q96!).
+    improvementArea: >-
+      Notice recurring high-yield numbers across 2023 and 2025 PSC papers (50 m warning triangle, Emergency
+      priority, Left overtaking).
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q96
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q97
+    number: 97
+    module: driving-regulations
+    topic: Emergency Vehicle Right-of-Way Priority
+    difficulty: easy
+    question: >-
+      The priority within the category of emergency vehicles with regard to right of way over all other
+      vehicles:
+    options:
+      - First ambulance, second fire service, third Police, fourth any other emergency management vehicle
+      - First fire service, second ambulance, third any emergency management vehicle, fourth Police
+      - First ambulance, second fire service, third any other emergency management vehicle, fourth Police
+      - First fire service, second ambulance, third police, fourth any emergency management vehicle
+    correctIndex: 3
+    explanation: >-
+      Under Regulation 27(4) of the MV (Driving) Regulations, 2017, priority order is: 1st Fire service
+      vehicle -> 2nd Ambulance -> 3rd Police vehicle -> 4th any other designated emergency management vehicle.
+    memoryTip: '"FAP-O": Fire -> Ambulance -> Police -> Other emergency! (Identical rule tested in 045/2023 Q82!).'
+    improvementArea: Memorize Regulation 27 emergency vehicle priority order.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q97
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q98
+    number: 98
+    module: driving-regulations
+    topic: Lane Splitting Definition
+    difficulty: easy
+    question: What is Lane splitting (Lane within a lane)?
+    options:
+      - A four lane road merges with a six lane road
+      - Stage carriages move from one lane to bus bay to pick or set down passengers
+      - Motorcyclists filter between three and four wheeled vehicles in urban areas
+      - When a six lane road merges with a four lane road
+    correctIndex: 2
+    explanation: >-
+      Under Regulation 6(4) / lane discipline rules of MV (Driving) Regulations, 2017, lane splitting ("lane
+      within a lane") refers to motorcyclists/two-wheelers weaving or filtering between three- and
+      four-wheeled vehicles (which is prohibited except when traffic is stationary/as regulated).
+    memoryTip: Lane splitting = two-wheelers squeezing between larger vehicles ("lane within a lane")!
+    improvementArea: Revise Regulation 6 lane driving and Regulation 7/8 prohibited maneuvers.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q98
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q99
+    number: 99
+    module: mv-act-taxation
+    topic: Disqualification of Driving Licence (Sec 19)
+    difficulty: medium
+    question: >-
+      Which of the following acts when done by a holder of a driving licence shall result in disqualification
+      of driving licence? (i) Theft of motor vehicle (ii) Carrying overload in goods carriages (iii) Failure
+      to stop when signaled by an authorised person (iv) Transport of goods prohibited under any law
+    options:
+      - (ii), (iii) and (iv)
+      - (i), (ii), (iii) and (iv)
+      - (ii) and (iii)
+      - (i), (ii) and (iii)
+    correctIndex: 1
+    explanation: >-
+      Under Section 19 of the MV Act, 1988 read with Rule 21 of CMVR, 1989 (acts constituting nuisance/danger
+      to the public), all four listed offences—vehicle theft, overloading goods carriages, failing to stop
+      when signalled by an authorised officer, and carrying prohibited goods—can lead to DL
+      disqualification/revocation.
+    memoryTip: Sec 19 + CMVR Rule 21 covers ALL 4 serious offences -> (i), (ii), (iii) and (iv)!
+    improvementArea: Read Rule 21 of CMVR, 1989 listing all grounds for driving licence disqualification.
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q99
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q100
+    number: 100
+    module: driving-regulations
+    topic: Left-Side Overtaking Permitted Cases
+    difficulty: easy
+    question: >-
+      Which of the following are correct? (i) Both vehicles on a multi-lane road and the vehicle ahead can be
+      safely overtaken in a marked lane to the left (ii) The vehicle to be overtaken is turning right or
+      making a 'U' turn from the centre and signaling, safe to overtake from left (iii) The vehicle to be
+      overtaken is stationary and it is safe to pass from the left
+    options:
+      - (i), (ii) and (iii)
+      - (i) and (iii)
+      - (ii) and (iii)
+      - (i) and (ii)
+    correctIndex: 0
+    explanation: >-
+      Under Regulation 12(2) of the MV (Driving) Regulations, 2017, all three exceptions permit safe
+      overtaking from the left (identical to 045/2023 Q84).
+    memoryTip: Multi-lane marked left lane + Right/U-turner ahead + Stationary vehicle = ALL 3 allow safe left pass!
+    improvementArea: Notice how 059/2025 Q96, Q97, and Q100 directly mirror 045/2023 Q81, Q82, and Q84!
+    source:
+      siteName: Kerala PSC Official Records (059/2025/OL)
+      url: https://www.keralapsc.gov.in/sites/default/files/2025-06/59-2025.pdf
+      reference: QP 059/2025/OL (MTSI Police) & Provisional Key (59-2025.pdf) — Q100
+      verifiedAt: '2026-12-08'
+      status: verified

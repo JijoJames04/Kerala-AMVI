@@ -1,0 +1,509 @@
+# Sanfoundry Practice Set — Engine Parts (12 Qs) & Valve Mechanisms (11 Qs)
+# Verified against standard IC engine textbooks (Heywood, Ganesan, Kirpal Singh)
+
+slug: sanfoundry-engine-mcqs-01
+title: Sanfoundry Engine MCQs — Parts & Valve Mechanisms
+subtitle: Sanfoundry Automobile Engineering Bank (23 Qs) · Engine Components (12) + Valve Mechanisms (11) · Textbook Verified
+paperType: practice-bank
+categoryNo: Site Bank · Sanfoundry
+totalQuestions: 23
+totalMarks: 23
+durationSeconds: 1260
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 23
+sourceCollectionNote: 'Compiled and technically verified from Sanfoundry Automobile Engineering sets: "Various Parts of Engine" (12 Qs) and "Engine Valves and their Mechanisms" (11 Qs).'
+officialLinks:
+  - label: 'Sanfoundry: Various Parts of Engine'
+    url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+    fileNote: Questions 1–12 source archive
+  - label: 'Sanfoundry: Engine Valves & Mechanisms'
+    url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+    fileNote: Questions 13–23 source archive
+lastVerified: '2026-12-08'
+order: 5
+questions:
+  - id: sf-eng-q001
+    number: 1
+    module: engine-systems
+    topic: Connecting Rod Manufacturing Material
+    difficulty: easy
+    question: What is the material of the connecting rod?
+    options:
+      - Mild steel
+      - Forged steel
+      - Tool steel
+      - Cast iron
+    correctIndex: 1
+    explanation: Connecting rods undergo severe cyclic axial tension, compression/buckling, and whipping inertia loads, so they are drop-forged from alloy/carbon FORGED STEEL (or sintered/forged steel or Ti/Al alloys in racing).
+    memoryTip: Con-rod takes alternating tension + buckling -> FORGED STEEL (H-section beam)!
+    improvementArea: 'Memorize standard IC engine materials: Piston (Al alloy), Piston rings (Cast iron), Crankshaft & Con-rod (Forged steel).'
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 1 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q002
+    number: 2
+    module: engine-systems
+    topic: Piston Alloy Material
+    difficulty: easy
+    question: Which of the following item is made of aluminium alloy?
+    options:
+      - Piston ring
+      - Piston
+      - Connecting rod
+      - Crankshaft
+    correctIndex: 1
+    explanation: Modern pistons are cast or forged from eutectic aluminium-silicon alloy (~11–13% Si) for ~3× lighter reciprocating mass and ~3× higher thermal conductivity than cast iron.
+    memoryTip: Lightweight reciprocating + quick heat dissipation = ALUMINIUM ALLOY piston!
+    improvementArea: Know silicon percentage (~12% Al-Si Lo-Ex alloy) used to control piston thermal expansion.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 2 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q003
+    number: 3
+    module: engine-systems
+    topic: Piston Pin Terminology
+    difficulty: easy
+    question: Piston pin is also known as
+    options:
+      - Gudgeon pin
+      - Crank pin
+      - Screw pin
+      - None of the mentioned
+    correctIndex: 0
+    explanation: The hollow case-hardened steel wrist pin pivoting the piston to the connecting-rod small end is universally called the GUDGEON PIN (British/Indian terminology) or wrist pin (US).
+    memoryTip: Piston small end = Gudgeon / Wrist pin; Crankshaft big end = Crankpin!
+    improvementArea: Compare full-floating, semi-floating, and fixed gudgeon-pin retention layouts.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 3 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q004
+    number: 4
+    module: engine-systems
+    topic: Compression Ring Placement
+    difficulty: easy
+    question: Compression rings are fitted at the
+    options:
+      - Middle of skirt
+      - Bottom of skirt
+      - Top of skirt
+      - None of the mentioned
+    correctIndex: 2
+    explanation: Compression rings occupy the top grooves of the piston ring belt right at the crown / top of the piston skirt, directly sealing high-pressure combustion gases above the oil-control ring.
+    memoryTip: Top grooves (top of skirt, near crown) = Compression rings; Lower groove = Oil scraper ring!
+    improvementArea: 'Understand ring belt zones: top land, second land, compression grooves, and oil-drain holes.'
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 4 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q005
+    number: 5
+    module: engine-systems
+    topic: Piston Ring End Gap Purpose
+    difficulty: easy
+    question: Piston rings are not completely closed because
+    options:
+      - Closed rings are hard to manufacture
+      - Gap allows the ring to expand and fit over
+      - They are designed to let pass some lubricant to the combustion chamber
+      - None of the mentioned
+    correctIndex: 1
+    explanation: A split end gap lets the springy cast-iron ring expand slightly to slip over the piston crown into its groove and provides thermal expansion clearance (~0.25–0.50 mm) inside the hot cylinder bore.
+    memoryTip: Ring gap lets it stretch onto the piston groove AND expand safely under combustion heat!
+    improvementArea: Know what happens when ring end gap is too small (ring butting/scuffing) or too large (excess blow-by).
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 5 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q006
+    number: 6
+    module: engine-systems
+    topic: Full-Floating Gudgeon Pin Retainer
+    difficulty: easy
+    question: The entrance of the piston pin hole is sealed by
+    options:
+      - Steel plating
+      - Snap ring
+      - Rubber ring
+      - None of the mentioned
+    correctIndex: 1
+    explanation: In a full-floating gudgeon pin assembly, hardened steel circlips (snap rings) fit into machined internal grooves at both ends of the piston pin bosses so the steel pin cannot slide out and score the cylinder wall.
+    memoryTip: Gudgeon pin ends locked against bore scoring by CIRCLIPS / SNAP RINGS!
+    improvementArea: Revise full-floating vs interference-fit (press-fit) piston pin designs.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 6 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q007
+    number: 7
+    module: engine-systems
+    topic: Compression Ring Cross-Section Shapes
+    difficulty: medium
+    question: Compression rings have which type of cross section?
+    options:
+      - Rectangular
+      - L shaped
+      - Keystone
+      - All of the mentioned
+    correctIndex: 3
+    explanation: Depending on engine load and ring-sticking resistance, compression rings use rectangular plain sections, L-shaped (Dykes) pressure-energized sections, or tapered keystone sections (common in heavy-duty diesels to break carbon deposits).
+    memoryTip: Diesel high-soot = Keystone; High-RPM SI seal = L-shaped/Dykes; Standard = Rectangular -> All of the mentioned!
+    improvementArea: Learn why top compression rings often have barrel-faced profiles or molybdenum/chrome coatings.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 7 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q008
+    number: 8
+    module: engine-systems
+    topic: Standard Passenger Car Ring Pack
+    difficulty: easy
+    question: Passenger car engines contain
+    options:
+      - 2 compression rings and 1 oil control ring
+      - 2 compression rings and 2 oil control rings
+      - 1 compression ring and 1 oil control ring
+      - 2 compression rings and no oil control ring
+    correctIndex: 0
+    explanation: 'Typical modern 4-stroke passenger-car pistons carry a 3-ring pack: 2 top compression rings (gas sealing + heat transfer) and 1 lower oil-control ring (metering cylinder lubrication).'
+    memoryTip: 'Modern car piston = 3 rings total: 2 Compression + 1 Oil Control!'
+    improvementArea: Contrast 3-ring car pistons vs older 4- or 5-ring heavy diesel truck pistons.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 8 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q009
+    number: 9
+    module: engine-systems
+    topic: Primary Functions of Engine Piston
+    difficulty: easy
+    question: The function of a piston is
+    options:
+      - It forms a movable wall of combustion chamber
+      - It transmits turning force to the crankshaft via connecting rod
+      - It functions like crosshead and transmits side thrusts
+      - All of the mentioned
+    correctIndex: 3
+    explanation: In trunk-type automotive IC engines without a separate crosshead, the piston seals combustion pressure, drives the crank via the connecting rod, AND guides lateral side-thrust forces against the cylinder wall.
+    memoryTip: Piston = Movable chamber lid + Pressure transmitter + Trunk crosshead guide -> All of the mentioned!
+    improvementArea: Connect piston skirt contact area to minimum side-thrust wear and thermal cam grinding.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 9 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q010
+    number: 10
+    module: engine-systems
+    topic: Piston Skirt Length to Bore Ratio
+    difficulty: medium
+    question: If the diameter of a piston is 'D' then the length of skirt is usually of the range of
+    options:
+      - 0.75D to 0.8D
+      - 0.5D to D
+      - 1.5D to 2D
+      - 0.2D to 0.6D
+    correctIndex: 0
+    explanation: 'In classic IC engine empirical machine design proportions, total piston length L ≈ 1.0D–1.5D while the lower guiding skirt length is sized around 0.65D to 0.8D (Sanfoundry standard range: 0.75D to 0.8D) to balance side thrust.'
+    memoryTip: Total piston height ≈ 1.0–1.5D; guiding Skirt portion ≈ 0.75D to 0.8D!
+    improvementArea: Review standard empirical proportions for piston crown thickness, ring lands, and skirt length.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 10 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q011
+    number: 11
+    module: engine-systems
+    topic: Cylinder Head Gasket Purpose
+    difficulty: easy
+    question: The plate which acts as a packing between cylinder block and cylinder head is called
+    options:
+      - Chaplet
+      - Liner
+      - Gasket
+      - Flange
+    correctIndex: 2
+    explanation: A cylinder head gasket seals high combustion pressures, pressurized engine oil galleries, and water coolant passages simultaneously across the machined block-to-head deck joint.
+    memoryTip: Block-to-Head multi-fluid pressure seal = Cylinder Head GASKET!
+    improvementArea: Know head-bolt torque tightening sequences (centre outward spiral) to prevent gasket blow-out.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 11 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q012
+    number: 12
+    module: engine-systems
+    topic: Automotive Cylinder Head Gasket Types
+    difficulty: easy
+    question: Which one of the following is a type of gasket?
+    options:
+      - Copper asbestos
+      - Steel asbestos
+      - Single sheet rigid
+      - All of the mentioned
+    correctIndex: 3
+    explanation: Classic and modern head gaskets include copper-asbestos sandwiches, steel-reinforced composite gaskets, corrugated single-sheet embossed metal gaskets (MLS), and elastomeric bead seals.
+    memoryTip: Copper/steel composite + single-sheet metallic gaskets -> All of the mentioned!
+    improvementArea: Compare Multi-Layer Steel (MLS) gaskets in modern aluminium-head engines vs older composite gaskets.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-mcqs/
+      reference: Sanfoundry — "Various Parts of Engine" · Question 12 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q013
+    number: 13
+    module: engine-systems
+    topic: Baseline Four-Stroke Cylinder Valve Count
+    difficulty: easy
+    question: In a four stroke engine each cylinder has
+    options:
+      - One valve
+      - Two valves
+      - Three valves
+      - Four valves
+    correctIndex: 1
+    explanation: In the fundamental four-stroke engine configuration covered in introductory automobile textbooks, each cylinder has two poppet valves — 1 inlet valve and 1 exhaust valve (modern multi-valve DOHC heads commonly use 4 valves/cylinder).
+    memoryTip: Basic 4-stroke cylinder = 2 valves (1 Inlet + 1 Exhaust); modern multi-valve DOHC = 4 valves!
+    improvementArea: Contrast 2-valve vs 4-valve DOHC breathing efficiency at high engine speeds.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 13 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q014
+    number: 14
+    module: engine-systems
+    topic: Mechanical CI Fuel Injection Pressure
+    difficulty: medium
+    question: In a diesel engine the fuel injection pressure is in the range
+    options:
+      - 100 to 170 atm
+      - 60 to 70 atm
+      - 30 to 40 atm
+      - 20 to 25 atm
+    correctIndex: 0
+    explanation: In conventional mechanical pintle/hole fuel injection pumps covered in standard textbooks, opening injection pressure is 100–170 atm (~100–200 bar; compare modern CRDI electronic rails reaching 1,600–2,000 bar).
+    memoryTip: Classic mechanical diesel injector = 100–170 atm (~150 bar); Modern CRDI = 1,800 bar!
+    improvementArea: Keep mechanical IDI/DI injection pressure ranges separate from CRDI common-rail pressures.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 14 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q015
+    number: 15
+    module: engine-systems
+    topic: Camshaft-Driven Valve Actuation
+    difficulty: easy
+    question: The valve is opened as the cam lobe on the cam raises the
+    options:
+      - Bearing
+      - Piston
+      - Valve lifter
+      - Valve seat
+    correctIndex: 2
+    explanation: As the eccentric cam nose rotates, it pushes the cam follower / valve lifter (tappet) upward, transferring lift either directly (OHC bucket tappet) or via pushrod and rocker arm (OHV) to unseat the valve.
+    memoryTip: Cam lobe -> raises VALVE LIFTER (tappet) -> opens valve!
+    improvementArea: Trace OHV pushrod vs SOHC/DOHC direct bucket-tappet valve train links.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 15 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q016
+    number: 16
+    module: engine-systems
+    topic: Exhaust Valve Operating Temperature
+    difficulty: medium
+    question: Exhaust valve temperature is about
+    options:
+      - 35 degree celsius
+      - 100 degree celsius
+      - 150 degree celsius
+      - 500 degree celsius
+    correctIndex: 3
+    explanation: Unlike intake valves cooled continuously (~250–350 °C) by fresh incoming charge, exhaust valves are swept by hot combustion gases (~750–900 °C) and typically run around 500 °C–700 °C (using heat-resistant austenitic steel & sodium-filled stems).
+    memoryTip: Intake valve runs cooler (~300 °C); Exhaust valve glows hot (~500 °C+)!
+    improvementArea: Understand why sodium-filled hollow exhaust valve stems help transfer heat to cylinder head guides.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 16 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q017
+    number: 17
+    module: engine-systems
+    topic: Intake vs Exhaust Valve Head Size
+    difficulty: easy
+    question: The size of the engine intake valve is
+    options:
+      - Same as that of exhaust valve
+      - Smaller than that of exhaust valve
+      - Larger than that of exhaust valve
+      - Does not depend upon the size of exhaust valve
+    correctIndex: 2
+    explanation: Intake valves are made larger (~15–20% bigger head diameter) than exhaust valves to maximize volumetric efficiency under gentle suction pressure drop (<1 bar), whereas exhaust gases blow out forcefully under ~4–5 bar cylinder pressure.
+    memoryTip: Suction is gentle (~1 bar), Exhaust is pushed hard (4+ bar) -> INTAKE valve must be LARGER!
+    improvementArea: Connect intake valve size directly to volumetric efficiency tuning.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 17 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q018
+    number: 18
+    module: engine-systems
+    topic: Tappet Valve Clearance Measuring Gauge
+    difficulty: easy
+    question: The device used to measure the clearance between the valve and tappet of an IC engine is
+    options:
+      - Feeler gauge
+      - Snap gauge
+      - Slip gauge
+      - Micrometer
+    correctIndex: 0
+    explanation: A calibrated thin steel blade set — a FEELER GAUGE — is slipped into the gap between rocker tip / cam heel and valve stem tip when the follower sits on the cam base circle to verify cold/hot tappet clearance (~0.15–0.35 mm).
+    memoryTip: Gap between tappet & valve stem = FEELER GAUGE blade check!
+    improvementArea: Revise cold vs warm engine tappet adjustment rules and hydraulic lash adjusters.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 18 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q019
+    number: 19
+    module: engine-systems
+    topic: Function of Tappet Valve Clearance
+    difficulty: easy
+    question: The purpose of valve clearance is to
+    options:
+      - Allow the valve to expand
+      - Allow the sliding of valve in the guide
+      - Ensure that the valve closes fully
+      - Ensure that the crankshaft is free to rotate
+    correctIndex: 2
+    explanation: Leaving small cold tappet lash compensates for thermal elongation of the hot exhaust/intake valve stem so the valve still SEATS AND CLOSES COMPLETELY at operating temperature without burning the seat.
+    memoryTip: Hot valve stem grows longer -> Cold lash prevents it riding open -> ENSURES FULL CLOSING!
+    improvementArea: Review symptoms of zero tappet clearance (burned exhaust valve, compression loss) vs excessive lash (clatter).
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 19 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q020
+    number: 20
+    module: engine-systems
+    topic: Valve Opening and Closing Mechanisms
+    difficulty: easy
+    question: The opening and closing of a valve is respectively done by
+    options:
+      - A cam and a spring
+      - A spring and a cam
+      - Gas pressure and cam
+      - Cylinder vacuum and spring
+    correctIndex: 0
+    explanation: In conventional poppet valve trains, mechanical CAM lobe lift positively forces the valve open against spring preload, while helical VALVE SPRING tension returns and holds the valve shut against its seat.
+    memoryTip: Positive push OPEN = CAM; Return shut CLOSE = VALVE SPRING!
+    improvementArea: Note Desmodromic cam-closed systems as the rare racing exception (Ducati) without return springs.
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 20 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q021
+    number: 21
+    module: engine-systems
+    topic: Actual Exhaust Valve Opening Timing
+    difficulty: easy
+    question: On modern four stroke engines the exhaust valve opens just
+    options:
+      - Before TDC
+      - After TDC
+      - Before BDC
+      - After BDC
+    correctIndex: 2
+    explanation: Exhaust valves open early (~40°–55° BEFORE BDC during late power stroke) so high residual pressure ("blowdown") rapidly escapes before the piston rises on the exhaust stroke, slashing pumping losses.
+    memoryTip: IVO = Before TDC; EVO = BEFORE BDC (blowdown advantage)!
+    improvementArea: 'Memorize typical 4-stroke valve timing angles: IVO ~10–20° bTDC, IVC ~40° aBDC, EVO ~45° bBDC, EVC ~10–15° aTDC.'
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 21 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q022
+    number: 22
+    module: engine-systems
+    topic: Actual Intake Valve Opening Timing
+    difficulty: easy
+    question: On modern four stroke engines the inlet valve opens just
+    options:
+      - Before TDC
+      - After TDC
+      - Before BDC
+      - After BDC
+    correctIndex: 0
+    explanation: Intake valves crack open ~10°–20° BEFORE TDC at the end of exhaust stroke so the valve reaches useful flow area by early suction and creates brief valve overlap scavenging.
+    memoryTip: Inlet opens EARLY = BEFORE TDC (overlapping with late exhaust closing after TDC)!
+    improvementArea: Calculate total valve overlap degrees directly from IVO (°bTDC) + EVC (°aTDC).
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 22 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sf-eng-q023
+    number: 23
+    module: engine-systems
+    topic: Engine Oil Gallery Relief Valve Function
+    difficulty: easy
+    question: A relief valve is fitted to the main oil gallery of an engine. The purpose of this valve is to
+    options:
+      - Limit the maximum oil pressure
+      - Open when the oil is hot
+      - Maintain the supply if the gallery becomes blocked
+      - Stop the oil flow to the bearings
+    correctIndex: 0
+    explanation: Driven off engine RPM, positive-displacement oil pumps create dangerous over-pressure in cold oil or high RPMs; a spring-loaded pressure relief valve vents excess oil back to the sump to LIMIT MAXIMUM OIL PRESSURE (~3–5 bar).
+    memoryTip: Oil gallery Pressure Relief Valve = pressure capper -> LIMITS MAXIMUM OIL PRESSURE!
+    improvementArea: Distinguish Oil Pressure Relief Valve (limits peak bar) from Oil Filter Bypass Valve (opens if filter clogs).
+    source:
+      siteName: Sanfoundry — Automobile Engineering MCQs
+      url: https://www.sanfoundry.com/automobile-engineering-multiple-choice-questions-answers/
+      reference: Sanfoundry — "Engine Valves and their Mechanisms" · Question 23 (published key)
+      verifiedAt: '2026-12-08'
+      status: verified

@@ -1,0 +1,1038 @@
+# MCQmate Practice Set — 46 Curated Automobile Engineering MCQs (5-Option A–E Preserved)
+# Duplicate/garbled entries excluded; 4 items flagged needs-review with modern textbook notes
+
+slug: mcqmate-automobile-mcqs-01
+title: MCQmate — Comprehensive Automobile Engineering Bank (46 Qs)
+subtitle: 46 Solved MCQs Across Engine Systems, Chassis, Ignition, Fuels & Balancing · Preserves Original 5-Option (A–E) Format
+paperType: practice-bank
+categoryNo: Site Bank · MCQmate (A–E)
+totalQuestions: 46
+totalMarks: 46
+durationSeconds: 2484
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 46
+sourceCollectionNote: Curated from MCQmate (340+ Automobile Engineering MCQs), preserving its 5-option (A–E) structure except Q5 (duplicate removed). Items Q1, Q9, Q17, and Q23 carry textbook verification alerts.
+officialLinks:
+  - label: MCQmate — Automobile Engineering MCQs
+    url: https://mcqmate.com/topic/automobile-engineering
+    fileNote: 46 curated questions
+lastVerified: '2026-12-08'
+order: 13
+questions:
+  - id: mm01-q001
+    number: 1
+    module: transmission-electrical
+    topic: Starter Motor Cranking Current Draw
+    difficulty: medium
+    question: Starting motor current may be around
+    options:
+      - 0.1 A
+      - 25 A
+      - 1 A
+      - 0.5 A
+      - 35 A
+    correctIndex: 1
+    explanation: Per MCQmate published key, Option B (25 A) is marked among small-number options (historically for light auxiliary/no-load benches). In actual 12 V automobile cranking, high-torque DC starters draw ~100–250 A on petrol cars and ~300–600 A on diesels.
+    memoryTip: 'Keep both in mind: MCQmate options cap at 25 A, but real car starter cranking draws 100–400+ A!'
+    improvementArea: Distinguish no-load starter bench current vs loaded cold-cranking amps (CCA).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M1
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: MCQmate publishes Option B (25 A). Real 12V passenger-car starter motors draw ~100–250+ A (and diesels even higher) during cranking; treat 25 A as an outdated site figure.
+  - id: mm01-q002
+    number: 2
+    module: transmission-electrical
+    topic: Automobile Dynamo Charging Role
+    difficulty: easy
+    question: The purpose of the dynamo in an automobile is to
+    options:
+      - Act as a reservoir of electrical energy
+      - Continually recharge the battery
+      - Convert mechanical energy into electrical energy
+      - Partly convert engine power into electric power
+      - Supply electric power
+    correctIndex: 1
+    explanation: Driven by engine belt/pulley, the charging dynamo (or modern alternator) continuously replenishes the storage battery and carries vehicle electrical loads above cut-in speed.
+    memoryTip: Battery stores chemical charge; Dynamo/Alternator CONTINUALLY RECHARGES the battery!
+    improvementArea: Revise dynamo cut-out relay action and alternator three-phase diode rectification.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q003
+    number: 3
+    module: chassis-brakes
+    topic: Zero Kingpin Offset Steering Effect
+    difficulty: medium
+    question: In a vehicle if there is no king pin offset
+    options:
+      - Starting steering effort will be high
+      - Starting steering effort will be zero
+      - Wobbling of wheels will increase
+      - Braking effort will be high
+      - None of the above
+    correctIndex: 0
+    explanation: Without slight scrub radius (kingpin offset), a dry/stationary tyre twists cleanly around its contact patch centre without rolling, creating higher static scrubbing friction during low-speed/stationary dry-park turns.
+    memoryTip: Zero scrub radius = pure tyre twist on pavement -> HIGH stationary starting steering effort!
+    improvementArea: Understand positive, zero, and negative scrub radius effects on steering feel and asymmetric braking stability.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q004
+    number: 4
+    module: engine-systems
+    topic: Stoichiometric Air Volume per Litre Petrol
+    difficulty: medium
+    question: In a four stroke engine, for the combustion of one litre of fuel, the volume of air required would be approximately
+    options:
+      - 1 cu-m
+      - 5 - 7 cu-m
+      - 15 - 16 cu-m
+      - 2 cu-m
+      - 9 - 10 cu-m
+    correctIndex: 4
+    explanation: 1 litre petrol (~0.74 kg) requires ~14.7 × 0.74 ≈ 10.9 kg air by mass; dividing by ambient air density (~1.2 kg/m³) gives ~9.1 m³ (9–10 cu-m) of air per litre of liquid petrol.
+    memoryTip: 1 L petrol (0.74 kg) × 15 kg air/kg fuel ÷ 1.2 kg/m³ ≈ 9 to 10 m³ air!
+    improvementArea: Check stoichiometric mass vs volume air-fuel calculations cleanly.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q005
+    number: 5
+    module: chassis-brakes
+    topic: Dynamic vs Static Tyre Rolling Radius
+    difficulty: hard
+    question: The number of revolutions per km for a free rolling tyre are less than that calculated from its static radius. This difference in number of revolutions is due to
+    options:
+      - Forces in the contact area that cause slight forward movement of the tread
+      - Hysteresis of the tyre materials which make the dynamic loaded radius somewhat larger than the static radius
+      - Either of (A) and (B) above
+      - None of the above
+    correctIndex: 2
+    explanation: Under rolling motion, circumferential tread compression ahead of the patch plus elastomeric belt stiffness/hysteresis make effective rolling radius slightly larger than standing static deflection radius, requiring fewer turns per km.
+    memoryTip: Fewer revs per km means EFFECTIVE rolling radius > static radius (patch creep + hysteresis)!
+    improvementArea: Connect effective rolling radius to odometer calibration and tyre pressure shifts.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q006
+    number: 6
+    module: driving-regulations
+    topic: Driver Perception-Reaction Time Window
+    difficulty: easy
+    question: The reaction time of an average driver from recognizing an obstacle is taken as
+    options:
+      - 0.5 to 1.7 seconds
+      - 4.5 to 7.0 seconds
+      - 3.5 to 4.5 seconds
+      - 7 to 10 seconds
+      - 2 to 3.5 seconds
+    correctIndex: 0
+    explanation: 'In stopping-sight-distance and vehicle-dynamics calculations, human Perception-Reaction Time (PIEV: Perception, Intellection, Emotion, Volition) ranges around 0.5–1.7 s (IRC highway geometric standard often picks 2.5 s conservative max, vehicle dynamics ~0.75–1.5 s).'
+    memoryTip: Quick obstacle reaction time in vehicle braking tests = 0.5 to 1.7 seconds!
+    improvementArea: Calculate Stopping Distance = (v × t_reaction) + v²/(2μg).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q007
+    number: 7
+    module: engine-systems
+    topic: Lubricating Oil Dilution Causes
+    difficulty: easy
+    question: Dilution of lubricating oil is caused by
+    options:
+      - Solid contaminants like dust, etc.
+      - Solid combustion residues
+      - Worn off particles
+      - Water
+      - Fuels
+    correctIndex: 4
+    explanation: Unburned liquid FUELS (from over-choking, misfiring, cold enrichment, or worn rings) wash down cylinder walls into the crankcase sump, diluting oil viscosity and lowering flash point.
+    memoryTip: Fuel washing past rings thins crankcase oil = FUEL DILUTION!
+    improvementArea: Contrast oil contamination (dust/soot/water emulsion) vs oil dilution (unburned fuel).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q008
+    number: 8
+    module: engine-systems
+    topic: Oil Scraper Ring Cylinder Lubrication Role
+    difficulty: easy
+    question: The function of oil scraper rings is to
+    options:
+      - Lubricate cylinder walls
+      - Retain compression
+      - Maintain vacuum
+      - Reduce vacuum
+      - Reduce piston wear
+    correctIndex: 0
+    explanation: Slotted oil-control/scraper rings meter a thin, uniform lubricating film across cylinder bores while scraping surplus splashed oil back through piston drain holes to prevent burning.
+    memoryTip: Top rings seal COMPRESSION; lower slotted ring spreads & meters LUBRICATION!
+    improvementArea: 'Understand both actions of oil rings: wipe excess oil off + evenly lubricate bore.'
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q009
+    number: 9
+    module: chassis-brakes
+    topic: Speedometer Mechanical Drive Source
+    difficulty: medium
+    question: Speedometer drive is usually taken from
+    options:
+      - Gear box
+      - Dynamo
+      - Fan belt
+      - Front wheel
+      - Flywheel
+    correctIndex: 3
+    explanation: 'MCQmate publishes Option D (Front wheel — classic scooters, motorcycles, and rear-engined cars like VW Beetle). Note: standard front/rear-engine automobiles take their speedometer/VSS drive from the GEARBOX output shaft (Option A).'
+    memoryTip: Cars usually tap GEARBOX output shaft (VSS); scooters/classic front-drive cables tap FRONT WHEEL!
+    improvementArea: Keep two-wheeler front-hub speedo cables distinct from four-wheeler gearbox output tailshaft drives.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M9
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: MCQmate publishes Option D (Front wheel). While true for many motorcycles/scooters and classic rear-engine cars, modern and standard 4-wheel automobiles almost universally derive speedometer/VSS signals from the gearbox output shaft (Option A).
+  - id: mm01-q010
+    number: 10
+    module: transmission-electrical
+    topic: Passenger Car Final Drive Gear Ratio
+    difficulty: easy
+    question: The gear ratio in the differential unit of a passenger car is of the order of
+    options:
+      - '3 : 1'
+      - '6 : 1'
+      - '2 : 1'
+      - '8 : 1'
+      - '10 : 1'
+    correctIndex: 0
+    explanation: 'Crown-wheel to pinion final-drive reduction in typical passenger cars lies around 3.3:1 to 4.1:1 (~3 : 1 order among options, vs ~6:1–7:1 in heavy trucks).'
+    memoryTip: 'Car differential ratio ≈ 3–4 : 1; Truck differential ≈ 6–7 : 1!'
+    improvementArea: Review crown-wheel teeth / pinion teeth = permanent final drive ratio.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M10
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q011
+    number: 11
+    module: engine-systems
+    topic: Exhaust Gas Blowing Into Coolant
+    difficulty: easy
+    question: Exhaust gas leakage into the cooling system is most likely to be due to a defective
+    options:
+      - Cylinder head gasket
+      - Manifold gasket
+      - Water pump
+      - Radiator
+      - Any of the above
+    correctIndex: 0
+    explanation: Because combustion chambers and water-jacket ports sit side-by-side across the cylinder head-to-block joint, a blown CYLINDER HEAD GASKET forces high-pressure exhaust gas straight into coolant passages (bubbling radiator/milky oil).
+    memoryTip: Bubbles in radiator + milky dipstick oil = Blown CYLINDER HEAD GASKET!
+    improvementArea: Diagnose cooling vs combustion cross-leaks and block-head warpage checks.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M11
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q012
+    number: 12
+    module: chassis-brakes
+    topic: Tata Commercial Chassis Frame Layout
+    difficulty: medium
+    question: The frame provided for supporting the units of chassis and the body, in case of Tata vehicles is
+    options:
+      - Cross member - type frame
+      - Centre beam frame
+      - Y-shaped tube frame
+      - Self-supporting structure
+      - Any of the above
+    correctIndex: 0
+    explanation: Tata heavy/medium commercial trucks and buses traditionally employ riveted/bolted pressed-steel C-channel side rails bridged by rigid/tubular CROSS-MEMBER ladder frames.
+    memoryTip: Heavy commercial Tata trucks use conventional Ladder + CROSS-MEMBER frame!
+    improvementArea: Compare Ladder frames (trucks), Backbone/Tube frames (Tatra), and Monocoque (cars).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M12
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q013
+    number: 13
+    module: chassis-brakes
+    topic: Hydraulic Brake System Components
+    difficulty: easy
+    question: Which one of the following is not a part of the hydraulic braking system?
+    options:
+      - Wheel cylinder
+      - Steering mechanism
+      - Brake shoe
+      - Master cylinder
+      - Brake pedal
+    correctIndex: 1
+    explanation: Pedal, master cylinder, brake lines, wheel cylinders, and brake shoes/pads comprise a hydraulic brake circuit; the STEERING MECHANISM belongs to the steering system.
+    memoryTip: Steering mechanism steers; pedal + master/wheel cylinder + shoes brake!
+    improvementArea: Trace full hydraulic drum & disc brake circuits from pedal pushrod to bleed screws.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M13
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q014
+    number: 14
+    module: engine-systems
+    topic: Purpose of Engine Supercharging
+    difficulty: easy
+    question: The process of super charging is meant for
+    options:
+      - Raising exhaust pressure
+      - Increasing density of intake air
+      - Providing air for cooling
+      - None of the above
+      - An instrument for smoke analysis
+    correctIndex: 1
+    explanation: Forced induction raises intake manifold boost pressure above atmospheric to pack a higher mass DENSITY of oxygen into fixed cylinder displacement, boosting brake power.
+    memoryTip: Denser intake air = more oxygen per stroke -> more fuel can burn cleanly = HIGHER POWER!
+    improvementArea: Compare volumetric efficiency improvement via natural aspiration vs super/turbocharging.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M14
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q015
+    number: 15
+    module: engine-systems
+    topic: 'Volatility & Open-Flame Ignition: Diesel vs Petrol'
+    difficulty: medium
+    question: Diesel fuel as compared to petrol is
+    options:
+      - More difficult to ignite
+      - Less difficult to ignite
+      - Equally difficult to ignite
+      - None of the above
+      - Compression ratio
+    correctIndex: 0
+    explanation: Because diesel has much heavier hydrocarbons, lower vapour pressure, and a higher flash point (~52–96 °C vs petrol −43 °C), liquid diesel in air is MORE DIFFICULT TO IGNITE with a match/spark (yet auto-ignites readily inside hot high-compression cylinders).
+    memoryTip: Cold open air/spark match = Diesel HARDER to burn (higher flash point − safe storage; petrol flashes at −43 °C!).
+    improvementArea: Separate Flash Point / volatility (ambient ignition hazard) from Self-Ignition Temp / Cetane (cylinder compression ignition).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M15
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q016
+    number: 16
+    module: engine-systems
+    topic: Flywheel Starter Ring Gear Purpose
+    difficulty: easy
+    question: A ring gear is provided around the engine fly-wheel
+    options:
+      - For getting uniform speed
+      - To start the engine using self-starter
+      - For reducing noise
+      - To get variable engine speeds
+      - To operate the valves
+    correctIndex: 1
+    explanation: A hardened toothed steel ring gear shrunk onto the flywheel rim meshes cleanly with the starter motor Bendix/overrunning-clutch pinion to crank the crankshaft during starting.
+    memoryTip: Starter pinion engages Flywheel RING GEAR only during cranking!
+    improvementArea: Trace starter solenoid pull-in and overrunning-clutch disengagement sequence.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M16
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q017
+    number: 17
+    module: chassis-brakes
+    topic: Vehicle Cargo & Passenger Compartment Term
+    difficulty: medium
+    question: The part of the vehicle which holds the passengers and the cargo to be transported, is known as
+    options:
+      - Sedan
+      - Chassis
+      - Hull
+      - Cabin
+      - Aft
+    correctIndex: 2
+    explanation: 'Reproduced as published in Indian competitive mechanical banks (Option C: "Hull" — borrowed from marine/amphibious transport nomenclature; on road vehicles this load/passenger structure is normally termed the Body or Cabin).'
+    memoryTip: 'Note bank quirk: MCQmate answers HULL (originally amphibious/boat cargo shell; road vehicles say Body/Cabin)!'
+    improvementArea: Distinguish Chassis (running frame + drivetrain) from Superstructure / Body / Cabin.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M17
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: MCQmate publishes Option C ("Hull"), inherited from marine/transport terminology; road automotive engineering calls the passenger/cargo structure the Body or Cabin (Option D).
+  - id: mm01-q018
+    number: 18
+    module: chassis-brakes
+    topic: Reasons for Car Body Waxing
+    difficulty: easy
+    question: Wax is applied on car body because
+    options:
+      - It is water repellent
+      - It seals off the pores
+      - The surface shines
+      - Any of the above
+      - None of the above
+    correctIndex: 3
+    explanation: Automotive carnauba/polymer wax hydrophobically beads rainwater, seals microscopic clearcoat pores against UV/road salts, and enhances specular paint gloss.
+    memoryTip: Wax = Water-repellent + Pore-sealing + Glossy shine -> Any/All!
+    improvementArea: Understand basic vehicle body corrosion protection and clearcoat care.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M18
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q019
+    number: 19
+    module: industrial-production
+    topic: Synthetic Tyre Rubber Raw Monomer
+    difficulty: easy
+    question: Synthetic rubber is made of
+    options:
+      - Coal
+      - Butadiene
+      - Mineral oil
+      - Crude oil
+      - Starch
+    correctIndex: 1
+    explanation: Styrene-Butadiene Rubber (SBR) and polybutadiene (BR), synthesized primarily via polymerization of 1,3-BUTADIENE monomers, form the backbone of modern synthetic automotive tyre rubber.
+    memoryTip: SBR tyre synthetic rubber = Styrene + BUTADIENE!
+    improvementArea: 'Revise tyre compounding: Natural rubber (sidewall flexibility) + SBR/Butadiene (tread wear) + Carbon black/Silica.'
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M19
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q020
+    number: 20
+    module: engine-systems
+    topic: Diesel Fuel Injection Pump Actuation
+    difficulty: easy
+    question: Fuel pump for diesel engine is
+    options:
+      - Electrically operated
+      - Mechanically operated
+      - Pneumatically operated
+      - Electro-magnetically operated
+      - None of the above
+    correctIndex: 1
+    explanation: Classic diesel feed/lift pumps and high-pressure inline/distributor/CRDI pumps are driven MECHANICALLY off engine camshaft/timing gears (modern tanks also add low-pressure electric lift pumps).
+    memoryTip: High-pressure diesel plunger pumps are geared MECHANICALLY to the engine camshaft!
+    improvementArea: Contrast low-pressure tank lift pumps (electric/diaphragm) vs high-pressure mechanical plunger pumps.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M20
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q021
+    number: 21
+    module: engine-systems
+    topic: Forced Induction Terminology
+    difficulty: easy
+    question: The process of supplying the intake air to the engine cylinder at a pressure greater than the pressure of the surrounding atmosphere is known as
+    options:
+      - Supercharging
+      - Auto-ignition
+      - Scavenging
+      - None of the above
+      - None of the above — NA
+    correctIndex: 0
+    explanation: Pressurizing incoming intake air above 1 atm before cylinder induction using an engine-driven blower or exhaust-driven turbocharger is defined as SUPERCHARGING.
+    memoryTip: Forcing intake air > 1 atm = SUPERCHARGING (vs naturally aspirated)!
+    improvementArea: Never confuse Supercharging (pressurizing dense intake charge) with Scavenging (flushing exhaust out).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M21
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q022
+    number: 22
+    module: engine-systems
+    topic: Highest Useful Compression Ratio (HUCR)
+    difficulty: medium
+    question: Highest useful compression ratio is an indicator of
+    options:
+      - Knocking of a fuel at a particular pressure
+      - Knocking of a fuel at a particular temperature
+      - Knocking of a fuel in a particular engine
+      - Knocking of a fuel under specified conditions in a standard engine
+      - None of the above
+    correctIndex: 3
+    explanation: HUCR (measured on a standardized variable-compression CFR or Ricardo E6 engine under fixed RPM, timing, and intake conditions) is the maximum CR usable just before incipient knocking occurs.
+    memoryTip: HUCR requires a STANDARD variable-CR test engine under specified conditions (Option D)!
+    improvementArea: Connect Octane rating / HUCR directly to maximum knock-free SI thermal efficiency.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M22
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q023
+    number: 23
+    module: machine-elements-boilers
+    topic: Rolling-Element Antifriction Bearing Types
+    difficulty: medium
+    question: Which one of the following is antifriction bearing?
+    options:
+      - Ball bearing
+      - Roller bearing
+      - Taper roller bearing
+      - Needle bearing
+      - All of the above
+    correctIndex: 0
+    explanation: MCQmate’s published answer marks Option A (Ball bearing). Technically, ALL four — Ball, Cylindrical Roller, Taper Roller, and Needle bearings — are rolling-element ANTIFRICTION bearings (unlike sliding journal/bush bearings), so Option E ("All of the above") is engineering-complete.
+    memoryTip: 'True engineering fact: EVERY rolling-element bearing (Ball, Roller, Taper, Needle) is an antifriction bearing!'
+    improvementArea: Classify sliding journal/plain bearings vs rolling-element antifriction bearings.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M23
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: 'MCQmate marks Option A (Ball bearing), whereas Ball, Roller, Taper Roller, and Needle bearings are ALL rolling-element antifriction bearings (Option E: All of the above). Preserved per MCQmate site key.'
+  - id: mm01-q024
+    number: 24
+    module: engine-systems
+    topic: Pre-Ignition Timing Definition
+    difficulty: easy
+    question: The ignition of the charge in spark ignition engine before spark occurs in spark plug, is known as
+    options:
+      - Auto-ignition
+      - Pre-ignition
+      - Detonation
+      - None of the above
+      - None — glow run-on
+    correctIndex: 1
+    explanation: If glowing carbon deposits, sharp valve edges, or overheated spark-plug electrodes ignite the compressed mixture BEFORE the timed high-voltage spark fires, that premature burn is PRE-IGNITION.
+    memoryTip: Ignites BEFORE the spark = PRE-ignition; Auto-ignition AFTER spark = Detonation/Knock!
+    improvementArea: Revise spark-plug heat ranges (cold vs hot plugs) to prevent pre-ignition.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M24
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q025
+    number: 25
+    module: engine-systems
+    topic: Diesel Fuel Distillation Boiling Range
+    difficulty: medium
+    question: The boiling point of Diesel fuel may be expected to be in the range
+    options:
+      - 150 °C to 200 °C
+      - 70 °C to 100 °C
+      - 125 °C to 135 °C
+      - 220 °C to 375 °C
+      - 100 °C to 112 °C
+    correctIndex: 3
+    explanation: Refinery middle-distillate automotive diesel cuts (C₁₂–C₂₂ hydrocarbons) boil significantly higher than light gasoline fractions (~35–200 °C), spanning roughly 220 °C to 375 °C.
+    memoryTip: Petrol boils ~35–200 °C (volatile); heavier Diesel boils much hotter at 220–375 °C!
+    improvementArea: 'Compare petroleum distillation fractions: LPG < Naphtha/Petrol < Kerosene < Diesel < Lubricating Oils.'
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M25
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q026
+    number: 26
+    module: chassis-brakes
+    topic: Odometer Distance Measurement Instrument
+    difficulty: easy
+    question: Odometer is
+    options:
+      - An instrument which indicates the condition of the battery
+      - An instrument for distance measurement
+      - An instrument for BHP measurement
+      - An instrument for smoke analysis
+      - An instrument used for measurement of fuel consumption
+    correctIndex: 1
+    explanation: An odometer accumulates total and trip travel distance (kilometres/miles) via mechanical counter drums or digital non-volatile EEPROM pulses from wheel/gearbox sensors.
+    memoryTip: Greek "hodos" (road/path) -> ODOmeter = DISTANCE travelled!
+    improvementArea: Keep Odometer (distance), Speedometer (speed), Tachometer (RPM), Dynamometer (torque/BHP), and Opacimeter (smoke) separate.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M26
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q027
+    number: 27
+    module: chassis-brakes
+    topic: Automotive Grease-Only Lubrication Point
+    difficulty: easy
+    question: For lubrication of which part of an automobile only grease is used
+    options:
+      - Transmission
+      - Steering system
+      - Axle drive
+      - Tie rod
+      - All of the above
+    correctIndex: 3
+    explanation: Gearboxes and differential axle drives operate submerged in EP/GL gear oil, whereas exposed ball joints such as TIE-ROD ends use semi-solid chassis GREASE (often retained in rubber boots with grease nipples).
+    memoryTip: Gearboxes & diffs spin fast in liquid GEAR OIL; Ball joints & TIE ROD ends take thick GREASE!
+    improvementArea: Match NLGI lithium/calcium greases to chassis joints, wheel hubs, and splined propeller U-joints.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M27
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q028
+    number: 28
+    module: engine-systems
+    topic: Four-Cylinder Power Strokes per Crank Revolution
+    difficulty: medium
+    question: In case of four cylinder in line engine, the number of firing strokes in one revolution of crank is
+    options:
+      - '3'
+      - '4'
+      - '2'
+      - Depends on the design of engine
+      - '1'
+    correctIndex: 2
+    explanation: 'A 4-stroke engine completes 4 power strokes over 2 crankshaft revolutions (720°), yielding 4 / 2 = 2 firing strokes per 1 revolution (every 180°). Formula for n cylinders in 4-stroke: n/2 strokes/rev.'
+    memoryTip: '4-stroke formula: Firing strokes per crank revolution = Cylinders ÷ 2 = 4 ÷ 2 = 2!'
+    improvementArea: Compute firing intervals (720° / N cylinders) for 1, 2, 3, 4, 6, and 8-cylinder 4-stroke engines.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M28
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q029
+    number: 29
+    module: engine-systems
+    topic: CI Engine Designation for Diesel
+    difficulty: easy
+    question: Diesel engines are also known as
+    options:
+      - S.I. engines
+      - C.I. engines
+      - Steam engines
+      - None of the above
+      - External combustion
+    correctIndex: 1
+    explanation: Diesel engines inject fuel into ultra-hot compressed air (>550 °C) where ignition occurs spontaneously without any spark plug, hence classified as Compression Ignition (C.I.) engines.
+    memoryTip: Petrol = Spark Ignition (SI); Diesel = Compression Ignition (CI)!
+    improvementArea: Review basic CI vs SI classification criteria.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M29
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q030
+    number: 30
+    module: modern-tech-emissions
+    topic: Effects of High Sulphur Content in Fuel
+    difficulty: easy
+    question: High sulphur content of petrol affects the engine performance by
+    options:
+      - Causing corrosion of muffler and exhaust pipe
+      - Bad odours
+      - Poor explosion characteristics
+      - All of the above
+      - None of the above
+    correctIndex: 3
+    explanation: High fuel sulphur forms corrosive sulphuric/sulphurous acids with combustion water vapour, emits rotten-egg H₂S/SO₂ odours, poisons catalytic converters, and degrades burn stability — which is why BS-VI limits fuel sulphur to ≤ 10 ppm.
+    memoryTip: Sulphur forms corrosive acids + rotten smell + catalyst poisoning -> All of the above (BS-VI = 10 ppm max)!
+    improvementArea: Memorize BS-IV (50 ppm) vs BS-VI (10 ppm) ultra-low sulphur fuel limits.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M30
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q031
+    number: 31
+    module: engine-systems
+    topic: 'Non-Common Part: Petrol vs Diesel Engine'
+    difficulty: easy
+    question: Which part is not common between the petrol and diesel engines
+    options:
+      - Battery
+      - Dynamo
+      - Air cleaner
+      - Fuel injector
+      - Exhaust silencer
+    correctIndex: 3
+    explanation: Carburetted petrol engines and classic mechanical diesel engines share batteries, charging dynamos, air filters, and mufflers — only CI diesel (and later EFI) relies on high-pressure compression-ignition FUEL INJECTORS.
+    memoryTip: 'Wait for traditional syllabus check: Battery/Air cleaner/Muffler common; Fuel injector = Diesel marker!'
+    improvementArea: Note how modern GDI petrol also adopts high-pressure direct injectors alongside spark plugs.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M31
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q032
+    number: 32
+    module: modern-tech-emissions
+    topic: Approaches to Vehicular Emission Control
+    difficulty: easy
+    question: The problem of exhaust emissions can be handled by
+    options:
+      - Engine design modification
+      - Treatment of exhaust gases
+      - Fuel modification
+      - All of the above
+      - None of the above
+    correctIndex: 3
+    explanation: Complete emissions engineering combines in-cylinder redesign (chamber/swirl/CRDI/EGR), exhaust after-treatment (TWC/DOC/DPF/SCR), and cleaner low-sulphur/oxygenated fuels.
+    memoryTip: Pre-combustion (fuel) + In-cylinder (design) + Tailpipe (after-treatment) -> All 3 pillars!
+    improvementArea: Group BS-VI technologies cleanly across in-cylinder vs exhaust after-treatment hardware.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M32
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q033
+    number: 33
+    module: thermal-engineering
+    topic: Petrol Calorific Heating Value Range
+    difficulty: easy
+    question: The heating value of petrol is
+    options:
+      - 7650 kcal/kg
+      - 10,000 - 10,400 kcal/kg
+      - 15000 - 16000 kcal/kg
+      - 8000 - 8500 kcal/kg
+      - 12750 - 13850 kcal/kg
+    correctIndex: 1
+    explanation: Automotive gasoline has a Lower Heating Value (calorific value) around 42–44 MJ/kg, which equals ~10,000 to 10,500 kcal/kg (1 kcal = 4.184 kJ).
+    memoryTip: Petrol CV ≈ 43 MJ/kg ≈ 10,000–10,400 kcal/kg (Diesel ≈ 42–43 MJ/kg too)!
+    improvementArea: Remember calorific value conversions between kJ/kg (SI) and kcal/kg (older metric).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M33
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q034
+    number: 34
+    module: engine-systems
+    topic: Starting Heavy 1000 HP Stationary Diesel Engines
+    difficulty: medium
+    question: Which of the following can be used for starting a 1000 H.P. diesel engine?
+    options:
+      - Battery
+      - Shunt motor
+      - Small petrol engine
+      - Compressed air
+      - Any of the above
+    correctIndex: 3
+    explanation: Tiny 12V/24V electric starters cannot crank massive 1,000+ HP marine/locomotive/stationary diesel cylinders; COMPRESSED AIR (25–30 bar) admitted sequentially through air-starting valves rotates the pistons directly.
+    memoryTip: Huge 1,000+ HP marine/locomotive diesels crank via high-pressure COMPRESSED AIR!
+    improvementArea: 'Revise starting aids across engine sizes: recoil (tiny), 12/24V electric (vehicles), donkey petrol/compressed air (giant diesels).'
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M34
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q035
+    number: 35
+    module: engine-systems
+    topic: Scooter Two-Stroke Cylinder Lubrication
+    difficulty: easy
+    question: In a scooter engine the cylinder is lubricated by
+    options:
+      - Cylinder does not require lubrication
+      - Lubrication plug
+      - Pressure lubrication
+      - Splash lubrication
+      - Mixing lubricating oil in the fuel
+    correctIndex: 4
+    explanation: Classic 2-stroke scooters mix 2T oil directly into petrol (~2–3% petroil mist or oil-injection pump) because crankcase pre-compression prevents storing sump oil.
+    memoryTip: 2-stroke scooter cylinder = mix 2T oil right into PETROL FUEL!
+    improvementArea: Know what happens if someone fills straight petrol without 2T oil into a petroil 2-stroke engine (rapid piston seizure).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M35
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q036
+    number: 36
+    module: engine-systems
+    topic: Hotspot Triggering of Pre-Ignition
+    difficulty: medium
+    question: Which one of the following is independent of fuel constituents, combustion chamber design, temperature and pressure of compressed charge
+    options:
+      - Pinking
+      - Pre-ignition
+      - Knocking
+      - None of the above
+      - None — diesel run-on
+    correctIndex: 1
+    explanation: Standard exam banks treat chemical end-gas detonation/pinking as governed directly by fuel octane, chamber geometry, and compression P/T, whereas PRE-IGNITION initiates from an extraneous local hot spot (glowing carbon flake or overheated plug insulator).
+    memoryTip: Pinking = Knocking = fuel-chemistry dependent; glowing carbon hotspot BEFORE spark = PRE-IGNITION!
+    improvementArea: Compare causes and cures of spark knock vs hot-spot pre-ignition.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M36
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q037
+    number: 37
+    module: engine-systems
+    topic: Why Pistons Use Aluminium Alloy
+    difficulty: easy
+    question: Engine pistons are generally made of aluminium alloy because
+    options:
+      - It has less wear
+      - It is stronger
+      - It absorbs shocks
+      - It does not react with fuel as well as lubricating oil
+      - It is lighter
+    correctIndex: 4
+    explanation: Aluminium’s low density (~2.7 g/cm³ vs 7.2 g/cm³ for cast iron) dramatically slashes reciprocating inertia forces (∝ mω²r) at high RPM while conducting heat 3× better.
+    memoryTip: Reciprocating piston reverses direction twice every rev -> LIGHTWEIGHT Aluminium slashes inertia!
+    improvementArea: Connect low piston mass to reduced crankshaft bearing loads and vibration.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M37
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q038
+    number: 38
+    module: machine-elements-boilers
+    topic: Material Used for Automotive Coil/Leaf Springs
+    difficulty: easy
+    question: Springs are made of
+    options:
+      - Carbon steel
+      - Stainless steel
+      - High speed steel
+      - Mild steel
+      - Spring steel
+    correctIndex: 4
+    explanation: High-elastic-limit, high-yield silicon-manganese or chrome-vanadium alloy SPRING STEEL (e.g., EN45 / Sup9 / 55Si7) stores large elastic strain energy per unit volume without permanent sag.
+    memoryTip: Springs must snap back elastically -> High-yield alloy SPRING STEEL!
+    improvementArea: Know common Indian spring steel grades (55Si7 / EN45 silicon-manganese steel) and shot-peening fatigue benefits.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M38
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q039
+    number: 39
+    module: engine-systems
+    topic: Fuel Injection Spray Droplet Atomisation
+    difficulty: easy
+    question: The breaking up of a liquid into fine droplets by spraying is called
+    options:
+      - Injection
+      - Vaporization
+      - Atomisation
+      - Ionisation
+      - Carburetion
+    correctIndex: 2
+    explanation: Forcing pressurized liquid fuel through microscopic nozzle orifices breaks the jet into a fine micron-sized droplet mist — mechanical ATOMISATION — maximizing surface area prior to evaporation (vaporization).
+    memoryTip: Liquid -> tiny droplets = ATOMISATION; Droplets -> gas vapour = VAPORISATION!
+    improvementArea: Distinguish Injection, Atomisation (spray breakup), Vaporisation (liquid->gas), and Penetration (spray reach).
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M39
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q040
+    number: 40
+    module: engine-systems
+    topic: Fuel With Highest Detonation Resistance
+    difficulty: easy
+    question: Which fuel has maximum resistance to detonation
+    options:
+      - n-heptane
+      - Toluene
+      - Iso-octane
+      - Benzene
+      - Alcohol
+    correctIndex: 2
+    explanation: 'By definition on the CFR octane reference scale, pure ISO-OCTANE (2,2,4-trimethylpentane) equals 100 Octane Resistance, whereas n-heptane equals 0 (most knock-prone). Note: aromatics/alcohols can exceed 100 RON in special blending, though standard diploma keys cite Iso-octane = 100 benchmark.'
+    memoryTip: Reference knock champion = ISO-OCTANE (100); Knock villain = n-HEPTANE (0)!
+    improvementArea: Recall Octane vs Cetane standard reference hydrocarbons cleanly.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M40
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q041
+    number: 41
+    module: engine-systems
+    topic: Square Engine Bore-Stroke Definition
+    difficulty: easy
+    question: A square type engine
+    options:
+      - Has operating speed as 64, 81, 100, 121, 144, 169, 196 rpm or the like
+      - Has cylinder bore equal to stroke length
+      - Has four cylinders with phase shift of 90° between any two consecutive cylinders
+      - Has two cylinders horizontal and two cylinders vertical
+      - Has geometrical shape as square
+    correctIndex: 1
+    explanation: An engine whose cylinder bore diameter (D) equals piston stroke length (L) — i.e., B/S ratio = 1.0 — is called a SQUARE engine.
+    memoryTip: Bore = Stroke (1:1 ratio) = SQUARE engine; Bore > Stroke = Over-square; Bore < Stroke = Under-square!
+    improvementArea: Compare geometric and performance trade-offs of square, under-square, and over-square engines.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M41
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q042
+    number: 42
+    module: engine-systems
+    topic: Primary Single-Cylinder Crank Balancing
+    difficulty: easy
+    question: For balancing single cylinder engine a counter weight is added to
+    options:
+      - Crankshaft
+      - Piston rings
+      - Piston
+      - Gudgeon pin
+      - Connecting rod
+    correctIndex: 0
+    explanation: Cast/forged counterweights opposite the crankpin web on the CRANKSHAFT fully balance rotating big-end mass and partially balance ~50% of reciprocating mass (sending the remaining vector sideways rather than all vertically).
+    memoryTip: Crank-web COUNTERWEIGHTS sit directly on the CRANKSHAFT!
+    improvementArea: Review primary rotating vs reciprocating single-cylinder balance and Lanchester harmonic balancers.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M42
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q043
+    number: 43
+    module: engine-systems
+    topic: Multi-Factor Causes of Engine Power Loss
+    difficulty: easy
+    question: If an engine shows lack of power on running, the probable cause could be
+    options:
+      - Poor compression
+      - Faulty ignition
+      - Overheating
+      - Over cooling
+      - Any of the above
+    correctIndex: 4
+    explanation: Loss of cylinder pressure (worn rings/valves), weak/retarded spark, pre-ignition overheating, or incomplete cold combustion due to over-cooling all sharply degrade Brake Mean Effective Pressure and power output.
+    memoryTip: Compression leak + weak spark + overheating + overcooling all kill power -> Any of the above!
+    improvementArea: Practice multi-system engine diagnostics for loss-of-power symptoms.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M43
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q044
+    number: 44
+    module: engine-systems
+    topic: Low End-Gas Temp & Long Delay in SI Engine
+    difficulty: hard
+    question: If the end mixture of S.I. engine is having low temperature and long ignition delay, then knocking will
+    options:
+      - Accelerate
+      - Decrease
+      - Remain constant
+      - None of the above
+      - Convert to CI mode
+    correctIndex: 1
+    explanation: SI knock occurs only if end gas auto-ignites BEFORE the normal spark flame arrives; therefore COOLER end-gas temperature paired with a LONG chemical ignition delay lets the spark flame burn smoothly across the chamber, DECREASING knock.
+    memoryTip: 'SI Engine Rule: LONG end-gas ignition delay -> flame finishes first -> Knock DECREASES! (Opposite in CI diesel!).'
+    improvementArea: Contrast SI end-gas knock physics vs CI injection ignition delay carefully!
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M44
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q045
+    number: 45
+    module: engine-systems
+    topic: Diesel Fuel Injection Hydraulic Pressure Lag
+    difficulty: medium
+    question: The maximum pressure generated by the fuel injection pump does not reach the nozzle end immediately. The lag is due to
+    options:
+      - Friction in the oil column
+      - Pressure wave in the oil column
+      - Turbulence in the cylinder
+      - None of the above
+      - Air gap in injector
+    correctIndex: 1
+    explanation: Diesel fuel is slightly compressible (~1% per 100 bar); pressure rise at the jerk pump travels along high-pressure steel pipework as a sonic PRESSURE WAVE (~1,400 m/s), introducing finite injection delay (~1–2 ms / several crank degrees).
+    memoryTip: Pump pulse travels through compressible fuel pipe as an acoustic PRESSURE WAVE -> slight injection lag!
+    improvementArea: Understand why high-pressure injection lines between pump cylinders must all have EQUAL length.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M45
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: mm01-q046
+    number: 46
+    module: thermal-engineering
+    topic: Diesel Cycle Cut-Off Ratio & Efficiency Limit
+    difficulty: medium
+    question: If the cut-off is decreased, the efficiency of Diesel cycle
+    options:
+      - Is equal to Otto cycle
+      - Is more than Otto cycle
+      - Is less than Otto cycle
+      - Approaches to Otto cycle
+      - None of the above
+    correctIndex: 3
+    explanation: In the Diesel cycle air-standard efficiency formula η = 1 − [1 / r^(γ−1)] × [(ρ^γ − 1) / (γ(ρ − 1))], as cut-off ratio ρ decreases toward 1 (heat addition approaches instant constant volume at TDC), the bracket term tends to 1 and Diesel efficiency APPROACHES the Otto cycle limit.
+    memoryTip: Smaller cut-off ratio ρ -> shorter fuel burn near TDC -> Diesel efficiency APPROACHES Otto cycle!
+    improvementArea: Practice comparing η_Otto > η_Dual > η_Diesel at identical compression ratio r.
+    source:
+      siteName: MCQmate — Automobile Engineering
+      url: https://mcqmate.com/topic/automobile-engineering
+      reference: MCQmate — "Automobile Engineering MCQs" · Question M46
+      verifiedAt: '2026-12-08'
+      status: verified

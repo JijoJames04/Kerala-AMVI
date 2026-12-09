@@ -1,0 +1,234 @@
+# Testbook Practice Set — Motor Vehicles Act 1988 & 2019 Amendment (10 Questions)
+# Cross-verified against indiacode.nic.in statutory text (includes date clarification on T5)
+
+slug: testbook-mv-act-quiz-01
+title: Testbook — Motor Vehicles Act & Rules Quiz (Part III)
+subtitle: High-Yield MV Act 1988 & 2019 Amendment Quiz (10 Qs) · Statutory Sections, Definitions & Penalties · Attributed to Testbook
+paperType: practice-bank
+categoryNo: Site Mock · Testbook MV Act
+totalQuestions: 10
+totalMarks: 10
+durationSeconds: 540
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 10
+sourceCollectionNote: 'Compiled from Testbook Motor Vehicles Act MCQ quiz & solutions, verified against India Code (MV Act 1988 & 2019 Amendment). Note: Q5 preserves Testbook’s published date with statutory India Code clarification.'
+officialLinks:
+  - label: Testbook — Motor Vehicles Act MCQ Quiz
+    url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+    fileNote: 10 statutory MV Act MCQs
+lastVerified: '2026-12-08'
+order: 8
+questions:
+  - id: tb01-q001
+    number: 1
+    module: mv-act-taxation
+    topic: Section 194F Prohibited Honking & Cut-Out Penalty
+    difficulty: medium
+    question: Which section provides for punishment for honking in an area where there is a traffic sign prohibiting the use of horns?
+    options:
+      - Section-185
+      - Section-180
+      - Section-194-B
+      - Section-194-F
+    correctIndex: 3
+    explanation: Inserted by the MV (Amendment) Act, 2019, Section 194F penalizes unnecessary horn blowing, honking in a Silence Zone ("No Horn" traffic sign), or driving with an unmuffled exhaust cut-out — ₹1,000 first offence and ₹2,000 subsequent offence.
+    memoryTip: Silence Zone / Illegal Exhaust Cut-Out = Section 194-F (₹1,000 -> ₹2,000)!
+    improvementArea: 'Master new 2019 Section 194 subsections: 194B (seatbelt), 194C (triple riding), 194D (helmet), 194E (emergency vehicle), 194F (horn/noise).'
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tb01-q002
+    number: 2
+    module: driving-regulations
+    topic: Section 131 Unmanned Railway Crossing Duties
+    difficulty: medium
+    question: Which section mentions the duties of drivers and conductors to take certain precautions at unsafe railway level crossings?
+    options:
+      - Section-131
+      - Section-127
+      - Section-184
+      - Section-183
+    correctIndex: 0
+    explanation: Section 131 of the MV Act, 1988 mandates every driver approaching an unguarded railway level crossing to halt the vehicle, have the conductor/attendant walk up to ensure no train/trolley approaches from either side (or check personally if alone) before crossing.
+    memoryTip: Section 131 = STOP at unguarded railway level crossing & step down/send conductor to check!
+    improvementArea: 'Revise Chapter VIII safety duties: Sec 130 (produce docs), Sec 131 (railway crossing), Sec 132 (stop on police signal), Sec 134 (accident/Golden Hour duty).'
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tb01-q003
+    number: 3
+    module: mv-act-taxation
+    topic: Section 184 Dangerous Driving Scope & Fine
+    difficulty: easy
+    question: According to Section-184, which provision of the Motor Vehicles Act is correct?
+    options:
+      - Driving under the influence of alcohol
+      - Driving a vehicle by a person under the age of 15
+      - Driving by a mentally ill person
+      - Driving recklessly or dangerously
+    correctIndex: 3
+    explanation: 'Section 184 punishes driving at a speed or in a manner dangerous to the public (expanded in 2019 to explicitly include red-light jumping, wrong-side driving, passing on blind curves, and handheld mobile phone use): ₹1,000–5,000 & 6 months–1 yr jail (1st offence); ₹10,000 / 2 yrs (repeat within 3 yrs).'
+    memoryTip: Sec 184 = Dangerous/Reckless Driving (+ phone use/red-light); Sec 185 = Drunk Driving!
+    improvementArea: Keep Sec 183 (overspeeding), Sec 184 (dangerous driving), Sec 185 (drunk), and Sec 186 (unfit) distinct.
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tb01-q004
+    number: 4
+    module: mv-act-taxation
+    topic: Section 178 Ticketless Travel & Conductor Neglect
+    difficulty: medium
+    question: Which section of the Motor Vehicle Act-1988 punishes negligence in duty in relation to conductors and travelling without a pass or ticket?
+    options:
+      - Section-162
+      - Section-177
+      - Section-178
+      - Section-119
+    correctIndex: 2
+    explanation: Section 178 penalizes (1) stage-carriage passengers travelling without a valid ticket/pass (fines up to ₹500 under 2019 amendment), (2) conductors failing/refusing to issue tickets or accept legal tender, and (3) contract-carriage permit holders refusing to ply without sufficient cause.
+    memoryTip: 177 = General residual penalty (₹500); 178 = Ticketless travel / Conductor duty / Auto refusal to ply!
+    improvementArea: Differentiate Section 177 (general offences) from Section 178 (ticket/conductor/fare refusal).
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tb01-q005
+    number: 5
+    module: mv-act-taxation
+    topic: MV Amendment Act Enforcement Date Trivia
+    difficulty: hard
+    question: Motor Vehicles Amendment Act was passed on which date?
+    options:
+      - 27 Nov 2021
+      - 29 Nov 2021
+      - 17 Nov 2021
+      - 12 Nov 2021
+    correctIndex: 0
+    explanation: 'As published in Testbook’s quiz, Option A (27 Nov 2021) marks a late-2021 rules/notification question context. Legally on India Code: Parliament passed the Motor Vehicles (Amendment) Act, 2019 with Presidential Assent on 9 August 2019, and major traffic-penalty provisions came into force on 1 September 2019.'
+    memoryTip: 'Exact India Code statutory dates: MV Amendment Act 2019 Assent = 9 Aug 2019; Main enforcement = 1 Sep 2019! (Testbook bank date preserved as 27 Nov 2021).'
+    improvementArea: Always verify statutory enactment vs commencement gazette dates directly against indiacode.nic.in / MoRTH.
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T5
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: Testbook publishes Option A (27 Nov 2021) for this item. Officially, the Motor Vehicles (Amendment) Act, 2019 received Presidential Assent on 9 August 2019 and major penalty sections entered force on 1 September 2019 (while specific rules/schemes rolled out in 2020–2022). Preserved as published with full date clarification.
+  - id: tb01-q006
+    number: 6
+    module: mv-act-taxation
+    topic: Section 196 Uninsured Vehicle Fine (2019)
+    difficulty: easy
+    question: Driving without insurance is charged with a fine of Rupees ______ as per the new traffic rules under the Motor Vehicles (Amendment) Act 2019.
+    options:
+      - '2000'
+      - '4000'
+      - '10000'
+      - '5000'
+    correctIndex: 0
+    explanation: Under Section 196 (amended 2019), driving or allowing an uninsured motor vehicle in a public place attracts up to 3 months imprisonment and/or ₹2,000 fine (1st offence) and ₹4,000 (subsequent offence).
+    memoryTip: No Insurance (Sec 196) = ₹2,000 (1st) / ₹4,000 (repeat)! No Licence (Sec 181) = ₹5,000!
+    improvementArea: Memorize 2019 fine escalation ladder across Sec 181, 182, 185, 190, 194D, and 196.
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tb01-q007
+    number: 7
+    module: mv-act-taxation
+    topic: Learner Licence Statutory Validity Period
+    difficulty: easy
+    question: A learner's licence is usually effective for a period of ______ from the date of issue of the licence.
+    options:
+      - Six months
+      - Nine months
+      - Twelve months
+      - Eighteen months
+    correctIndex: 0
+    explanation: Under Section 14(1) of the MV Act, 1988, a Learner’s Licence remains valid throughout India for SIX MONTHS from its date of issue (permanent driving test can be taken after 30 days).
+    memoryTip: Learner’s Licence = 6 MONTHS validity; Wait at least 30 DAYS before permanent driving test!
+    improvementArea: Check Sections 14 & 15 for learner licence validity vs post-2019 transport/non-transport DL renewal slabs.
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tb01-q008
+    number: 8
+    module: mv-act-taxation
+    topic: Section 3(1) Necessity for Driving Licence
+    difficulty: easy
+    question: No person shall drive a motor vehicle in any public place unless he holds an effective driving licence authorising him to drive the vehicle. This is provided under ______.
+    options:
+      - Section 8(1) of the MV Act, 1988
+      - Section 3(1) of the MV Act, 1988
+      - Section 10(2) of the MV Act, 1988
+      - Section 9(3) of the MV Act, 1988
+    correctIndex: 1
+    explanation: 'Section 3(1) establishes the fundamental licensing mandate: no person may drive in a public place without an effective driving licence covering that class of vehicle (and a transport endorsement if driving a transport vehicle, subject to LMV <7,500 kg judicial rules).'
+    memoryTip: Sec 3(1) = "Must hold Driving Licence"; Sec 4 = Age limit; Sec 5 = Owner liability!
+    improvementArea: Master Chapter II Licensing Sections 3, 4, 5, 9, 10, 14, and 19 sequentially.
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tb01-q009
+    number: 9
+    module: mv-act-taxation
+    topic: Section 2(25) Definition of Motorcab
+    difficulty: easy
+    question: Under the Motor Vehicles Act, 1988, the term 'motorcab' means any motor vehicle constructed or adapted to carry ______ excluding the driver, for hire or reward.
+    options:
+      - Not more than seven passengers
+      - Not more than four passengers
+      - Not more than six passengers
+      - Not more than five passengers
+    correctIndex: 2
+    explanation: Section 2(25) defines "motorcab" as carrying not more than 6 passengers excluding the driver for hire or reward — whereas Section 2(22) defines "maxicab" as carrying MORE than 6 but NOT MORE than 12 passengers excluding the driver.
+    memoryTip: Motorcab (Sec 2(25)) = ≤ 6 passengers (excl. driver); Maxicab (Sec 2(22)) = 7–12 passengers!
+    improvementArea: 'Drill Section 2 Definitions: 2(21) LMV (≤7,500 kg), 2(22) Maxicab (7–12), 2(25) Motorcab (≤6), 2(40) Stage Carriage, 2(7) Contract Carriage.'
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tb01-q010
+    number: 10
+    module: mv-act-taxation
+    topic: Section 164 No-Fault Accident Compensation
+    difficulty: medium
+    question: The right to claim compensation for death or permanent disablement is dealt under ______ of the Motor Vehicles Act, 1988.
+    options:
+      - Section 66
+      - Section 3
+      - Section 164
+      - Section 203
+    correctIndex: 2
+    explanation: 'Substituted by the MV (Amendment) Act, 2019 (replacing Section 163A structured no-fault formula), Section 164 mandates strict/no-fault fixed compensation by owner/insurer: ₹5,00,000 for death and ₹2,50,000 for grievous hurt without proving negligence.'
+    memoryTip: Section 164 (2019 No-Fault Compensation) = ₹5 Lakh death / ₹2.5 Lakh grievous hurt!
+    improvementArea: Distinguish Sec 164 (no-fault ₹5L/₹2.5L), Sec 161 (Hit-and-run ₹2L death / ₹50k grievous), and Sec 166 (fault-based tribunal claim).
+    source:
+      siteName: Testbook — Motor Vehicles Act Quiz
+      url: https://testbook.com/objective-questions/mcq-on-the-motor-vehicles-act--65e741108fc61985f97c4113
+      reference: Testbook — "MCQ on The Motor Vehicles Act" · Question T10
+      verifiedAt: '2026-12-08'
+      status: verified

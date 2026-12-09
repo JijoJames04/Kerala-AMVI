@@ -1,0 +1,447 @@
+# Examveda Unit VI Bank — Chassis, Tyres, Axles, Suspension & Steering Geometry (20 Qs)
+# Includes textbook verification alert on Q18 Camber angle (>2 deg vs true <2 deg)
+
+slug: examveda-chassis-steering-01
+title: Examveda — Chassis, Suspension, Steering & Tyres (20 Qs)
+subtitle: AMVI Unit VI Targeted Practice · Tyres, Axles, Leaf Springs, Alignment Angles & Steering Ratios · Examveda Bank
+paperType: practice-bank
+categoryNo: Unit VI · Chassis & Steering
+totalQuestions: 20
+totalMarks: 20
+durationSeconds: 1080
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 20
+sourceCollectionNote: 'Compiled from Examveda Automobile Engineering sets: "Chassis and Suspension System" (10 Qs) & "Steering and Suspension System" (10 Qs). Includes textbook correction alert on Q18 Camber angle.'
+officialLinks:
+  - label: Examveda — Chassis & Suspension System
+    url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+    fileNote: Questions 1–10
+  - label: Examveda — Steering & Suspension System
+    url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+    fileNote: Questions 11–20
+lastVerified: '2026-12-08'
+order: 9
+questions:
+  - id: evcs-q001
+    number: 1
+    module: chassis-brakes
+    topic: Radial vs Bias-Ply Load Capacity
+    difficulty: easy
+    question: The radial tyres have ______ carrying capacity than conventional tyres.
+    options:
+      - Less
+      - Same
+      - More
+      - None of these
+    correctIndex: 2
+    explanation: Stiff circumferential steel/fabric tread belts paired with independently flexing radial sidewalls keep a wider, flatter contact patch under load, giving radial tyres higher carrying capacity and lower rolling resistance than cross-ply tyres.
+    memoryTip: Radial belts = flatter contact patch + stronger tread = MORE load capacity & mileage!
+    improvementArea: Compare radial-ply vs diagonal bias-ply carcass construction and ply angles.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q002
+    number: 2
+    module: chassis-brakes
+    topic: Mechanical Causes of Excessive Tyre Wear
+    difficulty: easy
+    question: Excessive tyre wear due to mechanical defect is due to
+    options:
+      - Toe-in or toe-out defective
+      - Wrong setting of camber angle
+      - Bent chassis
+      - All of the above
+    correctIndex: 3
+    explanation: Misadjusted toe causes rapid feathering scuff wear, excessive camber wears one shoulder prematurely, and a twisted/bent chassis frame shifts thrust angles across all wheels.
+    memoryTip: Bad toe, bad camber, OR bent chassis = mechanical tyre scrub -> All of the above!
+    improvementArea: 'Match tyre wear symptoms: feathering (toe), one-sided edge wear (camber), shoulders (underinflation), centre (overinflation).'
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q003
+    number: 3
+    module: chassis-brakes
+    topic: Leaf Spring Energy Absorption Mode
+    difficulty: easy
+    question: Leaf spring absorbs shocks by
+    options:
+      - Expanding
+      - Bending
+      - Compression
+      - Twisting
+    correctIndex: 1
+    explanation: Semi-elliptic leaf springs act as cantilevered/simply supported elastic beams that deflect in BENDING to store vertical axle impact energy (coil & torsion-bar springs store energy by twisting/torsion).
+    memoryTip: Leaf spring = BENDING; Coil spring & Torsion bar = TWISTING (shear stress)!
+    improvementArea: 'Keep energy-storage modes separated: Leaf (bending), Coil/Torsion (torsion), Rubber/Air (compression).'
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q004
+    number: 4
+    module: chassis-brakes
+    topic: Unsuitable Frame Material (Cast Iron)
+    difficulty: easy
+    question: Which of the following is not used as material for automotive frames?
+    options:
+      - Carbon steel
+      - Cast iron
+      - Alloy steel
+      - Aluminium
+    correctIndex: 1
+    explanation: Vehicle ladder/unibody frames must flex and absorb dynamic road shocks without cracking, so ductile carbon steel, HSLA/alloy steel, or extruded aluminium are used — brittle CAST IRON is never used for chassis rails.
+    memoryTip: Chassis frames take impact + twist -> ductile Steel/Al YES, brittle CAST IRON NEVER!
+    improvementArea: Review C-channel, box-section, and tubular frame section properties and materials.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q005
+    number: 5
+    module: transmission-electrical
+    topic: Heavy Commercial Vehicle Rear Axle Type
+    difficulty: easy
+    question: 'Rear axle of HCVs is equipped with the following arrangement:'
+    options:
+      - Semi-floating
+      - Three quarter-floating
+      - Fully-floating
+      - A quarter-floating
+    correctIndex: 2
+    explanation: Heavy Commercial Vehicles (trucks/buses) use fully-floating live rear axles where two tapered roller bearings on the outer axle tube support the wheel hub and cargo weight so the axle shaft carries pure driving torque.
+    memoryTip: HCV (Truck/Bus) heavy payload = FULLY-FLOATING rear axle!
+    improvementArea: Contrast semi-floating (passenger cars/light pickups) vs fully-floating (heavy trucks/buses).
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q006
+    number: 6
+    module: chassis-brakes
+    topic: Shock Absorber Engineering Name
+    difficulty: easy
+    question: Shock absorber is also called as
+    options:
+      - Damper
+      - Torsion bar
+      - Elliptic spring
+      - None of these
+    correctIndex: 0
+    explanation: Springs absorb road energy; a hydraulic telescopic shock absorber is technically a DAMPER that dissipates spring oscillation energy as viscous heat through oil-metering orifices.
+    memoryTip: Springs store shock; Shock absorber DAMPS bounce -> DAMPER!
+    improvementArea: Understand why worn dampers cause wheel hop and dangerously longer stopping distances.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q007
+    number: 7
+    module: transmission-electrical
+    topic: Best-Suited Rear Axle for Heavy Vehicles
+    difficulty: easy
+    question: Which type of rear axle is best suited for heavy vehicles?
+    options:
+      - Full floating axle
+      - Quarter floating axle
+      - Semi floating axle
+      - Three quarter floating axle
+    correctIndex: 0
+    explanation: In a full-floating design, half-shafts can even be withdrawn for differential servicing while the vehicle remains resting safely on its wheels on dual hub bearings.
+    memoryTip: Full-floating = half-shaft carries ZERO bending weight -> best for heavy vehicles!
+    improvementArea: Note how wheel-stud shear or hub bearing loads differ across semi-, 3/4-, and full-floating axles.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q008
+    number: 8
+    module: chassis-brakes
+    topic: Tyre Gauge Inspection Function
+    difficulty: easy
+    question: Tyre gauge is used for the measurement of
+    options:
+      - Width of tyre
+      - Diameter of tyre
+      - Pressure of tyre
+      - All of these
+    correctIndex: 2
+    explanation: A calibrated Bourdon-tube / sliding-plunger tyre pressure gauge checks cold inflation air/nitrogen pressure (in PSI / bar / kPa) at the Schrader valve stem.
+    memoryTip: Tyre gauge -> measures cold inflation PRESSURE!
+    improvementArea: Know effects of incorrect tyre pressure on braking distance, rolling resistance, and sidewall overheating.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q009
+    number: 9
+    module: chassis-brakes
+    topic: Shoulder Wear From Tyre Underinflation
+    difficulty: easy
+    question: A tyre is worn excessively on both edges. The most likely cause of this type of tyre wear is
+    options:
+      - Excessive axial run out
+      - Underinflation
+      - Overinflation
+      - None of these
+    correctIndex: 1
+    explanation: Underinflation lets the middle of the tread buckle inward slightly off the road so BOTH outer shoulders bear concentrated load and scrub away rapidly.
+    memoryTip: Soft/UNDER-inflated = rides on BOTH EDGES; Hard/OVER-inflated = rides on CENTRE crown!
+    improvementArea: Diagnose tyre tread wear patterns systematically for AMVI vehicle inspection questions.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q010
+    number: 10
+    module: chassis-brakes
+    topic: Major Components of Tubeless Tyre
+    difficulty: easy
+    question: Which of the following is the major parts of a tubeless tyre?
+    options:
+      - Carcass
+      - Tread
+      - Both A and B
+      - None of these
+    correctIndex: 2
+    explanation: A tubeless tyre relies on its structural load-bearing CARCASS (lined inside with an air-impermeable halobutyl inner liner), high-grip external TREAD, steel bead wires sealing against the rim hump, and flexible sidewalls.
+    memoryTip: Tubeless tyre core structure = CARCASS + TREAD (+ airtight inner liner)!
+    improvementArea: Identify bead seat taper (15° tubeless/drop-centre), carcass plies, breaker belts, and inner liner.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-chassis-and-suspension-system/
+      reference: Examveda — "Chassis and Suspension System" · Q10
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q011
+    number: 11
+    module: chassis-brakes
+    topic: Factors Governing Wheel Alignment
+    difficulty: easy
+    question: Which of the following factor affect the wheel alignment?
+    options:
+      - Factors pertaining to wheel
+      - Steering geometry
+      - Steering linkages
+      - All are correct
+    correctIndex: 3
+    explanation: Proper wheel alignment depends jointly on wheel/tyre balance & rim runout, steering geometry angles (camber, caster, KPI, toe), and worn tie-rod/ball-joint steering linkages.
+    memoryTip: Alignment = Wheel condition + Geometry angles + Steering linkages -> All are correct!
+    improvementArea: Revise pre-alignment inspection checks (tyre pressure, kingpin play, tie-rod play, ride height).
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q11
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q012
+    number: 12
+    module: chassis-brakes
+    topic: Consequences of Excessive Caster Angle
+    difficulty: medium
+    question: The effect of having excess caster results in
+    options:
+      - Insufficient kick-back from the road shocks
+      - Over sensitive steering
+      - Hard steering and transmission of road shocks
+      - Insufficient vehicle height
+    correctIndex: 2
+    explanation: Excessive positive caster increases mechanical trail (moment arm ahead of tyre contact patch), raising steering wheel effort at low speeds and transmitting road bumps/shimmy strongly back to the driver.
+    memoryTip: Too much Positive Caster = heavy/HARD steering & stronger road shock kickback!
+    improvementArea: Connect positive caster (directional straight-line stability + steering return) with steering effort.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q12
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q013
+    number: 13
+    module: chassis-brakes
+    topic: Tie-Rod Length Alignment Adjustment
+    difficulty: easy
+    question: Which of the following can be adjusted by modifying the tie rod attachment length?
+    options:
+      - Camber
+      - Caster
+      - Toe
+      - Steering gear ratio
+    correctIndex: 2
+    explanation: Screwing the threaded tie-rod end/adjuster sleeve in or out changes left-to-right front wheel parallelism, directly adjusting static TOE-IN / TOE-OUT.
+    memoryTip: Turn threaded TIE-ROD sleeve -> sets front wheel TOE!
+    improvementArea: 'Remember which adjuster sets what: Tie-rod (Toe), Upper/Strut eccentric cams or shims (Camber/Caster).'
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q13
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q014
+    number: 14
+    module: chassis-brakes
+    topic: Power-Assisted Steering Types
+    difficulty: easy
+    question: Special type of steering is
+    options:
+      - Hydraulic steering
+      - Vacuum steering
+      - Compressed air steering
+      - All of the above
+    correctIndex: 3
+    explanation: Power-assisted ("special") steering gears supplement driver torque using hydraulic fluid pumps (standard cars/trucks), engine vacuum servo (historic), pneumatic compressed air (heavy coaches), or modern electric motors (EPS).
+    memoryTip: 'Power steering media: Hydraulic oil + Vacuum + Compressed air -> All of the above!'
+    improvementArea: Compare integral hydraulic power steering vs linkage-type power steering vs Electric Power Steering (EPS).
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q14
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q015
+    number: 15
+    module: chassis-brakes
+    topic: Shackle Action During Leaf Flexing
+    difficulty: easy
+    question: The part which permits variation in the distance between the spring eyes of a leaf spring as the spring flexes is called
+    options:
+      - Shackle
+      - U-bolt
+      - Leaf
+      - Bush
+    correctIndex: 0
+    explanation: Because a curved leaf spring lengthens linearly as it flattens under compression bumps, a hinged swinging SHACKLE at one spring eye absorbs the length change safely.
+    memoryTip: Spring eye-to-eye length changes under bump -> SHACKLE swings to match!
+    improvementArea: Check U-bolt clamping at the axle saddle vs shackle pivot at the frame hanger.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q15
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q016
+    number: 16
+    module: chassis-brakes
+    topic: Ackermann Correct-Steering Track/Wheelbase Ratio
+    difficulty: hard
+    question: The value of b/l for correct steering lies between
+    options:
+      - 0.4 to 0.5
+      - 1.2 to 1.5
+      - 0.1 to 0.2
+      - 1.1 to 1.9
+    correctIndex: 0
+    explanation: In Kirpal Singh’s steering mechanism geometry, b is front kingpin track width and l is wheelbase; practical passenger vehicles satisfy Ackermann steering geometry cleanly when b/l lies between 0.4 and 0.5 (~0.455 average).
+    memoryTip: Front Track / Wheelbase (b/l) ≈ 0.4 to 0.5 (e.g., 1.3 m / 2.6 m = 0.5)!
+    improvementArea: Review Ackermann & Davis steering mechanism equations and turning circle calculations.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q16
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q017
+    number: 17
+    module: chassis-brakes
+    topic: Standard Steering Ratio Reference (Fiat 1100)
+    difficulty: medium
+    question: For Fiat 1100 the value of steering ratio is
+    options:
+      - '14 : 1'
+      - '16.4 : 1'
+      - '24 : 1'
+      - '1 : 12'
+    correctIndex: 1
+    explanation: 'In Indian diploma/AMVI automobile engineering textbooks (Kirpal Singh Vol. I), the worm-and-roller steering box ratio of the benchmark Fiat 1100 passenger car is cited as 16.4 : 1 (typically cars run ~12:1 to 20:1, trucks ~24:1+).'
+    memoryTip: 'Classic textbook benchmark: Fiat 1100 worm-and-roller steering ratio = 16.4 : 1!'
+    improvementArea: Compare passenger-car manual steering ratios (~15–18:1) vs heavy commercial trucks (~24–30:1).
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q17
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q018
+    number: 18
+    module: chassis-brakes
+    topic: Passenger Car Camber Angle Range
+    difficulty: medium
+    question: What is the value of camber? (as published by Examveda)
+    options:
+      - Less than 2°
+      - More than 2°
+      - 1° - 2°
+      - 5° - 10°
+    correctIndex: 1
+    explanation: 'Reproduced per Examveda (Option B: "More than 2°"), which is inverted in their bank: standard automotive engineering texts (Kirpal Singh) strictly limit camber to LESS than 2° (modern cars usually run 0° to 1° slight negative/positive camber) to avoid rapid edge wear.'
+    memoryTip: 'TRUE textbook spec: Camber should NOT exceed 2° (i.e. < 2°, modern ~0.5°)! Examveda bank swapped "< 2°" to "> 2°".'
+    improvementArea: 'Memorize true limits: Camber < 2° (~0°–1°), Caster ~2°–4°, KPI ~7°–8°, Toe-in 2–4 mm.'
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q18
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: Examveda mis-keyed Option B ("More than 2°"). Standard automotive textbooks (Kirpal Singh) and modern vehicle specs require camber to be LESS than 2° (typically 0° to 1.5°; >2° causes severe shoulder tyre wear). Option B preserved per Examveda source fidelity.
+  - id: evcs-q019
+    number: 19
+    module: chassis-brakes
+    topic: Commercial Vehicle Drop Arm Length
+    difficulty: hard
+    question: The length of the steering arm or drop arm varies between ______ for commercial vehicles of the heavy type (cm).
+    options:
+      - 20.0 to 25.0
+      - 12.5 to 20.0
+      - 9.5 to 9.8
+      - None
+    correctIndex: 0
+    explanation: On heavy commercial rigid-axle steering boxes, the forged Pitman/drop arm transferring sector-shaft torque to the drag link measures roughly 20.0 to 25.0 cm (vs ~12.5–20 cm on medium/light vehicles).
+    memoryTip: HCV heavy Pitman/Drop arm = 20–25 cm long!
+    improvementArea: 'Trace the rigid-axle steering linkage chain: steering gear -> drop arm -> drag link -> steering arm -> track rod.'
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q19
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evcs-q020
+    number: 20
+    module: chassis-brakes
+    topic: Rigid Axle Suspension Heavy-Load Advantage
+    difficulty: medium
+    question: The rigid suspension is beneficial when it is desired to
+    options:
+      - Reduce the unsprung mass
+      - Improve tyre-to-ground contact characteristics
+      - Have more flexibility in design
+      - Have large suspension stroke to take care of large changes in load
+    correctIndex: 3
+    explanation: While independent suspension lowers unsprung mass and improves ride/camber control, solid/rigid beam axles handle massive payload changes without camber collapse and permit long vertical suspension stroke on heavy trucks/off-roaders.
+    memoryTip: Rigid beam axle wins on HEAVY PAYLOADS + LONG STROKE (no camber change under cargo)!
+    improvementArea: Compare Independent vs Rigid Beam Axle suspensions across payload, unsprung weight, and camber stability.
+    source:
+      siteName: Examveda — Chassis & Steering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-steering-and-suspension-system/
+      reference: Examveda — "Steering and Suspension System" · Q20
+      verifiedAt: '2026-12-08'
+      status: verified

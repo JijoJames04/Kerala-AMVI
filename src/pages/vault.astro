@@ -1,0 +1,47 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import MdVaultExplorer from '@/components/library/MdVaultExplorer.vue';
+import { getAllMockPapers } from '@/data/index';
+import { OFFICIAL_EXAM_SPEC } from '@/data/officialExamInfo';
+import type { VaultFileMeta } from '@/types/exam';
+import { getVaultFiles } from '@/utils/markdownExport';
+
+const papers = await getAllMockPapers();
+const totalQuestions = papers.reduce((sum, p) => sum + p.questions.length, 0);
+const vaultFiles = getVaultFiles(papers);
+const fileCount = vaultFiles.length;
+const unitCount = vaultFiles.filter((f) => f.name.startsWith('AMVI-U')).length;
+
+// Pass only tiny metadata + README content into HTML (~3 KB instead of 1.08 MB!)
+const vaultMetas: VaultFileMeta[] = vaultFiles.map((f, idx) => ({
+  name: f.name,
+  tag: f.tag,
+  sizeKb: f.sizeKb,
+  lineCount: f.lineCount,
+  url: `/vault-files/${f.name}`,
+  ...(idx === 0 ? { initialContent: f.content } : {}),
+}));
+---
+
+<BaseLayout title={`AMVI MD Vault — ${fileCount} Markdown Files (${totalQuestions} Qs) | Kerala PSC AMVI`}>
+  <div class="mx-auto max-w-7xl space-y-6 px-4 py-8 sm:px-6">
+    <section class="rounded-2xl border border-slate-200 bg-gradient-to-r from-[#0f294a] to-[#1d4ed8] p-6 text-white shadow-sm">
+      <div class="text-xs font-bold uppercase tracking-wider text-blue-200">
+        {OFFICIAL_EXAM_SPEC.commission} · Portable Markdown Study Vault
+      </div>
+      <h1 class="mt-1.5 text-2xl font-extrabold sm:text-3xl">
+        AMVI MD Vault — {totalQuestions} Verified Questions in {fileCount} Markdown Files
+      </h1>
+      <p class="mt-2 max-w-3xl text-xs leading-relaxed text-blue-100 sm:text-sm">
+        Preview, copy, or download unit-wise <code class="rounded bg-white/15 px-1.5 py-0.5 font-mono">.md</code> study files generated live from our verified YAML mock repository — complete with A–D / A–E options, verified answers, explanations, easy memory tricks, improvement areas, and source links.
+      </p>
+    </section>
+
+    <MdVaultExplorer
+      client:idle
+      files={vaultMetas}
+      paperCount={papers.length}
+      unitCount={unitCount}
+    />
+  </div>
+</BaseLayout>

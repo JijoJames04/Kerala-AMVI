@@ -1,0 +1,233 @@
+# Examveda Unit VI Brake Bank — ABS, Air Brakes, Tandem MC & Disc Adjustment (10 Qs)
+# Cross-verified against braking system fundamentals
+
+slug: examveda-braking-system-01
+title: Examveda — Braking System Bank (10 Qs)
+subtitle: AMVI Unit VI Braking Essentials · ABS, Air Compressor, Tandem Master Cylinder, Caliper Self-Adjust & Noise Diagnostics
+paperType: practice-bank
+categoryNo: Unit VI · Examveda Brakes
+totalQuestions: 10
+totalMarks: 10
+durationSeconds: 540
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 10
+sourceCollectionNote: Compiled from Examveda Automobile Engineering — Braking System (10 Qs).
+officialLinks:
+  - label: Examveda — Braking System MCQs
+    url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+    fileNote: 10 braking MCQs
+lastVerified: '2026-12-08'
+order: 15
+questions:
+  - id: evbk-q001
+    number: 1
+    module: chassis-brakes
+    topic: ABS Full Form & Purpose
+    difficulty: easy
+    question: What is meant by ABS?
+    options:
+      - Avoid brake system
+      - Actual brake system
+      - Anti-lock braking system
+      - Automatic brake system
+    correctIndex: 2
+    explanation: ABS stands for Anti-Lock Braking System — an active wheel-speed-monitored braking controller that prevents tyre lockup during emergency stops to preserve directional steering stability.
+    memoryTip: ABS = Anti-Lock Braking System!
+    improvementArea: Review ABS, EBD, BA (Brake Assist), and ESC active safety controls.
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q002
+    number: 2
+    module: chassis-brakes
+    topic: Heavy Air Brake Pressure Supply Source
+    difficulty: easy
+    question: In the air brake, air pressure is supplied by
+    options:
+      - The engine manifold
+      - A compressor
+      - The diaphragm valve
+      - A condenser
+    correctIndex: 1
+    explanation: Heavy commercial truck/bus air-brake circuits use an engine-driven reciprocating AIR COMPRESSOR (charging wet/dry reservoirs to ~8–10 bar via unloader valve) — unlike passenger-car boosters that draw intake vacuum.
+    memoryTip: Vacuum booster = engine manifold vacuum; Heavy Air Brake = Engine-driven AIR COMPRESSOR!
+    improvementArea: 'Trace air brake path: Compressor -> Unloader/Governor -> Air Dryer -> Wet/Service Reservoirs -> Dual Treadle Valve -> Brake Chambers.'
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q003
+    number: 3
+    module: chassis-brakes
+    topic: Common Causes of Reduced Braking Force
+    difficulty: easy
+    question: What is the cause of poor braking?
+    options:
+      - Wet brake lining
+      - Burnt or worn out linings
+      - Both are correct
+      - None of the above
+    correctIndex: 2
+    explanation: Water/oil contamination sharply drops lining friction μ (especially inside drum brakes), while glazed/burnt/worn linings fail to develop sufficient friction torque — both degrade braking severely.
+    memoryTip: Wet/greasy linings OR burnt/glazed linings -> weak friction -> Both are correct!
+    improvementArea: Distinguish brake fade (thermal friction loss) vs water fade vs hydraulic airlock (spongy pedal).
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q004
+    number: 4
+    module: chassis-brakes
+    topic: Dual Purpose of Brake Linings
+    difficulty: easy
+    question: What is the function of brake lining?
+    options:
+      - To increase the co-efficient of friction
+      - To prevent wearing away of the metal
+      - Both are correct
+      - None of the above
+    correctIndex: 2
+    explanation: Composite/semi-metallic sacrificial brake linings maintain high, fade-resistant friction (μ ≈ 0.35–0.45) against cast-iron drums/discs while acting as a replaceable wear surface protecting expensive rotors/drums.
+    memoryTip: Brake linings give stable HIGH FRICTION + sacrifice themselves to save metal drums/rotors!
+    improvementArea: Know modern non-asbestos organic (NAO), semi-metallic, and ceramic pad materials.
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q005
+    number: 5
+    module: chassis-brakes
+    topic: Classification of Automotive Brake Systems
+    difficulty: easy
+    question: Which of the following is a type of brake?
+    options:
+      - Air pressure brake
+      - Hydraulic disc brake
+      - Vacuum assisted brake
+      - All are correct
+    correctIndex: 3
+    explanation: Vehicles actuate wheel brakes mechanically (parking/handbrake), hydraulically (cars/LCVs), vacuum-assisted (servo booster), full air-pressure (HCVs), or air-over-hydraulic.
+    memoryTip: Air, hydraulic disc, and vacuum-assisted are all standard automotive brakes -> All!
+    improvementArea: Match brake actuation method cleanly to vehicle GVW class.
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q006
+    number: 6
+    module: chassis-brakes
+    topic: Tandem Master Cylinder Split Chambers
+    difficulty: medium
+    question: Tandem master cylinder consists of
+    options:
+      - One cylinder and one reservoir
+      - Two cylinders and one reservoir
+      - One cylinder and two reservoirs
+      - Two cylinders and two reservoirs
+    correctIndex: 3
+    explanation: For fail-safe dual-circuit braking, a tandem master cylinder features two inline hydraulic piston/pressure chambers (primary & secondary) fed by two separate (baffled split) fluid reservoir chambers so a leak in one half cannot drain the other.
+    memoryTip: Tandem = TWO independent pistons/chambers + TWO split reservoir halves for fail-safe braking!
+    improvementArea: Sketch front/rear split vs X-diagonal hydraulic brake circuit splits.
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q007
+    number: 7
+    module: chassis-brakes
+    topic: Disc Rotor Mounting Location
+    difficulty: easy
+    question: In disc brake, the disc is attached to the (as published by Examveda)
+    options:
+      - Wheel
+      - Axle
+      - Suspension system
+      - None of the above
+    correctIndex: 1
+    explanation: 'Reproduced as published by Examveda (Option B: "Axle"). Specifically, the ventilated/solid cast-iron brake rotor bolts directly onto the rotating wheel hub flange mounted on the stub axle / drive half-shaft assembly (rotating with the wheel inside the stationary caliper).'
+    memoryTip: Rotor spins with HUB/AXLE flange; Caliper bolts stationary to steering knuckle!
+    improvementArea: Keep rotating brake rotor vs fixed caliper bracket clear during hub inspection.
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q008
+    number: 8
+    module: chassis-brakes
+    topic: Troubleshooting Noisy Brake Symptoms
+    difficulty: easy
+    question: What is the cause of noisy brakes fault?
+    options:
+      - Bent back plate
+      - Dirty lining
+      - Drum distorted
+      - All are correct
+    correctIndex: 3
+    explanation: Squealing, grinding, or chattering brakes commonly result from a distorted/bent backing plate rubbing the drum, grit/metallic debris embedded in linings, or an out-of-round distorted brake drum.
+    memoryTip: Bent back plate + dirty/glazed lining + warped/out-of-round drum = brake noise -> All!
+    improvementArea: Diagnose brake pull, spongy pedal, dragging brakes, and pedal pulsation symptoms.
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q009
+    number: 9
+    module: chassis-brakes
+    topic: Disc Brake Self-Adjustment Mechanism
+    difficulty: medium
+    question: Disc brakes self-adjust when lining wear allows the piston to
+    options:
+      - Slide outward of the seal and take new position closer to the disc
+      - Slide inward of the seal and take new position closer to the disc
+      - Slide both sides of the seal and take new position closer to the disc
+      - None of the above
+    correctIndex: 0
+    explanation: As brake pads wear thinner, hydraulic travel pushes the caliper piston slightly further OUTWARD past the square-cut rubber seal; when pedal pressure drops, seal elasticity only pulls the piston back ~0.15 mm from its new closer position — automatic zero-lash self-adjustment!
+    memoryTip: Pad wears -> piston creeps OUTWARD past square rubber seal to stay ~0.15 mm off rotor!
+    improvementArea: Compare square-cut caliper seal self-adjustment vs star-wheel drum brake adjusters.
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: evbk-q010
+    number: 10
+    module: chassis-brakes
+    topic: Drum Brake Friction Pair
+    difficulty: easy
+    question: Braking is produced by the frictional effect between the brake drum and
+    options:
+      - Wheel cylinder piston
+      - Brake shoes
+      - Wheel studs
+      - Wheel rim
+    correctIndex: 1
+    explanation: Hydraulic wheel-cylinder pistons press curved lined BRAKE SHOES radially outward against the inner friction track of the spinning cast-iron brake drum.
+    memoryTip: Wheel cylinder expands -> pushes BRAKE SHOES outward against DRUM!
+    improvementArea: Distinguish Leading (self-energizing) vs Trailing drum shoes and Twin-leading shoe layouts.
+    source:
+      siteName: Examveda — Braking System
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-braking-system/
+      reference: Examveda — "Braking System MCQ" · Question B10
+      verifiedAt: '2026-12-08'
+      status: verified

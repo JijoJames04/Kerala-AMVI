@@ -1,0 +1,27 @@
+---
+interface Props {
+  variant?: 'slate' | 'blue' | 'emerald' | 'amber' | 'rose' | 'navy';
+  class?: string;
+}
+
+const { variant = 'slate', class: className = '' } = Astro.props;
+
+const variantClasses: Record<NonNullable<Props['variant']>, string> = {
+  slate: 'bg-slate-100 text-slate-700',
+  blue: 'bg-blue-50 text-blue-700',
+  emerald: 'bg-emerald-50 text-emerald-700',
+  amber: 'bg-amber-100 text-amber-800',
+  rose: 'bg-rose-50 text-rose-700',
+  navy: 'bg-[#0f294a] text-white',
+};
+---
+
+<span
+  class:list={[
+    'inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-0.5 text-[11px] font-semibold',
+    variantClasses[variant],
+    className,
+  ]}
+>
+  <slot />
+</span>

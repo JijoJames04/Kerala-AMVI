@@ -1,0 +1,2385 @@
+slug: kerala-psc-amvi-084-2015
+title: Kerala PSC AMVI 084/2015 — Official Paper & Final Key
+subtitle: >-
+  Complete 100-Question Official AMVI OMR Paper (Held 30.04.2015 · Q1–20 GK & Kerala Renaissance + Q21–100
+  Technical) verified against Final Key (Alpha Code A)
+paperType: pyq-verified
+paperCode: 084/2015
+categoryNo: AMVI Motor Vehicles Dept. (2015)
+examDate: 30.04.2015
+totalQuestions: 100
+totalMarks: 100
+durationSeconds: 5400
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: true
+verifiedQuestionCount: 100
+sourceCollectionNote: >-
+  Parsed from Kerala PSC 084/2015 Question Paper (pqp-84-15.pdf) & Final Answer Key (fk 84_2015.pdf, Alpha
+  Code A; 6 X-deletions Q36,37,42,50,56,64).
+officialLinks:
+  - label: Paper 084/2015 Entry Page (pqp-84-15.pdf)
+    url: https://www.keralapsc.gov.in/assistant-motor-vehicles-inspector-motor-vehicles
+    fileNote: pqp-84-15.pdf
+  - label: Official Final Answer Key (084/2015)
+    url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+    fileNote: fk 84_2015.pdf
+lastVerified: '2026-12-08'
+order: 1
+questions:
+  - id: q1
+    number: 1
+    module: general-knowledge
+    topic: Indian Geography — Dams & Projects
+    difficulty: easy
+    question: The Sardar Sarovar project is located in
+    options:
+      - Gujarat
+      - Uttar Pradesh
+      - Orissa
+      - Madhya Pradesh
+    correctIndex: 0
+    explanation: The Sardar Sarovar Dam is built across the Narmada River at Kevadia (Narmada district) in Gujarat.
+    memoryTip: Sardar (Vallabhbhai Patel) + Sarovar = Gujarat (Narmada river).
+    improvementArea: Revise major Indian river-valley multipurpose projects and their states.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q2
+    number: 2
+    module: general-knowledge
+    topic: Census of India — Nodal Ministry
+    difficulty: easy
+    question: Which ministry conducts the decennial census in India?
+    options:
+      - Ministry of Rural Development
+      - Ministry of Human Resource Development
+      - Ministry of Home Affairs
+      - Ministry of External Affairs
+    correctIndex: 2
+    explanation: >-
+      The Office of the Registrar General and Census Commissioner of India operates under the Ministry of Home
+      Affairs.
+    memoryTip: Census = Home Affairs (MHA) every 10 years.
+    improvementArea: Review statutory constitutional/administrative bodies and parent ministries.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q3
+    number: 3
+    module: general-knowledge
+    topic: INC Lahore Session (1929) — Poorna Swaraj
+    difficulty: easy
+    question: Who was the President of Indian National Congress when 'Poorna Swaraj' resolution was passed?
+    options:
+      - Motilal Nehru
+      - Subash Chandra Bose
+      - Gandhiji
+      - Jawaharlal Nehru
+    correctIndex: 3
+    explanation: >-
+      At the December 1929 Lahore Session of the INC, Jawaharlal Nehru presided when the Poorna Swaraj
+      (Complete Independence) resolution was adopted.
+    memoryTip: 1929 Lahore Poorna Swaraj = Jawaharlal Nehru (followed by Jan 26, 1930 Independence pledge).
+    improvementArea: Memorize landmark INC sessions (1885 Bombay, 1907 Surat, 1924 Belgaum, 1929 Lahore).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q4
+    number: 4
+    module: general-knowledge
+    topic: Mineral Resources — Kolar Gold Fields
+    difficulty: easy
+    question: Kolar mines in Karnataka is famous for
+    options:
+      - Copper
+      - Gold
+      - Mica
+      - Cement
+    correctIndex: 1
+    explanation: Kolar Gold Fields (KGF) in Karnataka is historically India’s best-known gold mining region.
+    memoryTip: KGF = Kolar GOLD Fields!
+    improvementArea: Revise key Indian mineral belts (Kolar/Hutti = Gold, Khetri = Copper, Koderma = Mica).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q5
+    number: 5
+    module: general-knowledge
+    topic: Kerala Rivers — Silent Valley
+    difficulty: easy
+    question: Name the river that flows through Silent Valley
+    options:
+      - Pamba
+      - Kunthipuzha
+      - Manjeswaram River
+      - Chaliyar
+    correctIndex: 1
+    explanation: >-
+      Kunthipuzha (a tributary of Bharathapuzha) originates in the Nilgiri hills and flows through Silent
+      Valley National Park in Palakkad.
+    memoryTip: Silent Valley = Palakkad = Kunthipuzha (tributary of Bharathapuzha).
+    improvementArea: Review Kerala rivers, tributaries, and national parks.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q6
+    number: 6
+    module: general-knowledge
+    topic: Civil Disobedience — Salt Law
+    difficulty: medium
+    question: Gandhiji broke the salt law on
+    options:
+      - March 6, 1930
+      - March 12, 1930
+      - April 6, 1930
+      - April 12, 1930
+    correctIndex: 2
+    explanation: >-
+      Gandhiji started the Dandi March from Sabarmati Ashram on March 12, 1930 and ceremonially broke the salt
+      law at Dandi on April 6, 1930.
+    memoryTip: March 12 = Start; April 6 = Broke salt law at Dandi (24-day march).
+    improvementArea: Keep start vs completion dates of Dandi March clearly separated.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q7
+    number: 7
+    module: general-knowledge
+    topic: Kerala Renaissance — Samathwa Samajam
+    difficulty: easy
+    question: Who was the founder of 'Samathwa Samaj'?
+    options:
+      - Atmaram Pandurang
+      - Keshub Chandra Sen
+      - Brahmananda Sivayogi
+      - Vaikunda Swamikal
+    correctIndex: 3
+    explanation: Vaikunda Swamikal founded Samathwa Samajam in 1836 at Swamithoppu to fight caste discrimination.
+    memoryTip: Samathwa Samajam (1836) = Vaikunda Swamikal ("Mirror worship" / Thuvayal Panthy).
+    improvementArea: Memorize Kerala Renaissance organizations and founders.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q8
+    number: 8
+    module: general-knowledge
+    topic: Indian Geography — Peninsular Rivers
+    difficulty: easy
+    question: Which is the longest river in South India?
+    options:
+      - Kaveri
+      - Krishna
+      - Tapti
+      - Godavari
+    correctIndex: 3
+    explanation: The Godavari (~1,465 km) is the longest river in Peninsular/South India, often called Dakshina Ganga.
+    memoryTip: Godavari = Longest in South India ("Dakshin Ganga"); Kaveri is farther south.
+    improvementArea: 'Compare Peninsular river lengths: Godavari > Krishna > Narmada > Mahanadi > Kaveri.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q9
+    number: 9
+    module: general-knowledge
+    topic: Indian States — Telangana Formation
+    difficulty: easy
+    question: Telengana State was formed on
+    options:
+      - June 2, 2014
+      - June 30, 2014
+      - July 22, 2014
+      - August 15, 2014
+    correctIndex: 0
+    explanation: >-
+      Telangana officially became India’s 29th state on June 2, 2014 under the Andhra Pradesh Reorganisation
+      Act, 2014.
+    memoryTip: June 2, 2014 = Telangana Formation Day.
+    improvementArea: Review dates of recent state reorganisations.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q10
+    number: 10
+    module: general-knowledge
+    topic: International Summits — 2014 SAARC
+    difficulty: medium
+    question: SAARC summit of 2014 was held at
+    options:
+      - Manila
+      - Dhaka
+      - Kathmandu
+      - Jakarta
+    correctIndex: 2
+    explanation: The 18th SAARC Summit (November 2014) was hosted in Kathmandu, Nepal (SAARC Secretariat headquarters).
+    memoryTip: SAARC HQ & 2014 Summit = Kathmandu, Nepal.
+    improvementArea: Note SAARC member nations and headquarters.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q10
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q11
+    number: 11
+    module: general-knowledge
+    topic: Kerala Geography — Anamudi Peak
+    difficulty: easy
+    question: Anamudi peak is located in which district of Kerala
+    options:
+      - Pathanamthitta
+      - Wayanad
+      - Kottayam
+      - Idukki
+    correctIndex: 3
+    explanation: >-
+      Anamudi (2,695 m), the highest peak in the Western Ghats and South India, lies in Eravikulam National
+      Park in Idukki district.
+    memoryTip: Anamudi (2,695 m) = Idukki (Eravikulam National Park).
+    improvementArea: Revise Kerala mountain peaks and districts.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q11
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q12
+    number: 12
+    module: general-knowledge
+    topic: Social Movements — Bachpan Bachao Andolan
+    difficulty: easy
+    question: Bachpan Bachao Andolan was started by
+    options:
+      - Kailash Satyarthi
+      - Medha Patkar
+      - J.L. Kaul
+      - Dr. Brahma Dutt
+    correctIndex: 0
+    explanation: >-
+      Nobel Peace Laureate Kailash Satyarthi founded Bachpan Bachao Andolan (1980) to rescue children from
+      bonded labour and trafficking.
+    memoryTip: Bachpan Bachao = Kailash Satyarthi (2014 Nobel Peace Prize).
+    improvementArea: Review Indian Nobel laureates and their social initiatives.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q12
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q13
+    number: 13
+    module: general-knowledge
+    topic: Kerala Renaissance — Sahodaran Ayyappan
+    difficulty: easy
+    question: '''No Caste, No Religion, No God for man'' — who said these words?'
+    options:
+      - Sahodaran Ayyappan
+      - Ayyankali
+      - Sree Narayana Guru
+      - Chattambi Swamikal
+    correctIndex: 0
+    explanation: >-
+      Sahodaran Ayyappan coined "Jathi Venda, Matham Venda, Daivam Venda Manushyanu" (adapting Sree Narayana
+      Guru’s "One Caste, One Religion, One God").
+    memoryTip: Guru = "One Caste, One Religion, One God"; Sahodaran Ayyappan = "NO Caste, NO Religion, NO God".
+    improvementArea: Distinguish Sree Narayana Guru vs Sahodaran Ayyappan quotes clearly.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q13
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q14
+    number: 14
+    module: general-knowledge
+    topic: Kerala Renaissance — Chattambi Swamikal
+    difficulty: medium
+    question: Who among the following was known as 'Shanmughadasan'?
+    options:
+      - Brahmananda Sivayogi
+      - Vagbhadananda
+      - Chattambi Swamikal
+      - Vaikunta Swamikal
+    correctIndex: 2
+    explanation: >-
+      Chattambi Swamikal (Kunjan Pillai) was also known as Shanmughadasan (devotee of Lord
+      Subrahmanya/Shanmugha).
+    memoryTip: Kunjan Pillai = Chattambi Swamikal = Shanmughadasan (wrote Pracheena Malayalam).
+    improvementArea: Revise pen names and titles of Kerala Renaissance leaders.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q14
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q15
+    number: 15
+    module: general-knowledge
+    topic: Disaster Operations — Operation Lehar
+    difficulty: medium
+    question: '''Operation Lehar'' was associated with'
+    options:
+      - Phailin
+      - Katrina
+      - Nilofer
+      - Hud Hud
+    correctIndex: 3
+    explanation: >-
+      The Indian Navy launched Operation Lehar in October 2014 for humanitarian relief after Cyclone Hudhud
+      struck Visakhapatnam.
+    memoryTip: 2014 Vizag Cyclone Hudhud relief = Operation Lehar.
+    improvementArea: Note key Indian relief operations and disasters.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q15
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q16
+    number: 16
+    module: general-knowledge
+    topic: Kerala Renaissance — Mokshapradipam
+    difficulty: easy
+    question: Who wrote the book 'Mokshapradipam'?
+    options:
+      - Sree Narayana Guru
+      - Brahmananda Sivayogi
+      - Poykayil Yohannan
+      - Chattambi Swamikal
+    correctIndex: 1
+    explanation: >-
+      Brahmananda Sivayogi (founder of Sidhasramam at Alathur & Ananda Matha) authored Mokshapradipam and
+      Anandasutram.
+    memoryTip: Mokshapradipam + Anandadarsham = Brahmananda Sivayogi.
+    improvementArea: Memorize major works of Kerala Renaissance reformers.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q16
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q17
+    number: 17
+    module: general-knowledge
+    topic: Global Indices — HDI 2014
+    difficulty: hard
+    question: What is the position of India in Human Development Index 2014?
+    options:
+      - '135'
+      - '140'
+      - '118'
+      - '67'
+    correctIndex: 0
+    explanation: In the UNDP 2014 Human Development Report, India ranked 135th out of 187 countries.
+    memoryTip: 2014 HDI rank = 135 (historical PYQ fact from 2015 exam).
+    improvementArea: Check latest UNDP HDI rankings for current notifications.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q17
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q18
+    number: 18
+    module: general-knowledge
+    topic: Kerala History — Gandhi & Sree Narayana Guru
+    difficulty: easy
+    question: Gandhiji met Sree Narayana Guru in
+    options:
+      - '1920'
+      - '1925'
+      - '1928'
+      - '1936'
+    correctIndex: 1
+    explanation: >-
+      Mahatma Gandhi visited Sivagiri Mutt and met Sree Narayana Guru in March 1925 during the Vaikom
+      Satyagraha campaign.
+    memoryTip: 1924–25 Vaikom Satyagraha -> Gandhi met Guru at Sivagiri in 1925.
+    improvementArea: Review dates of Vaikom & Guruvayur Satyagrahas and Temple Entry Proclamation (1936).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q18
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q19
+    number: 19
+    module: general-knowledge
+    topic: Freedom Struggle — Quit India Movement
+    difficulty: easy
+    question: Quit India movement was started after the failure of
+    options:
+      - Simon Commission
+      - Hunter Commission
+      - Cripps Mission
+      - Cabinet Mission
+    correctIndex: 2
+    explanation: >-
+      After the failure of the Cripps Mission (March 1942), the INC launched the Quit India Movement in August
+      1942.
+    memoryTip: '1942 sequence: Cripps Mission failed (Mar 1942) -> Quit India launched (Aug 1942).'
+    improvementArea: 'Memorize timeline: Simon (1927) -> Cripps (1942) -> Quit India (1942) -> Cabinet Mission (1946).'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q19
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q20
+    number: 20
+    module: general-knowledge
+    topic: National Games of India Motto
+    difficulty: medium
+    question: What is the motto of National Games?
+    options:
+      - Deeper integration for peace and prosperity
+      - Get set play
+      - Faster, Higher, Stronger
+      - Diversity shines here
+    correctIndex: 1
+    explanation: >-
+      "Get Set Play" was the official motto of the 35th National Games held in Kerala (2015) and widely used
+      for National Games.
+    memoryTip: >-
+      Olympic motto = "Faster, Higher, Stronger"; 2015 Kerala National Games = "Get Set Play" (mascot: Ammu
+      the Great Hornbill).
+    improvementArea: Review major sports mottos and mascots.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q20
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q21
+    number: 21
+    module: thermal-engineering
+    topic: Specific Heat Definition
+    difficulty: easy
+    question: Specific heat is the amount of heat required to rise the temperature
+    options:
+      - By unit degree of a substance
+      - By unit degree of unit mass of substance
+      - Unit mass by 10 degree
+      - None of the above
+    correctIndex: 1
+    explanation: >-
+      Specific heat capacity c = Q / (m·ΔT), the heat required to raise the temperature of unit mass (1 kg) of
+      a substance by 1 degree (1 K or 1°C).
+    memoryTip: Both UNIT mass and UNIT degree -> Option B!
+    improvementArea: Distinguish Specific Heat (per kg) vs Heat Capacity / Water Equivalent (total mass).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q21
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q22
+    number: 22
+    module: thermal-engineering
+    topic: Fuels — Pulverized Coal
+    difficulty: easy
+    question: Pulverized coal is
+    options:
+      - Coal free from ash
+      - Non smoking coal
+      - Coal broken into fine particles
+      - Coal which burn for long time
+    correctIndex: 2
+    explanation: >-
+      Pulverized coal is coal crushed/ground into fine powder (~75 microns) so it burns rapidly in suspension
+      inside large thermal power boilers.
+    memoryTip: Pulverize = crush to fine powder/dust.
+    improvementArea: Review solid/liquid/gaseous boiler fuels and combustion methods.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q22
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q23
+    number: 23
+    module: thermal-engineering
+    topic: Indicated Power vs Brake Power
+    difficulty: easy
+    question: The I.P. (indicated power) of an engine is always ______ the brake power
+    options:
+      - less than
+      - equal to
+      - greater than
+      - none of the above
+    correctIndex: 2
+    explanation: >-
+      Indicated Power = Brake Power + Friction Power (IP = BP + FP). Since mechanical friction loss FP > 0, IP
+      is always greater than BP.
+    memoryTip: IP inside cylinder > BP at flywheel because friction eats part of it!
+    improvementArea: Practice IP, BP, FP, and η_mech = BP/IP problems.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q23
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q24
+    number: 24
+    module: thermal-engineering
+    topic: Volumetric Efficiency of IC Engines
+    difficulty: medium
+    question: Volumetric efficiency is the ratio of
+    options:
+      - Volume of charge admitted at NTP to swept volume
+      - Total volume to clearance volume
+      - Swept volume to clearance volume
+      - None of the above
+    correctIndex: 0
+    explanation: >-
+      Volumetric efficiency η_v = Actual volume (or mass) of air-fuel charge induced per cycle reduced to
+      NTP/intake ambient conditions divided by cylinder swept volume.
+    memoryTip: Swept volume is the denominator! (Total/Clearance = Compression ratio r).
+    improvementArea: 'Review factors improving η_v: large valves, smooth manifolds, intercooling, turbocharging.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q24
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q25
+    number: 25
+    module: fluid-mechanics
+    topic: Hydraulic Surge — Water Hammer
+    difficulty: easy
+    question: Water hammer is developed in
+    options:
+      - Turbine
+      - Penstock
+      - Draft tube
+      - Surge tank
+    correctIndex: 1
+    explanation: >-
+      Sudden closure of turbine wicket gates/valves causes a rapid pressure wave (water hammer) in the
+      high-pressure penstock pipe—mitigated by a surge tank.
+    memoryTip: Water hammer strikes the PENSTOCK; the Surge Tank absorbs it!
+    improvementArea: >-
+      Revise hydroelectric plant layout: Reservoir -> Dam -> Penstock -> Surge tank -> Turbine -> Draft tube
+      -> Tailrace.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q25
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q26
+    number: 26
+    module: general-knowledge
+    topic: Nuclear Physics — Half-Life
+    difficulty: easy
+    question: The time for half amount of radio active isotope to decay is known as
+    options:
+      - Half life
+      - Radio active decay
+      - Rate of decay
+      - Halving time
+    correctIndex: 0
+    explanation: >-
+      Half-life (t₁/₂ = 0.693/λ) is the time required for half of the initial radioactive nuclei in a sample
+      to decay.
+    memoryTip: Half amount decayed -> Half-life!
+    improvementArea: Review basic physics constants and decay definitions.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q26
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q27
+    number: 27
+    module: machine-elements-boilers
+    topic: Screw Threads — Acme Thread Angle
+    difficulty: medium
+    question: Acme thread has ______ degree angle
+    options:
+      - 45 degree
+      - 60 degree
+      - 29 degree
+      - 90 degree
+    correctIndex: 2
+    explanation: >-
+      An Acme power-transmission thread (used on lathe lead screws) has an included flank angle of 29°
+      (whereas ISO Metric/Unified V-threads have 60°, BSW has 55°, and Buttress has 45°).
+    memoryTip: 'Thread angles: Acme = 29° | Square = 0° (vertical walls) | Buttress = 45° | BSW = 55° | Metric = 60°!'
+    improvementArea: Memorize all standard thread angles and their applications.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q27
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q28
+    number: 28
+    module: thermal-engineering
+    topic: Steam Expansion in Turbines
+    difficulty: easy
+    question: As steam expands in turbine
+    options:
+      - its specific volume increases
+      - its pressure increases
+      - its boiling point increases
+      - its temperature increases
+    correctIndex: 0
+    explanation: >-
+      As steam expands from high pressure to low pressure through turbine stages, its density drops and
+      specific volume increases dramatically (hence blade heights grow from HP to LP stages).
+    memoryTip: Expansion = pressure & temp DROP, volume INCREASES!
+    improvementArea: Review impulse vs reaction steam turbine staging and blade height progression.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q28
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q29
+    number: 29
+    module: thermal-engineering
+    topic: Polytropic Process (n = 0)
+    difficulty: easy
+    question: pvⁿ = constant is the relation for polytropic process; if n = 0 then the process becomes
+    options:
+      - constant volume process
+      - throttling process
+      - constant temperature process
+      - constant pressure process
+    correctIndex: 3
+    explanation: >-
+      In p·vⁿ = C: n = 0 gives p·v⁰ = p = constant (isobaric/constant pressure); n = 1 gives isothermal; n = γ
+      gives adiabatic; n = ∞ gives constant volume.
+    memoryTip: 'Memorize the 4 n-values: n=0 (Const P), n=1 (Const T), n=γ (Adiabatic), n=∞ (Const V).'
+    improvementArea: Practice sketching all 4 polytropic curves on a P-V plot.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q29
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q30
+    number: 30
+    module: machine-elements-boilers
+    topic: Boiler Superheater Steam State
+    difficulty: easy
+    question: Which of the following enters to the super heater of a boiler?
+    options:
+      - Hot water
+      - Super heated steam
+      - Wet steam
+      - Cold water
+    correctIndex: 2
+    explanation: >-
+      Wet (or saturated) steam from the boiler drum enters the superheater coils to be heated at constant
+      pressure into dry superheated steam before reaching the turbine.
+    memoryTip: Boiler drum makes WET/saturated steam -> Superheater dries & superheats it!
+    improvementArea: Trace boiler steam/flue-gas flow through Economiser -> Evaporator -> Superheater -> Air preheater.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q30
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q31
+    number: 31
+    module: industrial-production
+    topic: Lathe Turning Operation
+    difficulty: easy
+    question: ______ is reduced in turning operation
+    options:
+      - Length
+      - Thickness
+      - Diameter and length
+      - Diameter
+    correctIndex: 3
+    explanation: >-
+      Plain cylindrical turning removes material radially from a rotating workpiece to reduce its outer
+      diameter (facing reduces length).
+    memoryTip: Turning = reduces DIAMETER; Facing = reduces LENGTH!
+    improvementArea: 'Review basic lathe operations: turning, facing, boring, knurling, chamfering, parting.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q31
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q32
+    number: 32
+    module: fluid-mechanics
+    topic: Hydroelectric Power Plant Siting
+    difficulty: easy
+    question: A hydro electric power station is commonly constructed at
+    options:
+      - Grass lands
+      - Desert areas
+      - Swamps
+      - Hilly areas
+    correctIndex: 3
+    explanation: >-
+      Hydroelectric stations require high elevation head (potential energy) and natural valley storage, found
+      in hilly/mountainous terrain.
+    memoryTip: Hydro power needs HEAD (elevation drop) -> Hilly areas.
+    improvementArea: Review hydro, thermal, and nuclear power plant siting criteria.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q32
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q33
+    number: 33
+    module: thermal-engineering
+    topic: Morse Test Application
+    difficulty: easy
+    question: Morse test is conducted to find out the indicated power of
+    options:
+      - multi cylinder engines
+      - two stroke engines
+      - marine engines
+      - low speed engine
+    correctIndex: 0
+    explanation: >-
+      The Morse cylinder-cutoff test is applicable only to multi-cylinder engines (cannot cut off a
+      single-cylinder engine without stopping it!).
+    memoryTip: You need ≥ 2 cylinders to cut one off while keeping the engine running -> Multi-cylinder engines.
+    improvementArea: Remember Morse test limitations (multi-cylinder only, constant RPM, assumes equal FP per cylinder).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q33
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q34
+    number: 34
+    module: fluid-mechanics
+    topic: Pascal’s Law of Fluid Pressure
+    difficulty: easy
+    question: '''Intensity of pressure at a point in a fluid at rest is same in all directions'' — this law is'
+    options:
+      - Hydrostatic law
+      - Pascal's law
+      - Archimedes law
+      - Hagen-Poiseuille law
+    correctIndex: 1
+    explanation: >-
+      Pascal’s law states that pressure at a point in a static fluid acts equally in all directions (and
+      applied pressure transmits undiminished, powering hydraulic brakes/jacks).
+    memoryTip: >-
+      Same in ALL directions at a point = Pascal’s law; Hydrostatic law says ∂p/∂z = -ρg (pressure varies with
+      depth).
+    improvementArea: Distinguish Pascal’s law from Hydrostatic law and Archimedes buoyancy principle.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q34
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q35
+    number: 35
+    module: fluid-mechanics
+    topic: Volume Conversion — Litres to cm³
+    difficulty: easy
+    question: One liter of water occupies a volume of
+    options:
+      - 100 cm³
+      - 100000 cm³
+      - 1000 cm³
+      - 500 cm³
+    correctIndex: 2
+    explanation: 1 litre = 1 dm³ = (10 cm)³ = 1,000 cm³ (= 10⁻³ m³).
+    memoryTip: 10 cm × 10 cm × 10 cm = 1,000 cm³ = 1 Litre (1,000 Litres = 1 m³).
+    improvementArea: Memorize SI/metric fluid volume & mass conversions (1 L = 1000 cm³, 1 m³ = 1000 L).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q35
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q36
+    number: 36
+    module: strength-of-materials
+    topic: Torsion — Solid vs Hollow Shaft Strength
+    difficulty: hard
+    question: >-
+      The ratio of strength of solid to hollow shaft, both having outside diameter D and hollow having inside
+      diameter D/2 in torsion is
+    options:
+      - 1/2
+      - 15/16
+      - 3/8
+      - 1/4
+    correctIndex: null
+    isDeleted: true
+    explanation: >-
+      Deleted ("X") in Official Final Key (fk 84_2015.pdf). Hollow shaft strength / Solid shaft strength = 1 -
+      (D_i/D_o)⁴ = 1 - (1/2)⁴ = 15/16, so Solid / Hollow = 16/15 (missing from options!).
+    memoryTip: >-
+      Formula: Hollow / Solid = 1 - k⁴ where k = d/D. Watch the numerator order (Solid/Hollow = 16/15;
+      Hollow/Solid = 15/16)!
+    improvementArea: Practice torsion strength & stiffness comparison ratios for hollow vs solid shafts.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q36
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: Marked 'X' (Deleted) in Official Final Key (fk 84_2015.pdf, Alpha Code A).
+  - id: q37
+    number: 37
+    module: strength-of-materials
+    topic: Bending Moment & Shear Force Relation
+    difficulty: medium
+    question: The bending moment is maximum on a section where the shearing force
+    options:
+      - changes sign
+      - is maximum
+      - is equal
+      - is minimum
+    correctIndex: null
+    isDeleted: true
+    explanation: >-
+      Deleted ("X") in Official Final Key (fk 84_2015.pdf). Since dM/dx = V, local max BM occurs where shear
+      force is zero or changes sign (Option A), though at fixed/cantilever supports max BM occurs where SF is
+      non-zero.
+    memoryTip: dM/dx = V -> BM reaches a local extremum where SF crosses zero (changes sign)!
+    improvementArea: 'Review SFD-BMD differential relations: dV/dx = -w and dM/dx = V.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q37
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: Marked 'X' (Deleted) in Official Final Key (fk 84_2015.pdf, Alpha Code A).
+  - id: q38
+    number: 38
+    module: fluid-mechanics
+    topic: Open Channel — Weir vs Notch
+    difficulty: easy
+    question: A structure used to dam up a stream or a river, over which the water flows is called
+    options:
+      - dam
+      - notch
+      - orifice
+      - weir
+    correctIndex: 3
+    explanation: >-
+      A weir is a large masonry/concrete barrier built across a stream or river over whose crest water flows
+      (a notch is a smaller metallic plate opening used in labs/channels).
+    memoryTip: River/stream large barrier = WEIR; small plate opening = NOTCH.
+    improvementArea: Review discharge formulas for rectangular & triangular (V-notch) weirs/notches.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q38
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q39
+    number: 39
+    module: thermal-engineering
+    topic: Carnot Cycle Maximum Efficiency
+    difficulty: easy
+    question: The most efficient air standard cycle is
+    options:
+      - Carnot cycle
+      - Otto cycle
+      - Diesel cycle
+      - Joule's cycle
+    correctIndex: 0
+    explanation: >-
+      By Carnot’s theorem, no cycle operating between two thermal reservoirs T_max and T_min can exceed the
+      reversible Carnot cycle efficiency (1 - T_min/T_max).
+    memoryTip: Maximum theoretical efficiency between given T_max and T_min = always Carnot!
+    improvementArea: >-
+      Revise Carnot theorem and why practical engines cannot run on the Carnot cycle (very low mean effective
+      pressure).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q39
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q40
+    number: 40
+    module: thermal-engineering
+    topic: Multi-Stage Compressor Intercooler
+    difficulty: easy
+    question: The function of an inter cooler in multi stage compressor is
+    options:
+      - to increase the quantity of air delivered
+      - to make the compression polytropic
+      - to protect compressor components from over heating
+      - to cool the air and to minimize the work of compression
+    correctIndex: 3
+    explanation: >-
+      Intercooling cools the compressed air back toward ambient temperature between stages, reducing the
+      volume entering the next stage and minimizing total compression work (approaching isothermal).
+    memoryTip: Intercooler cools air between stages -> reduces specific volume -> MINIMIZES work of compression!
+    improvementArea: Review multi-stage compressor optimal intermediate pressure P₂ = √(P₁·P₃).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q40
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q41
+    number: 41
+    module: thermal-engineering
+    topic: Brake Power Measurement — Dynamometer
+    difficulty: easy
+    question: The brake power of an internal combustion engine can be found out with the help of
+    options:
+      - planimeter
+      - brake dynamometer
+      - calorimeter
+      - none of the above
+    correctIndex: 1
+    explanation: >-
+      Brake Power (shaft power) is measured directly using absorption or transmission dynamometers (e.g., rope
+      brake, Prony brake, hydraulic, or eddy-current dynamometer).
+    memoryTip: Planimeter = indicator diagram area (for IP!); Brake dynamometer = Brake Power (BP)!
+    improvementArea: >-
+      Remember instrument pairings: Planimeter -> Indicated Power; Brake dynamometer -> Brake Power;
+      Bomb/Junker calorimeter -> Fuel CV.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q41
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q42
+    number: 42
+    module: fluid-mechanics
+    topic: Intermolecular Forces — Adhesion
+    difficulty: easy
+    question: >-
+      The property of the fluid by which molecules of different kinds of fluids are attracted to each other is
+      called
+    options:
+      - Adhesion
+      - Viscosity
+      - Cohesion
+      - Surface tension
+    correctIndex: null
+    isDeleted: true
+    explanation: >-
+      Deleted ("X") in Official Final Key (fk 84_2015.pdf). Technically attraction between unlike molecules is
+      Adhesion (Option A); Cohesion is attraction between like molecules.
+    memoryTip: Co-hesion = same/like molecules ("co-workers"); Ad-hesion = different molecules ("adhesive tape").
+    improvementArea: Review cohesion vs adhesion and capillary rise/depression (water in glass vs mercury in glass).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q42
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: Marked 'X' (Deleted) in Official Final Key (fk 84_2015.pdf, Alpha Code A).
+  - id: q43
+    number: 43
+    module: machine-elements-boilers
+    topic: Water Tube vs Fire Tube Boilers
+    difficulty: easy
+    question: In water tube boilers
+    options:
+      - forced circulation take place
+      - flame and gas flows through the tube which surrounded by water
+      - water passes through the tubes which are surrounded by the flame and gases
+      - none of the above
+    correctIndex: 2
+    explanation: >-
+      In a water-tube boiler (e.g., Babcock & Wilcox, Stirling), water circulates inside the tubes while hot
+      combustion gases flow outside around the tubes (opposite of fire-tube boilers like Cochran/Lancashire).
+    memoryTip: >-
+      Name tells what is INSIDE the tubes! Water-tube = WATER inside tubes; Fire-tube = FIRE/flue gas inside
+      tubes.
+    improvementArea: >-
+      Classify boilers: Fire-tube (Cochran, Lancashire, Locomotive) vs Water-tube (Babcock-Wilcox, LaMont,
+      Benson).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q43
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q44
+    number: 44
+    module: machine-elements-boilers
+    topic: Boiler Draught Purpose
+    difficulty: easy
+    question: The object of producing the draught in boiler
+    options:
+      - to provide the adequate supply of air for the combustion
+      - to exhaust the gases of combustion from the combustion chamber
+      - to discharge gases of combustion to the atmosphere
+      - all of the above
+    correctIndex: 3
+    explanation: >-
+      Boiler draught creates a pressure difference that draws fresh combustion air through the fuel bed, pulls
+      flue gases across heating surfaces, and discharges them up the chimney.
+    memoryTip: >-
+      Draught = airflow engine of a boiler: brings air IN, pulls hot gases THROUGH, pushes smoke OUT -> All of
+      the above.
+    improvementArea: Compare natural (chimney) draught vs mechanical draught (forced, induced, balanced).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q44
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q45
+    number: 45
+    module: machine-elements-boilers
+    topic: Mechanical Draught & Boiler Efficiency
+    difficulty: easy
+    question: The efficiency of a boiler plant ______ with mechanical draught
+    options:
+      - increases
+      - remains same
+      - decreases
+      - None of the above
+    correctIndex: 0
+    explanation: >-
+      Mechanical draught (fans) ensures controlled, complete combustion with lower excess air and recovers
+      more heat via economisers/air preheaters without needing tall, hot-gas chimneys—increasing boiler
+      efficiency.
+    memoryTip: Mechanical draught = better combustion + lower chimney heat waste -> Efficiency INCREASES.
+    improvementArea: Review balanced draught (forced fan + induced fan keeping furnace slightly sub-atmospheric).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q45
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q46
+    number: 46
+    module: fluid-mechanics
+    topic: Venturimeter Purpose
+    difficulty: easy
+    question: Venturimeter is used to
+    options:
+      - pressure difference of liquid flowing between two points in a pipeline
+      - measure of the pressure of flowing liquid
+      - measure the discharge of liquid flowing in a pipe
+      - measure the velocity of the liquid
+    correctIndex: 2
+    explanation: >-
+      A Venturimeter measures volumetric flow rate / discharge (Q) through a pipe using the Bernoulli pressure
+      drop between inlet and throat (Pitot tube measures point velocity; Manometer measures pressure
+      difference).
+    memoryTip: Venturi / Orifice / Rotameter = Discharge (Q). Pitot tube = Local Velocity (v).
+    improvementArea: 'Distinguish flow instruments: Venturimeter (Q) vs Pitot tube (v) vs Manometer (Δp).'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q46
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q47
+    number: 47
+    module: strength-of-materials
+    topic: Material Properties — Ductility
+    difficulty: easy
+    question: The property of a material which allows it to be drawn into smaller section is called
+    options:
+      - plasticity
+      - ductility
+      - elasticity
+      - durability
+    correctIndex: 1
+    explanation: >-
+      Ductility is the ability of a metal to undergo large plastic elongation under tensile load, allowing it
+      to be drawn into thin wires or smaller sections (Malleability is rolling/hammering into thin sheets
+      under compression).
+    memoryTip: Ductility = Drawn into wires (Tension). Malleability = Mallet/hammered into sheets (Compression).
+    improvementArea: Contrast ductility, malleability, brittleness, toughness, and creep.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q47
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q48
+    number: 48
+    module: fluid-mechanics
+    topic: Kinematic Viscosity Formula
+    difficulty: easy
+    question: Kinematic viscosity is the
+    options:
+      - ratio of absolute viscosity to the density of the liquid
+      - product of absolute viscosity and mass of liquid
+      - ratio of density of the liquid to absolute viscosity
+      - product of absolute viscosity and density of the liquid
+    correctIndex: 0
+    explanation: >-
+      Kinematic viscosity ν = μ / ρ (dynamic/absolute viscosity divided by fluid mass density), with SI unit
+      m²/s and CGS unit Stokes (10⁻⁴ m²/s).
+    memoryTip: ν = μ / ρ ("Mu over Rho") -> Dynamic viscosity divided by Density!
+    improvementArea: Practice Stokes-to-m²/s and Poise-to-Pa·s unit conversions.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q48
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q49
+    number: 49
+    module: thermal-engineering
+    topic: Zeroth Law — Temperature Measurement
+    difficulty: easy
+    question: Which thermodynamic law provide the basis of temperature measurement?
+    options:
+      - I Law of thermodynamics
+      - II law of thermodynamics
+      - Law of conservation of energy
+      - Zeroth law of thermodynamics
+    correctIndex: 3
+    explanation: >-
+      The Zeroth Law of Thermodynamics defines thermal equilibrium and provides the theoretical basis for
+      temperature measurement and thermometry.
+    memoryTip: 0th Law = Thermal equilibrium = Thermometer / Temperature!
+    improvementArea: Review the physical property introduced by each law (0th -> T, 1st -> U/Energy, 2nd -> S/Entropy).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q49
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q50
+    number: 50
+    module: fluid-mechanics
+    topic: One-Dimensional Flow
+    difficulty: medium
+    question: In one dimensional flow, the flow
+    options:
+      - takes place in one direction
+      - is steady and uniform
+      - takes place in straight line
+      - takes place in curve
+    correctIndex: null
+    isDeleted: true
+    explanation: >-
+      Deleted ("X") in Official Final Key (fk 84_2015.pdf). Strictly, 1D flow means fluid properties vary with
+      only ONE space coordinate (along the streamline), which isn’t restricted to steady/uniform or
+      straight-line.
+    memoryTip: >-
+      1D flow = properties are functions of 1 spatial coordinate (s) + time (t), e.g., average velocity along
+      a curved pipe.
+    improvementArea: Review 1D, 2D, and 3D flow definitions in Fluid Kinematics.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q50
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: Marked 'X' (Deleted) in Official Final Key (fk 84_2015.pdf, Alpha Code A).
+  - id: q51
+    number: 51
+    module: machine-elements-boilers
+    topic: Seamless Cylindrical Section
+    difficulty: easy
+    question: A cylindrical section having no joint is called
+    options:
+      - perfect section
+      - seamless section
+      - homogeneous section
+      - jointless section
+    correctIndex: 1
+    explanation: >-
+      A seamless pipe or cylinder is extruded/pierced from a solid billet without any longitudinal or
+      circumferential weld seam/joint.
+    memoryTip: No seam/weld = SEAMLESS section.
+    improvementArea: Compare seamless vs ERW (welded) boiler tubes and pressure vessels.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q51
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q52
+    number: 52
+    module: fluid-mechanics
+    topic: Effects of Cavitation
+    difficulty: easy
+    question: Cavitation in hydraulic machinery
+    options:
+      - causes sudden drop in power output and efficiency
+      - causes noise, vibrations of various parts
+      - reduce discharge of the turbine
+      - all of the above
+    correctIndex: 3
+    explanation: >-
+      Vapour bubble formation and violent implosion during cavitation cause pitting erosion, loud cracking
+      noise, severe vibration, drop in discharge, and loss of power/efficiency.
+    memoryTip: 'Cavitation ruins everything: noise + vibration + pitting + efficiency drop -> All of the above.'
+    improvementArea: >-
+      Revise anti-cavitation steps: lower suction lift, smooth impeller blades, cavitation-resistant stainless
+      steel.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q52
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q53
+    number: 53
+    module: strength-of-materials
+    topic: Resilience Under Shock Loading
+    difficulty: medium
+    question: The resilience of a material is considered when it is subjected to
+    options:
+      - shock loading
+      - fatigue
+      - creep
+      - none of the above
+    correctIndex: 0
+    explanation: >-
+      Resilience is the capacity of a material to absorb strain energy elastically and release it upon
+      unloading—critical for springs and parts subjected to impact/shock loads.
+    memoryTip: >-
+      Shock/impact within elastic limit = Resilience (Proof resilience = σ²/(2E) × Volume). Endurance limit =
+      Fatigue.
+    improvementArea: >-
+      Distinguish Resilience (elastic shock), Toughness (total fracture energy), Fatigue (cyclic), and Creep
+      (slow high-temp).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q53
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q54
+    number: 54
+    module: fluid-mechanics
+    topic: Darcy-Weisbach Friction Head Loss
+    difficulty: medium
+    question: According to Darcy's formula, loss of head due to friction in a pipe is (formula options reconstructed)
+    options:
+      - 3flv²/(2gd)
+      - flv²/(2gd)
+      - 4flv²/(2gd)
+      - flv²/(gd)
+    correctIndex: 2
+    explanation: >-
+      Using the traditional Indian textbook Fanning coefficient of friction f (where Darcy f_D = 4f),
+      Darcy-Weisbach pipe friction head loss is hf = 4·f·L·V² / (2·g·d).
+    memoryTip: 'Memorize: 4fLV²/(2gd) uses Fanning f; fLV²/(2gd) uses Darcy friction factor λ = 4f!'
+    improvementArea: Always check whether a textbook uses Fanning f or Moody/Darcy friction factor (4x factor!).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q54
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Option texts reconstructed in source archive from OCR-garbled pqp-84-15.pdf; Option C (4flv²/(2gd)
+        using Fanning friction coefficient f) matches fk 84_2015.pdf.
+  - id: q55
+    number: 55
+    module: strength-of-materials
+    topic: Dimensionless Quantities — Strain
+    difficulty: easy
+    question: Which of the following has no unit?
+    options:
+      - Kinematic viscosity
+      - Surface tension
+      - Bulk modulus
+      - Strain
+    correctIndex: 3
+    explanation: >-
+      Strain (ΔL/L) is a dimensionless ratio. Kinematic viscosity = m²/s, Surface tension = N/m, Bulk modulus
+      = N/m² (Pa).
+    memoryTip: Strain = length/length = NO UNIT!
+    improvementArea: Know SI units of all fluid and solid mechanics quantities.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q55
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q56
+    number: 56
+    module: strength-of-materials
+    topic: Isotropic Material (Typo Deletion)
+    difficulty: medium
+    question: Materials having same elastic properties in all directions is called
+    options:
+      - Isentropic material
+      - Uniform material
+      - Elastic material
+      - Practical material
+    correctIndex: null
+    isDeleted: true
+    explanation: >-
+      Deleted ("X") in Official Final Key (fk 84_2015.pdf) because "Isotropic" was misprinted as "Isentropic
+      material" in Option A.
+    memoryTip: >-
+      ISO-tropic = same elastic properties in all directions at a point. Homogeneous = same properties at all
+      points.
+    improvementArea: >-
+      Never confuse Isotropic (direction-independent) with Homogeneous (position-independent) or Isentropic
+      (constant entropy).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q56
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: Marked 'X' (Deleted) in Official Final Key (fk 84_2015.pdf, Alpha Code A).
+  - id: q57
+    number: 57
+    module: thermal-engineering
+    topic: Mean Effective Pressure Definition
+    difficulty: easy
+    question: The ratio of work done per cycle to the stroke volume of the compressor is known as
+    options:
+      - Compressor capacity
+      - Mean effective pressure
+      - Compressor efficiency
+      - Compression ratio
+    correctIndex: 1
+    explanation: Mean Effective Pressure (MEP) = Net work done per cycle / Swept (stroke) volume = W_net / V_s.
+    memoryTip: Work / Volume = (Force × Distance) / (Area × Distance) = Force / Area = PRESSURE (MEP)!
+    improvementArea: Use MEP formula in both IC engines and reciprocating compressors (IP = P_m·L·A·N·k / 60).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q57
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q58
+    number: 58
+    module: strength-of-materials
+    topic: Max BM Under Moving Point Load
+    difficulty: medium
+    question: The maximum bending moment due to moving load on a simply supported beam, occurs
+    options:
+      - at mid span
+      - anywhere on the beam
+      - at support
+      - under the load
+    correctIndex: 3
+    explanation: >-
+      For a single moving point load W on a simply supported beam, at any load position x, maximum BM along
+      the beam always occurs directly under the load (and absolute max occurs when the load reaches mid-span).
+    memoryTip: Moving point load -> local max BM at any instant is always UNDER THE LOAD!
+    improvementArea: Revise influence line diagrams (ILD) and rolling-load theorems.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q58
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q59
+    number: 59
+    module: thermal-engineering
+    topic: Ideal Gas Characteristic Equation
+    difficulty: easy
+    question: The characteristic equation of gas is
+    options:
+      - Rᵤ = mR
+      - h = U + pv
+      - pv = mRT
+      - p₁/T₁ = p₂/T₂
+    correctIndex: 2
+    explanation: >-
+      The ideal/characteristic gas equation is p·V = m·R·T (where R = R_u / M is the specific gas constant in
+      kJ/kg·K and T is absolute Kelvin temperature).
+    memoryTip: pv = mRT (ideal gas law); h = U + pv is Enthalpy!
+    improvementArea: Keep universal gas constant R_u = 8.314 kJ/kmol·K and specific R = R_u/M distinct.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q59
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q60
+    number: 60
+    module: fluid-mechanics
+    topic: Impulse Turbine Mechanical Efficiency
+    difficulty: medium
+    question: The mechanical efficiency of an impulse turbine is
+    options:
+      - ratio of actual work available at turbine to the energy imparted to the wheel
+      - ratio of actual power produced by the turbine to the energy actually supplied by the turbine
+      - ratio of work done on the wheel to the energy of the jet
+      - none of the above
+    correctIndex: 0
+    explanation: >-
+      Mechanical efficiency η_m = Shaft power (actual work available at turbine shaft) / Runner power (energy
+      imparted by water to the wheel). Note: Option C defines Hydraulic efficiency η_h, and B defines Overall
+      efficiency η_o = η_m × η_h.
+    memoryTip: Hydraulic = Wheel / Jet; Mechanical = Shaft / Wheel; Overall = Shaft / Jet!
+    improvementArea: Memorize all 3 turbine efficiencies (η_h, η_m, η_o) and their product relation η_o = η_h × η_m.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q60
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q61
+    number: 61
+    module: modern-tech-emissions
+    topic: CRDI Subsystem
+    difficulty: easy
+    question: C.R.D.I is related to
+    options:
+      - Ignition system
+      - Fuel system
+      - Lighting system
+      - Suspension system
+    correctIndex: 1
+    explanation: CRDI (Common Rail Direct Injection) is an electronic high-pressure diesel Fuel Injection system.
+    memoryTip: CRDI = Common Rail Direct Injection = Diesel FUEL system.
+    improvementArea: Review modern diesel and petrol fuel systems.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q61
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q62
+    number: 62
+    module: modern-tech-emissions
+    topic: EGR Target — Emissions
+    difficulty: easy
+    question: E.G.R is employed to reduce
+    options:
+      - Noise
+      - Harshness
+      - Emission
+      - Vibration
+    correctIndex: 2
+    explanation: >-
+      Exhaust Gas Recirculation (EGR) lowers peak cylinder combustion temperature to cut NOx exhaust
+      emissions.
+    memoryTip: EGR = cuts NOx EMISSIONS (NVH stands for Noise, Vibration, Harshness—not EGR!).
+    improvementArea: Connect emission devices to target pollutants (EGR/SCR -> NOx; DPF -> PM; DOC/TWC -> CO & HC).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q62
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q63
+    number: 63
+    module: engine-systems
+    topic: VVT-i Application
+    difficulty: easy
+    question: VVT-i is employed to operate
+    options:
+      - Valve train
+      - Clutch
+      - Steering
+      - Variable ventury carburettor
+    correctIndex: 0
+    explanation: >-
+      VVT-i (Variable Valve Timing with intelligence) dynamically adjusts camshaft phase to optimize valve
+      train timing across RPM ranges.
+    memoryTip: VVT-i = Variable VALVE Timing -> operates the VALVE TRAIN.
+    improvementArea: Review cam-phasing and variable valve lift technologies.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q63
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q64
+    number: 64
+    module: chassis-brakes
+    topic: Deleted Question — Forward Efficiency
+    difficulty: easy
+    question: Forward efficiency is related to
+    options:
+      - Braking
+      - Steering
+      - Lighting
+      - Engine performance
+    correctIndex: null
+    isDeleted: true
+    explanation: >-
+      Deleted ("X") in Official Final Key (fk 84_2015.pdf) due to ambiguous term "Forward efficiency"
+      (steering gear forward vs reverse efficiency).
+    memoryTip: >-
+      Note: Steering gearboxes have forward efficiency (steering wheel -> road wheels) and reverse efficiency
+      (road shocks -> steering wheel).
+    improvementArea: Review steering gearbox reversible vs irreversible efficiency concepts.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q64
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: Marked 'X' (Deleted) in Official Final Key (fk 84_2015.pdf, Alpha Code A).
+  - id: q65
+    number: 65
+    module: modern-tech-emissions
+    topic: HUD in Modern Vehicles
+    difficulty: easy
+    question: HUD is a term linked with ______ of the modern vehicle
+    options:
+      - Transmission
+      - Aerodynamics
+      - Handling
+      - Gauges
+    correctIndex: 3
+    explanation: >-
+      HUD (Head-Up Display) projects instrument gauges (speed, navigation, warnings) onto the windshield
+      within the driver’s forward line of sight.
+    memoryTip: HUD = Head-Up Display = dashboard GAUGES projected on windshield!
+    improvementArea: Revise modern driver-assistance & instrumentation acronyms (HUD, TPMS, ADAS, CAN).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q65
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q66
+    number: 66
+    module: transmission-electrical
+    topic: Anti-Dazzle Headlamp Devices
+    difficulty: easy
+    question: Anti dazzle devices are used in ______ system
+    options:
+      - Starting
+      - Indicator
+      - Charging
+      - Head Lamp
+    correctIndex: 3
+    explanation: >-
+      Anti-dazzle (glare-reduction) dipper switches, dual-filament reflectors, and adaptive beam cutoffs
+      prevent headlamps from blinding oncoming drivers.
+    memoryTip: Dazzle = glare from headlights -> Head Lamp system.
+    improvementArea: Review automotive lighting circuits, relays, and dipped vs high beam rules.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q66
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q67
+    number: 67
+    module: modern-tech-emissions
+    topic: FFV Meaning
+    difficulty: easy
+    question: FFV stands for
+    options:
+      - Flexi fuel vehicle
+      - Fuel free vehicle
+      - Fully forward vehicle
+      - Front final drive vehicle
+    correctIndex: 0
+    explanation: >-
+      FFV stands for Flexi-Fuel Vehicle (Flexible Fuel Vehicle), engineered to run on petrol blended with high
+      ethanol percentages (e.g., E20–E85).
+    memoryTip: FFV = Flexi-Fuel Vehicle (runs on flexible petrol/ethanol blends).
+    improvementArea: 'Review alternative fuel vehicles: FFV, CNG, LPG, FCEV (Hydrogen), HEV, BEV.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q67
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q68
+    number: 68
+    module: chassis-brakes
+    topic: Tyre Valve — Schrader Valve
+    difficulty: easy
+    question: Schrader valve appears on
+    options:
+      - Master cylinder
+      - Wheel cylinder
+      - Wheel assembly
+      - Fuel system
+    correctIndex: 2
+    explanation: >-
+      The spring-loaded Schrader air valve is mounted on the tyre tube or tubeless wheel rim (wheel assembly)
+      for inflation and pressure checking.
+    memoryTip: Schrader valve = the air-fill valve stem on every tyre/wheel assembly!
+    improvementArea: Distinguish wheel valves (Schrader) from brake valves (residual pressure, proportioning) and PCV/EGR.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q68
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q69
+    number: 69
+    module: chassis-brakes
+    topic: EBD — Electronic Brakeforce Distribution
+    difficulty: easy
+    question: EBD is a ______ device in modern vehicle
+    options:
+      - Brake assistance
+      - Stability programme
+      - Electronic ignition
+      - Emission control
+    correctIndex: 0
+    explanation: >-
+      EBD (Electronic Brakeforce Distribution) dynamically varies brake pressure between front/rear and
+      left/right wheels based on load transfer and grip, working alongside ABS.
+    memoryTip: EBD = Electronic BRAKEforce Distribution -> Brake assistance!
+    improvementArea: Compare ABS, EBD, BA (Brake Assist), TCS, and ESC/ESP.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q69
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q70
+    number: 70
+    module: transmission-electrical
+    topic: Viscous Coupling in AWD/4WD
+    difficulty: medium
+    question: Viscous coupling is employed instead of ______ in modern vehicles
+    options:
+      - Steering
+      - Differential
+      - Brake
+      - Universal joint
+    correctIndex: 1
+    explanation: >-
+      In AWD vehicles, a viscous coupling (silicone fluid shear plates) transfers torque automatically when
+      wheel speeds differ, replacing or locking a mechanical centre differential.
+    memoryTip: >-
+      Viscous coupling senses speed difference between axles and transfers torque -> replaces/locks a
+      DIFFERENTIAL!
+    improvementArea: 'Revise AWD couplings: mechanical centre diff, viscous coupling, Haldex clutch, Torsen LSD.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q70
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q71
+    number: 71
+    module: modern-tech-emissions
+    topic: Soot Exhaust Emission
+    difficulty: easy
+    question: Soot is a type of
+    options:
+      - Body panel
+      - Tyre
+      - Ignition
+      - Emission
+    correctIndex: 3
+    explanation: >-
+      Soot (unburnt carbon particulate matter, PM) is a major diesel exhaust emission trapped by Diesel
+      Particulate Filters (DPF).
+    memoryTip: Black diesel smoke = carbon soot = Emission!
+    improvementArea: Review BS-VI particulate matter (PM) and particulate number (PN) controls.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q71
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q72
+    number: 72
+    module: chassis-brakes
+    topic: Vehicle Body — Cowl
+    difficulty: easy
+    question: Cowl is a part of
+    options:
+      - Body panel
+      - Indicator
+      - Engine
+      - Transmission
+    correctIndex: 0
+    explanation: >-
+      The cowl (bulkhead/scuttle panel) is the body sheet-metal structure between the engine bay hood and the
+      windshield base supporting wipers and dashboard.
+    memoryTip: Cowl = body panel right below the windshield!
+    improvementArea: 'Review automotive body terminology: cowl, A/B/C pillars, sill/rocker panel, fender, quarter panel.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q72
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q73
+    number: 73
+    module: engine-systems
+    topic: Crankcase Ventilation — PCV Valve
+    difficulty: easy
+    question: Blow by gases can be relieved by
+    options:
+      - Pressure cap
+      - Econostat
+      - PCV valve
+      - Thermostat valve
+    correctIndex: 2
+    explanation: >-
+      Positive Crankcase Ventilation (PCV) routes unburnt hydrocarbon blow-by gases from the crankcase through
+      a one-way PCV valve into the intake manifold to be burned.
+    memoryTip: PCV = Positive CRANKCASE Ventilation -> relieves piston blow-by gases!
+    improvementArea: >-
+      Review emission systems: PCV (crankcase blow-by), EVAP canister (fuel tank vapours), EGR/TWC/DPF
+      (exhaust).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q73
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q74
+    number: 74
+    module: engine-systems
+    topic: Cooling Expansion Tank
+    difficulty: easy
+    question: Expansion tank is employed in ______ system
+    options:
+      - Fuel
+      - Lubrication
+      - Cooling
+      - Brake
+    correctIndex: 2
+    explanation: >-
+      A pressurized/overflow coolant expansion (degas/recovery) tank accommodates thermal volume expansion of
+      heated engine coolant and prevents air pockets.
+    memoryTip: Coolant expands when hot -> goes into the Cooling Expansion Tank!
+    improvementArea: Review pressure cap two-way valve operation (pressure relief + vacuum return).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q74
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q75
+    number: 75
+    module: engine-systems
+    topic: AC Mechanical Fuel Pump
+    difficulty: easy
+    question: A.C. Mechanical pump is employed in
+    options:
+      - Fuel system
+      - Automatic transmission system
+      - Air conditioning
+      - Power steering
+    correctIndex: 0
+    explanation: >-
+      The classic AC diaphragm mechanical fuel pump, driven by an eccentric cam on the engine camshaft, draws
+      petrol from the tank to the carburettor (no relation to air conditioning!).
+    memoryTip: >-
+      Trap alert! "AC" here stands for Albert Champion (AC Spark Plug Co.), NOT air conditioning -> Fuel
+      system!
+    improvementArea: Remember AC mechanical pump vs SU electric fuel pump in carburetted petrol engines.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q75
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q76
+    number: 76
+    module: transmission-electrical
+    topic: Clutch Pedal Pulsation Cause
+    difficulty: medium
+    question: Pulsation of clutch pedal is due to
+    options:
+      - Loose Rivets
+      - Misalignment of engine and transmission
+      - Worn out clutch facing
+      - Incorrect linkage adjustment
+    correctIndex: 1
+    explanation: >-
+      Engine-to-transmission bellhousing misalignment causes flywheel/clutch release fingers to wobble
+      relative to the release bearing, creating rhythmic pedal pulsation.
+    memoryTip: >-
+      Pedal PULSATION = wobble from MISALIGNMENT between engine and gearbox! (Worn facing -> slip; loose
+      rivets -> chatter/grab).
+    improvementArea: 'Memorize clutch fault diagnosis: Slip, Drag, Grab/Chatter, and Pedal Pulsation.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q76
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q77
+    number: 77
+    module: transmission-electrical
+    topic: Fluid Flywheel / Coupling
+    difficulty: easy
+    question: Car can stop in gear by using
+    options:
+      - Vacuum clutch
+      - Cone clutch
+      - Multi plate clutch
+      - Fluid flywheel
+    correctIndex: 3
+    explanation: >-
+      A fluid flywheel (fluid coupling) transmits torque hydrodynamically via oil vortex; at idle RPM
+      transmitted torque is negligible, allowing the vehicle to halt in gear without stalling.
+    memoryTip: Fluid flywheel = hydraulic coupling -> car stops smoothly in gear at idle without stalling!
+    improvementArea: >-
+      Compare Fluid Flywheel (impeller + turbine) vs Torque Converter (adds Stator for torque
+      multiplication!).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q77
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q78
+    number: 78
+    module: transmission-electrical
+    topic: Propeller Shaft Universal Joint
+    difficulty: easy
+    question: Torque transfer at an angle is provided on propeller shaft by using
+    options:
+      - Centre support bearing
+      - Slip joint
+      - Universal joint
+      - Differential
+    correctIndex: 2
+    explanation: >-
+      Universal joints allow the propeller shaft to transmit rotary torque smoothly as the rear axle moves up
+      and down, changing shaft inclination angle.
+    memoryTip: Angle change = Universal joint! Length change = Slip (sliding) joint!
+    improvementArea: Distinguish Universal Joint (angle) vs Slip Joint (length) vs Centre Bearing (2-piece shaft support).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q78
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q79
+    number: 79
+    module: chassis-brakes
+    topic: Scrub Radius Definition
+    difficulty: medium
+    question: Scrub radius is
+    options:
+      - Distance between king pin axis on the ground and wheel contact point on the ground
+      - Inner wheel radius
+      - Outer wheel radius
+      - Turning radius
+    correctIndex: 0
+    explanation: >-
+      Scrub radius (kingpin offset at ground) is the lateral distance on the road surface between the extended
+      steering axis (kingpin/SAI line) and the centre of the tyre contact patch.
+    memoryTip: Scrub radius = ground offset between Kingpin Axis line and Tyre Centreline!
+    improvementArea: Review positive, zero, and negative scrub radius effects on braking stability.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q79
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q80
+    number: 80
+    module: chassis-brakes
+    topic: Tyre Cornering Power
+    difficulty: medium
+    question: The ratio of side force to the slip angle is called
+    options:
+      - Thrust power
+      - Cornering power
+      - Cornering angle
+      - Steering angle
+    correctIndex: 1
+    explanation: >-
+      Cornering power (cornering stiffness) is the lateral cornering force developed per degree of tyre slip
+      angle (Cornering force / Slip angle).
+    memoryTip: Cornering force / Slip angle = Cornering Power (stiffness)!
+    improvementArea: Review slip angle, understeer vs oversteer, and camber thrust.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q80
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q81
+    number: 81
+    module: chassis-brakes
+    topic: Torsion Bar Application
+    difficulty: easy
+    question: Torsion bar is used for
+    options:
+      - Keeping wheel track
+      - Protecting the vehicle from crash
+      - Vibration damping
+      - Suspension system
+    correctIndex: 3
+    explanation: >-
+      A torsion bar is a spring-steel rod anchored to the frame at one end and the suspension control arm at
+      the other, twisting elastically to act as a suspension spring.
+    memoryTip: Torsion bar = twisting steel rod acting as a SUSPENSION spring (compact, adjustable ride height)!
+    improvementArea: 'Review suspension spring types: leaf, coil, torsion bar, air spring, hydropneumatic.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q81
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q82
+    number: 82
+    module: chassis-brakes
+    topic: Unbalanced Wheel Symptom
+    difficulty: easy
+    question: The unbalanced wheel gives rise the problem of
+    options:
+      - Wheel wobble
+      - Side pulling
+      - Side wear
+      - Skidding
+    correctIndex: 0
+    explanation: >-
+      Static or dynamic wheel unbalance creates centrifugal shaking forces that manifest as steering shimmy
+      and wheel wobble/tramp at speed.
+    memoryTip: Unbalanced wheel -> shakes/vibrates -> Wheel Wobble!
+    improvementArea: Distinguish static balance (wheel hop/tramp) vs dynamic balance (wheel wobble/shimmy).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q82
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q83
+    number: 83
+    module: chassis-brakes
+    topic: Anti-Lock Braking System (ABS)
+    difficulty: easy
+    question: Skidding of wheels avoided by
+    options:
+      - brake compensation
+      - using cross tyre tread
+      - using ABS
+      - dynamic braking system
+    correctIndex: 2
+    explanation: >-
+      ABS detects imminent wheel lock-up and modulates brake line pressure to avoid wheel skidding and
+      maintain directional steerability.
+    memoryTip: Prevent wheel lock & skidding = ABS!
+    improvementArea: Review ABS slip ratio target (10–20% longitudinal slip).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q83
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q84
+    number: 84
+    module: chassis-brakes
+    topic: Brake Caliper Application
+    difficulty: easy
+    question: Brake caliper is
+    options:
+      - used in disc brakes
+      - used for measuring brake pad thickness
+      - used for brake setting
+      - used for calibrating stopping distance
+    correctIndex: 0
+    explanation: >-
+      In a disc brake assembly, the hydraulic caliper straddles the brake rotor and houses pistons that clamp
+      the friction pads against the disc.
+    memoryTip: Drum brake = Wheel cylinder + Shoes. Disc brake = Caliper + Pads + Rotor!
+    improvementArea: Compare fixed vs floating/sliding disc brake calipers.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q84
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q85
+    number: 85
+    module: chassis-brakes
+    topic: Wheelbase Definition
+    difficulty: easy
+    question: The distance between the centre lines of the front and the rear axles is called
+    options:
+      - Axle distance
+      - Effective chasis length
+      - Wheel base
+      - Wheel track
+    correctIndex: 2
+    explanation: >-
+      Wheelbase is the longitudinal centre-to-centre distance between front and rear axles (Wheel track is
+      lateral distance between left and right wheels).
+    memoryTip: Front-to-Rear axle distance = Wheelbase. Left-to-Right wheel distance = Wheel Track.
+    improvementArea: Keep Wheelbase vs Wheel Track crystal clear.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q85
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q86
+    number: 86
+    module: chassis-brakes
+    topic: Ackermann Steering Mechanism
+    difficulty: easy
+    question: Ackermann steering mechanism is used for
+    options:
+      - reducing steering hardness
+      - keeping equal angle of turn of front wheels
+      - reducing steering shake
+      - getting correct steering angle
+    correctIndex: 3
+    explanation: >-
+      Ackermann steering linkage angles the inner front wheel more sharply than the outer wheel so all wheel
+      normals intersect at the instantaneous turning centre without scrub.
+    memoryTip: Inner turns sharper than outer -> correct steering geometry angle without tyre scrub!
+    improvementArea: Review Ackermann trapezoidal tie-rod layout behind the front axle.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q86
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q87
+    number: 87
+    module: chassis-brakes
+    topic: Positive Camber Definition
+    difficulty: easy
+    question: Top of the wheel slants vertically outward is called
+    options:
+      - Negative camber
+      - Positive castor
+      - Toe-out
+      - Positive camber
+    correctIndex: 3
+    explanation: >-
+      When viewed from the front, if the top of the tyre tilts outward away from the vehicle body, it is
+      Positive Camber; tilting inward at the top is Negative Camber.
+    memoryTip: Top OUTWARD = Positive Camber! Top INWARD = Negative Camber (used in performance cornering).
+    improvementArea: Revise effects of camber on steering effort and one-sided tyre shoulder wear.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q87
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q88
+    number: 88
+    module: transmission-electrical
+    topic: Overdrive Function
+    difficulty: easy
+    question: Over drive is used to
+    options:
+      - Increase driving comfort
+      - Step up the gear ratio
+      - Double the wheel r.p.m.
+      - Maintain wheel r.p.m. without engine support
+    correctIndex: 1
+    explanation: >-
+      An overdrive provides a gear ratio numerically less than 1:1 (output propeller shaft spins faster than
+      engine crankshaft), stepping up output speed to lower engine RPM and save fuel on highways.
+    memoryTip: >-
+      Overdrive steps UP output speed (propeller shaft RPM > engine RPM, e.g., 0.8:1 ratio) for highway
+      cruising!
+    improvementArea: Review overdrive planetary gearset and direct top gear (1:1).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q88
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q89
+    number: 89
+    module: engine-systems
+    topic: Improving Volumetric Efficiency
+    difficulty: easy
+    question: Volumetric efficiency of an engine is increased by
+    options:
+      - Using large inlet value
+      - Using more number of piston rings
+      - Increasing gap between head and piston
+      - Increasing the size of piston
+    correctIndex: 0
+    explanation: >-
+      Using larger inlet valves (note: original 2015 paper printed "value" for "valve") reduces intake
+      throttling pressure drop, allowing more fresh air/charge to fill the cylinder.
+    memoryTip: Bigger inlet valve = easier breathing = higher Volumetric Efficiency!
+    improvementArea: Review multi-valve (4-valve/cyl) designs and intake tuning for higher η_v.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q89
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q90
+    number: 90
+    module: transmission-electrical
+    topic: Battery Cold Cranking Rating
+    difficulty: medium
+    question: Cold rating is associated with
+    options:
+      - Engine cooling system
+      - Cooling capacity of oil
+      - Battery
+      - blower speed of A/c
+    correctIndex: 2
+    explanation: >-
+      Cold rating (Cold Cranking Amps, CCA) specifies the current a 12V lead-acid automotive battery can
+      deliver at -18°C (0°F) for 30 seconds while maintaining ≥ 7.2V.
+    memoryTip: Cold Cranking Amps (CCA) = BATTERY cold-start rating!
+    improvementArea: 'Memorize battery ratings: Ampere-Hour (Ah), Reserve Capacity (RC), and Cold Cranking Amps (CCA).'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q90
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q91
+    number: 91
+    module: transmission-electrical
+    topic: Spark Generation Timing in CB Ignition
+    difficulty: medium
+    question: Spark developed in spark plug when
+    options:
+      - C.B. Point closes
+      - C.B. Point opens
+      - Ignition switch on
+      - Spark plug is fouled
+    correctIndex: 1
+    explanation: >-
+      In a Kettering coil ignition system, primary current builds up while Contact Breaker (CB) points are
+      closed; when the cam OPENS the CB points, primary current abruptly collapses, inducing high voltage
+      (~20–30 kV) in the secondary coil to fire the spark plug.
+    memoryTip: CB points OPEN -> magnetic field COLLAPSES -> High-voltage SPARK fires!
+    improvementArea: Also remember the condenser across CB points prevents arcing and sharpens flux collapse.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q91
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q92
+    number: 92
+    module: transmission-electrical
+    topic: Ignition Coil Turns Ratio
+    difficulty: easy
+    question: Turn ratio is associated with
+    options:
+      - Spark plug
+      - Condenser
+      - Carburettor
+      - Ignition coil
+    correctIndex: 3
+    explanation: >-
+      An ignition coil is a pulse step-up autotransformer with a high secondary-to-primary turns ratio
+      (typically ~100:1, e.g., 200 primary vs 20,000 secondary turns).
+    memoryTip: Transformer Turns Ratio (N₂/N₁ ≈ 100:1) = Ignition Coil!
+    improvementArea: Review primary vs secondary windings and ballast resistor in ignition coils.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q92
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q93
+    number: 93
+    module: transmission-electrical
+    topic: Engine RPM Meter — Tachometer
+    difficulty: easy
+    question: R.P.M. of an engine can be measured with
+    options:
+      - Odometer
+      - Dwellmeter
+      - Tachometer
+      - Trip meter
+    correctIndex: 2
+    explanation: >-
+      A tachometer measures engine crankshaft rotational speed in RPM (Odometer tracks total distance; Trip
+      meter tracks journey distance; Dwellmeter measures CB point closed angle).
+    memoryTip: Tachometer = Engine RPM | Speedometer = Road km/h | Odometer = Total km | Dwellmeter = CB dwell angle.
+    improvementArea: Know every dashboard and garage diagnostic meter.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q93
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q94
+    number: 94
+    module: transmission-electrical
+    topic: Folo-Thru Starter Drive
+    difficulty: medium
+    question: Folo-Thru drive employed in
+    options:
+      - Starting system
+      - Suspension system
+      - Transmission system
+      - E.F.I. System
+    correctIndex: 0
+    explanation: >-
+      The Folo-Thru drive is an improved Bendix-type inertia starter motor pinion drive with a spring-loaded
+      lock pin that keeps the pinion engaged with the flywheel ring gear until full engine start RPM.
+    memoryTip: Bendix & Folo-Thru drives = STARTER MOTOR pinion engagement in Starting System!
+    improvementArea: Compare Standard Bendix, Folo-Thru Bendix, Overrunning Clutch, and Dyer starter drives.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q94
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q95
+    number: 95
+    module: transmission-electrical
+    topic: Sealed Beam Headlamp Unit
+    difficulty: easy
+    question: Sealed beam unit is a part of
+    options:
+      - Head lamp circuit
+      - Chasis frame
+      - Independent suspension system
+      - Over drive system
+    correctIndex: 0
+    explanation: >-
+      A sealed-beam unit integrates filament, parabolic reflector, and glass lens into a single hermetically
+      sealed headlamp assembly to prevent reflector tarnishing.
+    memoryTip: Sealed Beam = classic integrated HEAD LAMP unit.
+    improvementArea: Compare sealed-beam vs semi-sealed halogen H4 vs LED/HID projector headlamps.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q95
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q96
+    number: 96
+    module: mv-act-taxation
+    topic: MACT — Motor Accidents Claims Tribunal
+    difficulty: easy
+    question: M.A.C.T. is related to
+    options:
+      - Fitness test
+      - Accident claim
+      - Learners test
+      - Driving test
+    correctIndex: 1
+    explanation: >-
+      Under Chapter XII (Sections 165–176) of the Motor Vehicles Act, 1988, Motor Accidents Claims Tribunals
+      (MACT) adjudicate compensation claims for death, injury, or property damage from motor accidents.
+    memoryTip: M.A.C.T. = Motor Accidents CLAIMS Tribunal!
+    improvementArea: Review Chapter XII MACT jurisdiction, Section 166 fault claim, and Section 164 no-fault compensation.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q96
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q97
+    number: 97
+    module: driving-regulations
+    topic: Traffic Sign Category — Speed Limit
+    difficulty: easy
+    question: Speed limit is included in
+    options:
+      - Informatory sign
+      - Cautionary sign
+      - Road marking
+      - Mandatory sign
+    correctIndex: 3
+    explanation: >-
+      Speed limit signs (circular with red border) are Mandatory/Regulatory traffic signs—violating them is a
+      statutory offence.
+    memoryTip: >-
+      Traffic Sign Shapes: CIRCLE = Mandatory (Order, e.g., Speed Limit, No Entry) | TRIANGLE = Cautionary
+      (Warning) | RECTANGLE = Informatory!
+    improvementArea: Memorize the 3 traffic sign shapes and exceptions (STOP = Octagon, GIVE WAY = Inverted Triangle).
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q97
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q98
+    number: 98
+    module: driving-regulations
+    topic: Road Super Elevation
+    difficulty: easy
+    question: Super elevation is ______ of a horizontal curved portion of a road
+    options:
+      - Convexity
+      - Inward transverse inclination
+      - Positive grade
+      - Camber
+    correctIndex: 1
+    explanation: >-
+      Superelevation (banking) raises the outer edge of a curved road relative to the inner edge (inward
+      transverse inclination) so a component of weight helps counter centrifugal force.
+    memoryTip: >-
+      Banking/Superelevation tilts INWARD on curves (unlike Camber, which slopes outward from crown to drain
+      rain!).
+    improvementArea: Contrast Highway Superelevation (inward curve banking) vs Road Camber (drainage crown) vs Wheel Camber.
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q98
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q99
+    number: 99
+    module: mv-act-taxation
+    topic: Graduated Transport Fare
+    difficulty: medium
+    question: A fare that is proportionate to the distance travelled is known as
+    options:
+      - Zonord fare
+      - Flat fare
+      - Reduced fare
+      - Graduated fare
+    correctIndex: 3
+    explanation: >-
+      In passenger transport economics, a graduated (tapered/mileage-based) fare increases proportionately
+      with distance travelled, unlike a flat fare.
+    memoryTip: Graduated = increases by stages/distance (Flat fare = same fare regardless of distance).
+    improvementArea: 'Review transport fare systems: Flat fare, Zonal fare, Graduated/Stage fare.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q99
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q100
+    number: 100
+    module: mv-act-taxation
+    topic: Articulated Vehicle Definition (Sec 2(2))
+    difficulty: easy
+    question: The Motor vehicle to which semi-trailer is attached is called
+    options:
+      - Tractor
+      - Grader
+      - Articulated vehicle
+      - Mobile crane
+    correctIndex: 2
+    explanation: >-
+      Under Section 2(2) of the Motor Vehicles Act, 1988, an "articulated vehicle" means a motor vehicle to
+      which a semi-trailer is attached (via a fifth-wheel coupling).
+    memoryTip: Tractor + Semi-trailer = Articulated Vehicle (Sec 2(2))!
+    improvementArea: 'Review MV Act Sec 2 trailer definitions: Trailer vs Semi-trailer vs Articulated vehicle.'
+    source:
+      siteName: Kerala PSC Official Records (084/2015)
+      url: https://keralapsc.gov.in/sites/default/files/2018-09/fk%2084_2015.pdf
+      reference: QP 084/2015 (pqp-84-15.pdf) & Final Key (fk 84_2015.pdf, Alpha Code A) — Q100
+      verifiedAt: '2026-12-08'
+      status: verified

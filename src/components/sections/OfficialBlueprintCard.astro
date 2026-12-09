@@ -1,0 +1,45 @@
+---
+import { OFFICIAL_EXAM_SPEC } from '@/data/officialExamInfo';
+---
+
+<div class="rounded-2xl border border-white/15 bg-white/10 p-5 backdrop-blur-xs">
+  <div class="flex items-center justify-between border-b border-white/15 pb-3">
+    <span class="text-xs font-bold uppercase tracking-wider text-blue-200">
+      Official Exam Blueprint
+    </span>
+    <a
+      href={OFFICIAL_EXAM_SPEC.officialWebsite}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="text-xs font-medium text-emerald-300 hover:underline"
+    >
+      keralapsc.gov.in ↗
+    </a>
+  </div>
+  <dl class="mt-4 grid grid-cols-2 gap-3 text-xs">
+    <div class="rounded-xl bg-slate-950/25 p-3">
+      <dt class="text-blue-200">Total Questions</dt>
+      <dd class="mt-0.5 font-mono text-lg font-bold text-white">
+        {OFFICIAL_EXAM_SPEC.totalQuestions} MCQs
+      </dd>
+    </div>
+    <div class="rounded-xl bg-slate-950/25 p-3">
+      <dt class="text-blue-200">Official Duration</dt>
+      <dd class="mt-0.5 font-mono text-lg font-bold text-white">
+        {OFFICIAL_EXAM_SPEC.durationMinutes} Mins (1h 30m)
+      </dd>
+    </div>
+    <div class="rounded-xl bg-slate-950/25 p-3">
+      <dt class="text-blue-200">Marking Scheme</dt>
+      <dd class="mt-0.5 font-mono text-lg font-bold text-emerald-300">
+        +1 / -{OFFICIAL_EXAM_SPEC.negativeMarkFraction} (-0.33)
+      </dd>
+    </div>
+    <div class="rounded-xl bg-slate-950/25 p-3">
+      <dt class="text-blue-200">Exam Medium</dt>
+      <dd class="mt-0.5 font-mono text-lg font-bold text-white">
+        {OFFICIAL_EXAM_SPEC.medium}
+      </dd>
+    </div>
+  </dl>
+</div>

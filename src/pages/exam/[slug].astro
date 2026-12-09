@@ -1,0 +1,24 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ExamSimulator from '@/components/exam/ExamSimulator.vue';
+import { getAllMockPapers } from '@/data/index';
+import type { MockPaper } from '@/types/exam';
+
+export async function getStaticPaths() {
+  const papers = await getAllMockPapers();
+  return papers.map((paper) => ({
+    params: { slug: paper.slug },
+    props: { paper },
+  }));
+}
+
+interface Props {
+  paper: MockPaper;
+}
+
+const { paper } = Astro.props;
+---
+
+<BaseLayout title={`${paper.title} | Kerala PSC AMVI Mock`} minimalHeader={true}>
+  <ExamSimulator client:load paper={paper} />
+</BaseLayout>

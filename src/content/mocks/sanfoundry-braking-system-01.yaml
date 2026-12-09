@@ -1,0 +1,234 @@
+# Sanfoundry Unit VI Bank — Disc Calipers & Braking Retardation Numericals (10 Questions)
+# Q6 flagged needs-review with full dynamic weight-transfer calculation (2.80 vs 2.4 m/s^2)
+
+slug: sanfoundry-braking-system-01
+title: Sanfoundry — Braking System & Retardation Numericals (10 Qs)
+subtitle: AMVI Unit VI Braking & Dynamics · Leading-Shoe Torque, Weight-Transfer & Incline Braking Numericals · Sanfoundry Bank
+paperType: practice-bank
+categoryNo: Unit VI · Braking Numericals
+totalQuestions: 10
+totalMarks: 10
+durationSeconds: 540
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 10
+sourceCollectionNote: Compiled from Sanfoundry Automobile Engineering — Braking System (10 Qs), with step-by-step derivations. Q6 flags arithmetic discrepancy (exact 2.80 m/s² vs published 2.4 m/s²) and Q10 formats True/False cleanly into 4 options.
+officialLinks:
+  - label: Sanfoundry — Braking System MCQs
+    url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+    fileNote: 10 questions with numerical derivations
+lastVerified: '2026-12-08'
+order: 16
+questions:
+  - id: sfbk-q001
+    number: 1
+    module: chassis-brakes
+    topic: Caliper Piston Seal Self-Adjuster Role
+    difficulty: easy
+    question: In a disc brake, which component provides the pad-to-disc adjustment?
+    options:
+      - Bleed screw
+      - Piston
+      - Caliper
+      - Piston seal
+    correctIndex: 3
+    explanation: The elastomeric square-section PISTON SEAL flexes slightly outward during braking and elastically retracts the piston only by fixed running clearance (~0.1–0.2 mm) on release, automatically compensating for pad wear.
+    memoryTip: Square-cut PISTON SEAL elastic rollback = automatic disc-pad running clearance!
+    improvementArea: Remember why disc calipers never need manual star-wheel adjustment.
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sfbk-q002
+    number: 2
+    module: chassis-brakes
+    topic: Leading Brake Shoe Torque Numerical
+    difficulty: hard
+    question: What is the braking torque at the leading shoe if the resultant frictional force acts 250 mm from the drum centre, μ = 0.5, the free ends of the two shoes are pushed apart with 300 N acting 320 mm from the anchor, and the shoes are anchored 170 mm from the drum centre?
+    options:
+      - 276.6 Nm
+      - 256.6 Nm
+      - 266.6 Nm
+      - 246.6 Nm
+    correctIndex: 2
+    explanation: 'Using the self-energizing leading shoe moment balance: T_L = W·L·μ·R / (M − μ·R) = (300 × 320 × 0.5 × 250) / (170 − 0.5 × 250) = 12,000,000 / 45 = 266,667 N·mm ≈ 266.6 Nm (note trailing shoe has (M + μ·R) in denominator -> lower torque).'
+    memoryTip: 'Leading shoe gets self-energized: MINUS μR in denominator -> W·L·μ·R / (M − μR) = 266.6 Nm!'
+    improvementArea: Practice calculating both Leading (M − μR) and Trailing (M + μR) brake shoe torque ratios.
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sfbk-q003
+    number: 3
+    module: chassis-brakes
+    topic: Fundamental Physics of Friction Brakes
+    difficulty: easy
+    question: On what principle does the braking system in the car work?
+    options:
+      - Frictional force
+      - Gravitational force
+      - Magnetic force
+      - Electric force
+    correctIndex: 0
+    explanation: Service brakes convert vehicle kinetic energy (½mv²) into thermal heat via dry sliding FRICTIONAL FORCE between stationary pads/shoes and rotating discs/drums.
+    memoryTip: Service brakes convert ½mv² kinetic energy into heat via FRICTION!
+    improvementArea: Connect braking power limits directly to rotor heat-dissipation (fade prevention).
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sfbk-q004
+    number: 4
+    module: chassis-brakes
+    topic: Front-Wheel Disc Dominance Under Braking
+    difficulty: easy
+    question: Generally which brakes are on the front wheels?
+    options:
+      - Drum brake
+      - Disc brake
+      - Shoe brake
+      - Double shoe brake
+    correctIndex: 1
+    explanation: Forward inertial pitch transfers ~65–75% of dynamic vertical axle weight onto the FRONT wheels during hard stops; therefore ventilated DISC BRAKES (high thermal fade resistance) are fitted up front.
+    memoryTip: Dynamic braking transfers ~70% load forward -> high-heat front wheels get DISC brakes!
+    improvementArea: Compare vented disc heat rejection vs enclosed drum thermal fade.
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sfbk-q005
+    number: 5
+    module: chassis-brakes
+    topic: Rear-Axle-Only Braking Retardation Calculation
+    difficulty: hard
+    question: A car moves on a level road at 50 km/h; wheelbase 3 m, C.G. height 700 mm, C.G. 1.1 m from rear wheels, μ = 0.7. What is the retardation if brakes are applied to the rear wheels only?
+    options:
+      - 3.7 m/s²
+      - 2.7 m/s²
+      - 1.7 m/s²
+      - 4.7 m/s²
+    correctIndex: 0
+    explanation: 'With CG at distance (L − x) = 3 − 1.1 = 1.9 m ahead of the front? No, wait — distance from front axle is L − x = 1.9 m, and rear braking lifts load off the rear: a_r = μ·g·(L − x) / (L + μ·h) = 0.7 × 9.81 × 1.9 / (3 + 0.7 × 0.7) = 13.047 / 3.49 = 3.74 m/s² ≈ 3.7 m/s².'
+    memoryTip: 'Rear-only braking loses rear weight -> PLUS μh in denominator: a_r = μg(L − x) / (L + μh) ≈ 3.7 m/s²!'
+    improvementArea: Drill dynamic weight-transfer braking formulas (rear-only vs front-only vs 4-wheel) for numerical mastery.
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sfbk-q006
+    number: 6
+    module: chassis-brakes
+    topic: Front-Axle-Only Braking Retardation Calculation
+    difficulty: hard
+    question: A car moves on a level road at 50 km/h; wheelbase 4 m, C.G. height 800 mm, C.G. 1.2 m from rear wheels, μ = 0.8. What is the retardation if brakes are applied to the front wheels only?
+    options:
+      - 3.4 m/s²
+      - 2.4 m/s²
+      - 1.4 m/s²
+      - 4.4 m/s²
+    correctIndex: 1
+    explanation: 'Sanfoundry marks Option B (2.4 m/s²). Wait — check exact equation: CG distance from rear axle is x = 1.2 m and h = 0.8 m, so front-braking weight transfer gives a_f = μ·g·x / (L − μ·h) = (0.8 × 9.81 × 1.2) / (4 − 0.8 × 0.8) = 9.418 / 3.36 = 2.80 m/s² (static 0.8×9.81×1.2/4 ≈ 2.35 ≈ 2.4 m/s² without weight transfer!).'
+    memoryTip: 'Formula check: Front-only a_f = μgx / (L − μh) = 2.80 m/s² (exact!), while static approx μgx/L = 2.35 ≈ 2.4 m/s² (Sanfoundry key B).'
+    improvementArea: Always plug full denominator (L − μh) on front-only braking and cross-check for arithmetic slips in bank keys.
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N6
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: Sanfoundry publishes Option B (2.4 m/s²), which matches static μgx/L = 2.35 m/s² ignoring weight transfer. With exact dynamic weight transfer a_f = μgx / (L − μh) = (0.8×9.81×1.2)/(4 − 0.64) = 2.80 m/s² (not listed among options). Preserved Option B with full derivation.
+  - id: sfbk-q007
+    number: 7
+    module: chassis-brakes
+    topic: Four-Wheel Level-Road Maximum Retardation
+    difficulty: medium
+    question: For the same car (wheelbase 4 m, C.G. height 800 mm, μ = 0.8), what is the retardation if brakes are applied to all four wheels on a level road?
+    options:
+      - 7.8 m/s²
+      - 6.8 m/s²
+      - 5.8 m/s²
+      - 4.8 m/s²
+    correctIndex: 0
+    explanation: When all four wheels simultaneously lock/brake up to traction limit μ, total normal reaction N_front + N_rear = mg regardless of weight shift, so maximum level retardation a = μ·g = 0.8 × 9.81 = 7.848 m/s² ≈ 7.8 m/s².
+    memoryTip: 'All-4-wheel level max braking: weight shifts balance out -> simply a = μ·g = 0.8 × 9.81 ≈ 7.8 m/s²!'
+    improvementArea: Use a = μg to compute ideal braking efficiency η = a / (μg).
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sfbk-q008
+    number: 8
+    module: chassis-brakes
+    topic: Uphill Slope Four-Wheel Braking Retardation
+    difficulty: hard
+    question: A car moves UP a 12° incline at 36 km/h; wheelbase 1.4 m, C.G. 0.9 m above road, μ = 0.7. Retardation with brakes on all four wheels?
+    options:
+      - 8.75 m/s²
+      - 8.81 m/s²
+      - 7.71 m/s²
+      - 6.81 m/s²
+    correctIndex: 0
+    explanation: 'Going UPHILL, gravity assists braking (+g·sin α): a = g·(μ·cos α + sin α) = 9.81 × (0.7 × cos 12° + sin 12°) = 9.81 × (0.6847 + 0.2079) = 8.756 m/s² ≈ 8.75 m/s².'
+    memoryTip: 'Braking UPHILL: Gravity HELPS stop you -> PLUS sin α: a = g(μ cos α + sin α) = 8.75 m/s²!'
+    improvementArea: Practice cos/sin gradient values (10°, 12°, 14°, 15°) for incline braking questions.
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sfbk-q009
+    number: 9
+    module: chassis-brakes
+    topic: Downhill Slope Four-Wheel Braking Retardation
+    difficulty: hard
+    question: A car moves DOWN a 14° incline at 36 km/h; wheelbase 1.4 m, C.G. 0.9 m above road, μ = 0.75. Retardation with brakes on all four wheels?
+    options:
+      - 4.76 m/s²
+      - 5.76 m/s²
+      - 6.76 m/s²
+      - 7.76 m/s²
+    correctIndex: 0
+    explanation: 'Going DOWNHILL, gravity pulls forward opposing brakes (−g·sin α): a = g·(μ·cos α − sin α) = 9.81 × (0.75 × cos 14° − sin 14°) = 9.81 × (0.7277 − 0.2419) = 4.766 m/s² ≈ 4.76 m/s².'
+    memoryTip: 'Braking DOWNHILL: Gravity FIGHTS brakes -> MINUS sin α: a = g(μ cos α − sin α) = 4.76 m/s²!'
+    improvementArea: Always expect downhill deceleration to be much smaller (longer stopping distance!) than uphill.
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sfbk-q010
+    number: 10
+    module: chassis-brakes
+    topic: Proportioning Valve vs Metering Valve Function
+    difficulty: medium
+    question: The metering valve is used to proportion the braking effect between the front and the rear axle.
+    options:
+      - True — front/rear balancing is done by the metering valve
+      - False — a proportioning valve balances front/rear pressure
+      - True — metering valve limits rear lockup at high pressure
+      - None of the above
+    correctIndex: 1
+    explanation: 'False: the PROPORTIONING VALVE restricts hydraulic pressure to the rear drums at high deceleration to prevent premature rear-wheel lockup, whereas the METERING VALVE momentarily delays front disc engagement at light pedal pressure (~0.5–1 bar) until rear drum shoe return springs expand first.'
+    memoryTip: METERING = slight hold-off delay on front discs; PROPORTIONING = balances high-pressure front/rear split -> FALSE!
+    improvementArea: 'Distinguish all 3 hydraulic brake combination-valve functions: Metering, Proportioning, and Pressure-Differential warning switch.'
+    source:
+      siteName: Sanfoundry — Braking System
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-braking-system/
+      reference: Sanfoundry — "Braking System" · Question N10
+      verifiedAt: '2026-12-08'
+      status: verified

@@ -1,0 +1,128 @@
+# Testbook Unit VI Quiz — Suspension System & Tyre Wear (5 Deduplicated Questions)
+# Cross-verified against chassis textbooks
+
+slug: testbook-suspension-quiz-01
+title: Testbook — Suspension System Quiz (5 Deduped Qs)
+subtitle: AMVI Unit VI Focus · FWD Transaxle, Leaf Springs, Master Leaf & Tyre Wear · Deduplicated vs Examveda Bank
+paperType: practice-bank
+categoryNo: Unit VI · Testbook Suspension
+totalQuestions: 5
+totalMarks: 5
+durationSeconds: 300
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 5
+sourceCollectionNote: Compiled from Testbook Suspension System Quiz (deduplicated against Examveda and off-topic chemistry questions removed).
+officialLinks:
+  - label: Testbook — Suspension System Quiz
+    url: https://testbook.com/objective-questions/mcq-on-suspension-system--5eea6a0839140f30f369d84d
+    fileNote: 5 unique automotive MCQs
+lastVerified: '2026-12-08'
+order: 12
+questions:
+  - id: tbss-q001
+    number: 1
+    module: transmission-electrical
+    topic: Front-Wheel-Drive Transaxle Gearbox Count
+    difficulty: easy
+    question: How many gear boxes are used in a front wheel drive?
+    options:
+      - One
+      - No gear box
+      - Two
+      - Depends upon the engine design
+    correctIndex: 0
+    explanation: A Front-Wheel-Drive (FWD) car uses ONE integrated transaxle housing combining the multi-speed transmission gearbox, final-drive ring/pinion, and front differential together.
+    memoryTip: FWD = ONE compact TRANSAXLE combining gearbox + differential!
+    improvementArea: Contrast longitudinal RWD (separate gearbox + propeller shaft + rear diff) vs transverse FWD (1 transaxle).
+    source:
+      siteName: Testbook — Suspension System
+      url: https://testbook.com/objective-questions/mcq-on-suspension-system--5eea6a0839140f30f369d84d
+      reference: Testbook — "Suspension System MCQ Quiz" · Question S1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tbss-q002
+    number: 2
+    module: chassis-brakes
+    topic: Heavy Vehicle Rear Suspension Springs
+    difficulty: easy
+    question: In heavy vehicles, the suspension springs provided on rear wheels are
+    options:
+      - Leaf spring
+      - Torsion bar
+      - Coil springs
+      - Shock absorber
+    correctIndex: 0
+    explanation: Multi-leaf semi-elliptic LEAF SPRINGS handle extreme heavy truck/bus rear axle loads robustly while also locating the rear axle longitudinally and reacting driving/braking torque.
+    memoryTip: Heavy rear axle trucks/buses = multi-leaf SEMI-ELLIPTIC LEAF SPRINGS!
+    improvementArea: Note how progressive helper leaves engage only under heavy cargo load.
+    source:
+      siteName: Testbook — Suspension System
+      url: https://testbook.com/objective-questions/mcq-on-suspension-system--5eea6a0839140f30f369d84d
+      reference: Testbook — "Suspension System MCQ Quiz" · Question S2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tbss-q003
+    number: 3
+    module: chassis-brakes
+    topic: Complete Roles of Vehicle Suspension
+    difficulty: easy
+    question: Which of the following are the functions of the suspension system?
+    options:
+      - Prevents road shocks
+      - Transfers the driving torque to wheels
+      - Maintains the body level
+      - All of the above
+    correctIndex: 3
+    explanation: Beyond cushioning road bumps and maintaining static ride height/level, suspension springs/control links react propulsion thrust and braking torque cleanly into the vehicle frame without wheel hop.
+    memoryTip: Suspension = cushions shocks + maintains ride level + reacts drive/brake torque -> All!
+    improvementArea: Revise Hotchkiss drive vs Torque-tube drive load paths through rear springs and links.
+    source:
+      siteName: Testbook — Suspension System
+      url: https://testbook.com/objective-questions/mcq-on-suspension-system--5eea6a0839140f30f369d84d
+      reference: Testbook — "Suspension System MCQ Quiz" · Question S3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tbss-q004
+    number: 4
+    module: chassis-brakes
+    topic: Leaf Spring Master Leaf Identification
+    difficulty: easy
+    question: In leaf springs, the longest leaf is known as
+    options:
+      - Upper leaf
+      - Lower leaf
+      - Master leaf
+      - None of these
+    correctIndex: 2
+    explanation: The top full-length leaf whose ends are rolled into circular mounting eyes for chassis hanger pins and shackles is called the MASTER LEAF (main leaf), supported underneath by shorter graduated leaves via a centre bolt and rebound clips.
+    memoryTip: Longest eye-to-eye top leaf carrying all shackles = MASTER LEAF!
+    improvementArea: Remember rebound clips transfer rebound tension cleanly between master and shorter graduated leaves.
+    source:
+      siteName: Testbook — Suspension System
+      url: https://testbook.com/objective-questions/mcq-on-suspension-system--5eea6a0839140f30f369d84d
+      reference: Testbook — "Suspension System MCQ Quiz" · Question S4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: tbss-q005
+    number: 5
+    module: chassis-brakes
+    topic: Under-Inflated Tyre Shoulder Wear Pattern
+    difficulty: easy
+    question: An under-inflated tyre wears out more
+    options:
+      - Near centre
+      - Near edge
+      - In cross section
+      - In lateral direction
+    correctIndex: 1
+    explanation: Under-inflation collapses the centre tread inward and overloads the outer tyre shoulders, wearing tread rubber rapidly NEAR THE EDGES while generating excessive sidewall heat.
+    memoryTip: Low PSI = flat sagging centre -> rapid wear NEAR EDGES (shoulders)!
+    improvementArea: 'Pair tyre wear diagnostics cleanly: Edges = Under-inflated; Centre = Over-inflated; Cupped = Bad shock absorbers.'
+    source:
+      siteName: Testbook — Suspension System
+      url: https://testbook.com/objective-questions/mcq-on-suspension-system--5eea6a0839140f30f369d84d
+      reference: Testbook — "Suspension System MCQ Quiz" · Question S5
+      verifiedAt: '2026-12-08'
+      status: verified

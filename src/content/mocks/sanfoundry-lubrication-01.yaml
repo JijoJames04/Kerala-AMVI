@@ -1,0 +1,233 @@
+# Sanfoundry Unit V Bank — Automotive Lubrication Systems (10 Questions)
+# Q10 converted cleanly from True/False to 4-option format preserving exact False answer key
+
+slug: sanfoundry-lubrication-01
+title: Sanfoundry — Engine Lubrication Systems (10 Qs)
+subtitle: AMVI Unit V Focus · Wet/Dry/Mist Sumps, PCV Blow-By, Viscosity Index & SAE Multigrade Oils · Sanfoundry Bank
+paperType: practice-bank
+categoryNo: Unit V · Lubrication Bank
+totalQuestions: 10
+totalMarks: 10
+durationSeconds: 540
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 10
+sourceCollectionNote: 'Compiled and technically verified from Sanfoundry Automobile Engineering — Lubrication Systems (10 Qs). Note: Q10 True/False statement formatted to standard 4-choice A–D OMR options preserving exact False key.'
+officialLinks:
+  - label: Sanfoundry — Lubrication Systems MCQs
+    url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+    fileNote: 10 verified questions
+lastVerified: '2026-12-08'
+order: 11
+questions:
+  - id: sflb-q001
+    number: 1
+    module: engine-systems
+    topic: Two-Stroke Mist Lubrication System
+    difficulty: easy
+    question: Which type of lubrication system is used in two-stroke engine?
+    options:
+      - Mist lubrication system
+      - Wet sump lubrication system
+      - Dry sump lubrication system
+      - Splash lubrication system
+    correctIndex: 0
+    explanation: Because a crankcase-scavenged 2-stroke engine uses the crankcase to pre-compress fresh air-fuel mixture, it cannot store liquid oil in a wet sump — lubricating oil is mixed (~2–4%) with petrol ("petroil/mist lubrication").
+    memoryTip: 2-stroke compresses fuel-air in crankcase -> oil rides along as fuel-oil MIST!
+    improvementArea: Compare Wet sump (standard cars), Dry sump (racing/off-road), Splash (tiny engines), and Mist (2-stroke).
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q002
+    number: 2
+    module: engine-systems
+    topic: Modern Automotive Pressure Lubrication
+    difficulty: easy
+    question: In most automobiles, which lubrication system is commonly used?
+    options:
+      - Splash system
+      - Pressure system
+      - Petrol system
+      - Gravity system
+    correctIndex: 1
+    explanation: 'Modern 4-stroke vehicles use a wet-sump FULL-PRESSURE lubrication system: a gear/rotor pump draws oil through a strainer/filter and forces pressurized oil through drilled galleries directly to main, big-end, and camshaft bearings.'
+    memoryTip: Car 4-stroke wet sump + gear/trochoid pump -> Full PRESSURE lubrication!
+    improvementArea: 'Trace oil flow path: Sump -> Strainer -> Pump -> Relief Valve -> Filter -> Main Gallery -> Bearings.'
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q003
+    number: 3
+    module: engine-systems
+    topic: Oil System Pressure Control Valve
+    difficulty: easy
+    question: The pressure inside the lubrication system is controlled by ______
+    options:
+      - Oil pump
+      - Oil filter
+      - Relief valve
+      - Supply voltage
+    correctIndex: 2
+    explanation: A spring-loaded pressure RELIEF VALVE caps maximum oil gallery pressure (~3–5 bar) when oil is cold or engine RPM is high by returning surplus oil directly to the crankcase sump.
+    memoryTip: Oil pump creates flow; RELIEF VALVE caps maximum oil pressure!
+    improvementArea: Never confuse Pressure Relief Valve (at pump/gallery) with Filter Bypass Valve (when element clogs).
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q004
+    number: 4
+    module: engine-systems
+    topic: PCV & Crankcase Ventilation Purpose
+    difficulty: easy
+    question: What is the need for crankcase ventilation?
+    options:
+      - To cool cylinder
+      - To cool crankcase
+      - To cool piston
+      - To remove blow-by
+    correctIndex: 3
+    explanation: Positive Crankcase Ventilation (PCV) draws out acidic combustion blow-by gases, unburned fuel, and water condensation leaking past piston rings so they cannot form corrosive sludge or over-pressurize seals.
+    memoryTip: Blow-by gases carry moisture + H₂SO₄ acids -> PCV vents them cleanly!
+    improvementArea: Revise closed PCV systems routing blow-by vapors back into the intake manifold under vacuum.
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q005
+    number: 5
+    module: engine-systems
+    topic: Role of Oil Detergent Additives
+    difficulty: easy
+    question: Why are the detergents used as oil additives?
+    options:
+      - To increase fire point
+      - To prevent foaming
+      - To prevent sludge formation
+      - To reduce viscosity
+    correctIndex: 2
+    explanation: Detergent/dispersant additives neutralize acidic combustion byproducts and keep soot/carbon particles suspended microscopically in oil rather than settling as piston-ring varnish and crankcase SLUDGE.
+    memoryTip: Detergents clean metal surfaces & suspend soot -> stop SLUDGE buildup!
+    improvementArea: 'Know key oil additives: Detergents/dispersants (sludge), VI improvers (multigrade), Anti-foam, ZDDP (anti-wear).'
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q006
+    number: 6
+    module: engine-systems
+    topic: Most Critical Property of Lubricant
+    difficulty: easy
+    question: Which of the following is the most important property of the lubricant?
+    options:
+      - Density
+      - Thermal conductivity
+      - Viscosity
+      - Melting point
+    correctIndex: 2
+    explanation: VISCOSITY (internal resistance to shear flow) determines hydrodynamic oil-film thickness and load-bearing wedge separation between journal bearings, piston rings, and cylinder walls.
+    memoryTip: 'If viscosity fails, hydrodynamic oil film collapses -> VISCOSITY is #1 oil property!'
+    improvementArea: Contrast dynamic viscosity (Pa·s / Poise), kinematic viscosity (m²/s / Stokes), and Viscosity Index.
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q007
+    number: 7
+    module: engine-systems
+    topic: Viscosity Index vs Temperature Sensitivity
+    difficulty: medium
+    question: Which of the following viscosity indices shows the larger changes in viscosity with temperature?
+    options:
+      - '50'
+      - '100'
+      - '45'
+      - '10'
+    correctIndex: 3
+    explanation: Viscosity Index (VI) measures resistance to thinning with heat (higher VI = more stable oil across temperatures). Thus the LOWEST VI (10) suffers the largest undesirable drop in viscosity as temperature rises.
+    memoryTip: HIGH VI = steady viscosity across hot/cold; LOWEST VI (10) = wildly unstable with temperature!
+    improvementArea: 'Avoid reversing VI scales: higher VI means LESS temperature sensitivity, NOT more.'
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q008
+    number: 8
+    module: engine-systems
+    topic: Identifying Multi-Grade Engine Oil
+    difficulty: easy
+    question: Which of the following oils is multi-grade oil?
+    options:
+      - SAE 10W 30
+      - SAE 25W
+      - SAE 10
+      - SAE 20W
+    correctIndex: 0
+    explanation: Multi-grade oils carry dual ratings — e.g. SAE 10W-30 flows like an SAE 10W winter grade during freezing starts while protecting like an SAE 30 oil at 100 °C operating temperature.
+    memoryTip: Two numbers joined (XXW-YY) = MULTI-GRADE; single number = MONO-GRADE!
+    improvementArea: Understand polymer coil expansion physics in VI-improved multigrade oils.
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q009
+    number: 9
+    module: engine-systems
+    topic: Comparing SAE Viscosity Grades
+    difficulty: easy
+    question: Which of the following oils has the highest viscosity?
+    options:
+      - SAE 20
+      - SAE 10
+      - SAE 50
+      - SAE 45
+    correctIndex: 2
+    explanation: Higher SAE grade numbers signify thicker, higher-viscosity oil at 100 °C — SAE 50 is the thickest grade listed (and transmission/differential gear oils reach SAE 75W-90 / SAE 140!).
+    memoryTip: Bigger SAE number = THICKER oil -> SAE 50 is thickest here!
+    improvementArea: Note engine oil SAE 50 vs gear oil SAE 90 differ in test scale (different viscometer temp/classification).
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: sflb-q010
+    number: 10
+    module: engine-systems
+    topic: Mineral/Synthetic vs Vegetable Automotive Oils
+    difficulty: easy
+    question: The vegetable oils are used as lubricants in the automobiles.
+    options:
+      - True — mineral oils are unsuitable for engines
+      - False — mineral and synthetic petroleum oils are used
+      - True — vegetable oils are mandatory in BS-VI engines
+      - None of the above
+    correctIndex: 1
+    explanation: 'False: modern automobile engines use refined petroleum MINERAL oils and chemically engineered SYNTHETIC oils (PAO/esters) fortified with additive packages — raw vegetable oils oxidize and gum rapidly under sustained engine heat (though castor oil was used briefly in early racing).'
+    memoryTip: Automobiles run MINERAL / SYNTHETIC petroleum oils (vegetable oils oxidize/gum fast) -> FALSE!
+    improvementArea: Revise why synthetic base stocks excel in turbocharger and extended-drain applications.
+    source:
+      siteName: Sanfoundry — Lubrication Systems
+      url: https://www.sanfoundry.com/automobile-engineering-questions-answers-lubricationg-systems/
+      reference: Sanfoundry — "Lubrication Systems" · Question L10
+      verifiedAt: '2026-12-08'
+      status: verified

@@ -1,0 +1,233 @@
+# ExamObjective MVI/AMVI Practice Set — Chassis Distortion, Aneroid, Clutch & Epicyclic Gears (10 Qs)
+# Specifically written for MVI / AMVI and State PSC JE exams
+
+slug: examobjective-mvi-mcqs-01
+title: ExamObjective — MVI / AMVI Targeted Technical Bank (10 Qs)
+subtitle: High-Value MVI Exam Topics · Frame Lozenging, Turbo Aneroid, Dynamometers, Clutch Limits & Epicyclic Gear Outputs
+paperType: practice-bank
+categoryNo: Site Bank · ExamObjective MVI
+totalQuestions: 10
+totalMarks: 10
+durationSeconds: 540
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 10
+sourceCollectionNote: Compiled from ExamObjective MVI/State PSC JE automobile engineering question set (10 Qs), cross-verified with design textbooks.
+officialLinks:
+  - label: ExamObjective — Automobile Engineering MVI MCQs
+    url: https://examobjective.com/automobile-engineering-mcq-ae1/
+    fileNote: 10 MVI-focused MCQs
+lastVerified: '2026-12-08'
+order: 14
+questions:
+  - id: eo01-q001
+    number: 1
+    module: chassis-brakes
+    topic: Causes of Chassis Side-Member Lateral Bending
+    difficulty: medium
+    question: Lateral bending of the frame side members may be caused on account of
+    options:
+      - Weight of passengers
+      - Side wind
+      - Engine torque
+      - Braking torque
+    correctIndex: 1
+    explanation: Steady crosswinds (side winds), centrifugal cornering forces, and sloped road camber apply sideways lateral loads that bend longitudinal frame channels horizontally, whereas payload weight bends vertically and engine/brake torques twist the ladder frame torsionally.
+    memoryTip: Passenger cargo = Vertical bend; Engine/Brakes = Torsion twist; SIDE WIND/Cornering = LATERAL bend!
+    improvementArea: 'Map all 4 vehicle frame load cases: vertical bending, torsional twisting, lateral bending, and lozenging/parallelogram distortion.'
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q002
+    number: 2
+    module: modern-tech-emissions
+    topic: Turbocharged Diesel Aneroid Boost Compensator
+    difficulty: medium
+    question: Aneroid is a
+    options:
+      - Cold starting device
+      - Emission control device
+      - Decompression device
+      - Device for timing injection
+    correctIndex: 1
+    explanation: An ANEROID (boost-pressure compensator / smoke limiter) senses intake boost on a mechanical turbocharged diesel injection pump and caps maximum fuel rack travel at low boost so unburned diesel does not belch black soot — acting directly as an EMISSION CONTROL device.
+    memoryTip: Aneroid diaphragm senses turbo boost pressure -> prevents fuel over-flooding & black smoke = EMISSION control!
+    improvementArea: Review mechanical VE/inline fuel-pump governors and smoke-limiting aneroid diaphragms.
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q003
+    number: 3
+    module: engine-systems
+    topic: Most Accurate Engine Dynamometer Type
+    difficulty: medium
+    question: The most accurate dynamometer is the
+    options:
+      - Prony brake type
+      - Hydraulic type
+      - Swinging field type
+      - Eddy current type
+    correctIndex: 2
+    explanation: A swinging-field cradle DC electric dynamometer suspends the stator housing on low-friction trunnion bearings and measures exact reaction torque externally via load cell/scale, yielding the highest laboratory precision (~±0.1–0.2%).
+    memoryTip: Lab benchmark accuracy = SWINGING FIELD cradled electric dynamometer!
+    improvementArea: Compare absorption vs transmission dynamometers and Prony, Rope, Hydraulic, Eddy-current, and Swinging-field types.
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q004
+    number: 4
+    module: chassis-brakes
+    topic: Parallelogram Frame Lozenging Distortion
+    difficulty: medium
+    question: The frame may get distorted to a parallelogram shape due to
+    options:
+      - Weight of vehicle
+      - Weight of passengers
+      - Cornering force
+      - Wheel impact with road obstacle
+    correctIndex: 3
+    explanation: When ONE front wheel hits a kerb, rock, or deep pothole at speed, a sudden longitudinal shock forces that side rail rearward relative to the opposite rail, skewing ("lozenging") the rectangular chassis into a PARALLELOGRAM.
+    memoryTip: Single wheel hits obstacle = pushes one side rail backward = PARALLELOGRAM distortion!
+    improvementArea: Know diagonal X-measurement frame alignment checks used after front collision repairs.
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q005
+    number: 5
+    module: transmission-electrical
+    topic: Ergonomic Driver Pedal Clutch Force Limit
+    difficulty: medium
+    question: The maximum value of axial force at the clutch which a driver can apply while driving, without getting fatigued, is approximately
+    options:
+      - 10 N
+      - 100 N
+      - 500 N
+      - 5000 N
+    correctIndex: 1
+    explanation: Ergonomic automotive clutch design standards (cited in Kirpal Singh / R.S. Khurmi) limit repeated driver pedal force to ~100 N (~10 kgf) to prevent leg fatigue in city stop-and-go driving.
+    memoryTip: Comfortable non-fatiguing pedal/axial driver push ≈ 100 N (~10 kgf)!
+    improvementArea: Compare mechanical pedal leverage ratios and hydraulic/pneumatic clutch servo assistance on heavy buses/trucks.
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q006
+    number: 6
+    module: transmission-electrical
+    topic: Maximum Clutch Friction Lining Contact Pressure
+    difficulty: medium
+    question: The maximum intensity of pressure which the clutch facing can withstand without being damaged is about
+    options:
+      - 10 Pa
+      - 10 kPa
+      - 100 kPa
+      - 1000 kPa
+    correctIndex: 2
+    explanation: Conventional woven/molded organic clutch friction linings safely tolerate continuous clamping intensity around 0.1 N/mm² = 100 kPa (~1 bar) before premature glazing, charring, or rapid wear occurs.
+    memoryTip: Standard clutch lining allowable clamping pressure ≈ 0.1 MPa = 100 kPa!
+    improvementArea: Practice uniform-pressure vs uniform-wear single-plate clutch torque design formulas.
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q007
+    number: 7
+    module: transmission-electrical
+    topic: Manual Clutch Free Pedal Play (EO Note)
+    difficulty: easy
+    question: Free pedal play in car clutches is about
+    options:
+      - 3 mm
+      - 30 mm
+      - 60 mm
+      - 100 mm
+    correctIndex: 1
+    explanation: ExamObjective sets standard clutch free pedal travel around 30 mm (~1.2 in; compare ~25 mm / 1 in cited in Examveda for passenger cars — typically 20–30 mm at the pedal pad to maintain 2–3 mm release-bearing air gap).
+    memoryTip: Pedal pad free play ≈ 25–30 mm (~1–1.2 inch); Bearing clearance gap ≈ 2–3 mm!
+    improvementArea: Recognize range variance (25–30 mm) across Indian competitive question banks vs self-adjusting hydraulic clutches.
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q008
+    number: 8
+    module: transmission-electrical
+    topic: Synchromesh Speed Equalization Principle
+    difficulty: easy
+    question: By using synchronizing device, the two involved adjacent gears have their speeds
+    options:
+      - Increased
+      - Reduced
+      - Equalized
+      - Unequalised
+    correctIndex: 2
+    explanation: Friction between internal brass blocker-ring cones and mating steel gear cones brings both rotating elements smoothly to IDENTICAL RPM (speed EQUALIZATION) before sliding sleeve dog teeth lock cleanly.
+    memoryTip: Synchro = SAME speed -> EQUALIZED RPM before dog engagement!
+    improvementArea: Trace neutral, balking (blocking), synchronization, and locked-drive positions of a synchromesh sleeve.
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q009
+    number: 9
+    module: transmission-electrical
+    topic: Epicyclic Reverse-Torque Output Member
+    difficulty: hard
+    question: In a simple epicyclic gear set, the output member to increase torque in reverse is always
+    options:
+      - Ring gear
+      - Planet carrier
+      - Sun gear
+      - None of the above
+    correctIndex: 0
+    explanation: When the planet CARRIER is held stationary and the central SUN gear acts as input, planet pinions behave as idlers reversing the outer RING GEAR at a higher reduction ratio (= −Z_ring / Z_sun), yielding increased output torque IN REVERSE.
+    memoryTip: Hold Carrier fixed -> Sun drives outer RING GEAR backwards with multiplied torque -> Output = RING GEAR!
+    improvementArea: Build the full epicyclic truth table of Sun, Carrier, and Ring gear fixed/input/output combinations!
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: eo01-q010
+    number: 10
+    module: transmission-electrical
+    topic: Planetary Forward Torque Multiplication Output
+    difficulty: hard
+    question: In a simple planetary gear set, the output member to increase torque is always the
+    options:
+      - Sun gear
+      - Ring gear
+      - Planet carrier
+      - None of the above
+    correctIndex: 2
+    explanation: With the outer ring gear held fixed (or sun fixed with ring driving), taking output from the PLANET CARRIER achieves the largest forward speed reduction and highest forward torque multiplication (e.g., (R+S)/S = 3–4×).
+    memoryTip: Forward maximum torque multiplication output in planetary gears = PLANET CARRIER! (Reverse = Ring gear!).
+    improvementArea: Pair Q9 (Reverse = Ring Gear) and Q10 (Forward reduction = Planet Carrier) for automatic transmission questions.
+    source:
+      siteName: ExamObjective — MVI Engineering
+      url: https://examobjective.com/automobile-engineering-mcq-ae1/
+      reference: ExamObjective — "Automobile Engineering MCQ (for MVI)" · Question O10
+      verifiedAt: '2026-12-08'
+      status: verified

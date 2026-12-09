@@ -1,0 +1,405 @@
+# Examveda Practice Set — Automobile Engine (9 Qs) & Tools/Metrology (9 Qs)
+# Includes textbook audit alert on Q3 ("low volume" vs Constant Pressure Diesel cycle)
+
+slug: examveda-engine-tools-01
+title: Examveda — Automobile Engine & Workshop Tools MCQs
+subtitle: Examveda Practice Bank (18 Qs) · Engine Cycles, Clutches & Metrology Conversions · Audited vs Textbooks
+paperType: practice-bank
+categoryNo: Site Mock · Examveda
+totalQuestions: 18
+totalMarks: 18
+durationSeconds: 960
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: false
+verifiedQuestionCount: 18
+sourceCollectionNote: 'Compiled from Examveda Automobile Engineering sections: Automobile Engine (9 Qs) and Common Tools & Measuring Instruments (9 Qs). Note: Q3 preserves Examveda’s published text with a textbook verification alert.'
+officialLinks:
+  - label: Examveda — Automobile Engine MCQs
+    url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+    fileNote: Questions 1–9
+  - label: Examveda — Common Tools & Instruments
+    url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+    fileNote: Questions 10–18
+lastVerified: '2026-12-08'
+order: 7
+questions:
+  - id: ev01-q001
+    number: 1
+    module: engine-systems
+    topic: Heat Engine Energy Conversion
+    difficulty: easy
+    question: Engine is a device which converts
+    options:
+      - Mechanical energy into heat energy
+      - Heat energy into mechanical energy
+      - Mechanical energy into sound energy
+      - None of the above
+    correctIndex: 1
+    explanation: An internal combustion heat engine burns chemical fuel energy to release heat inside the cylinder, expanding gases to drive pistons/crankshaft into useful MECHANICAL work.
+    memoryTip: 'Heat Engine: Fuel Chemical -> Thermal HEAT -> Crankshaft MECHANICAL work!'
+    improvementArea: Keep energy-conversion chains clean across IC engines, dynamos, alternators, and brakes.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q002
+    number: 2
+    module: engine-systems
+    topic: Two-Stroke Cooling Configuration
+    difficulty: easy
+    question: Two-stroke engine is ______ engine.
+    options:
+      - Water cooled
+      - Air cooled
+      - Oil cooled
+      - None of these
+    correctIndex: 1
+    explanation: Small automotive/motorcycle/scooter 2-stroke SI engines typically use finned cylinder barrels cooled directly by surrounding air stream (air-cooled), whereas giant marine 2-stroke crosshead diesels are water-cooled.
+    memoryTip: Small 2-stroke moped/scooter engines = finned AIR-COOLED!
+    improvementArea: Compare finned air-cooled cylinders vs pressurized liquid-cooled jackets.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q2
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q003
+    number: 3
+    module: thermal-engineering
+    topic: Diesel Cycle Combustion Designation
+    difficulty: medium
+    question: Another name of diesel engine is (as published by Examveda)
+    options:
+      - High volume combustion engine
+      - Low volume combustion engine
+      - Constant volume combustion engine
+      - No volume combustion engine
+    correctIndex: 1
+    explanation: 'Reproduced as published by Examveda (Option B: "Low volume combustion engine"). Thermodynamically, a Diesel (Compression Ignition) engine operates on the CONSTANT PRESSURE combustion cycle (unlike Otto SI engines which burn at CONSTANT VOLUME).'
+    memoryTip: 'True thermodynamic fact: Otto = Constant VOLUME; Diesel = Constant PRESSURE combustion! (Examveda published string preserved here).'
+    improvementArea: Always verify thermodynamic cycle definitions directly against standard textbooks (P.K. Nag / Ganesan).
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q3
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: Examveda source bank publishes Option B ("Low volume combustion engine"), which is a corrupted/garbled textbook phrase. Technically, Diesel engines work on Constant Pressure combustion (CI cycle) while Otto petrol engines work on Constant Volume combustion. Option B preserved for Examveda bank fidelity.
+  - id: ev01-q004
+    number: 4
+    module: engine-systems
+    topic: Poppet Valve Opening Drive
+    difficulty: easy
+    question: Engine valve is opened by
+    options:
+      - Crank shaft
+      - Cam shaft
+      - Rocker shaft
+      - Valve guide
+    correctIndex: 1
+    explanation: Eccentric cam lobes machined onto the rotating CAMSHAFT push against tappets/pushrods/rockers to overcome spring force and open each intake and exhaust valve in timed sequence.
+    memoryTip: Valve pushed OPEN by CAMSHAFT lobe; snapped SHUT by Valve Spring!
+    improvementArea: Revise camshaft-to-crankshaft 1:2 gear/chain/belt speed ratio.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q4
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q005
+    number: 5
+    module: engine-systems
+    topic: Compression Stroke Piston Motion
+    difficulty: easy
+    question: In compression stroke the piston moves
+    options:
+      - Upward
+      - BDC to TDC
+      - Downward
+      - Left to right
+    correctIndex: 1
+    explanation: During the compression stroke (both valves closed), the piston travels from Bottom Dead Centre (BDC) up to Top Dead Centre (TDC), squeezing trapped air/charge into clearance volume.
+    memoryTip: Intake = TDC->BDC; Compression = BDC->TDC; Power = TDC->BDC; Exhaust = BDC->TDC!
+    improvementArea: Use exact engine dead-centre terminology (BDC to TDC) rather than informal "upward" (engines can be horizontal/inverted).
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q006
+    number: 6
+    module: transmission-electrical
+    topic: Standard Clutch Free Pedal Play
+    difficulty: easy
+    question: Free pedal play in car clutches is about
+    options:
+      - 15 mm
+      - 25 mm
+      - 40 mm
+      - 60 mm
+    correctIndex: 1
+    explanation: Manual cable/mechanical car clutches typically require ~20–25 mm (≈ 1 inch) of free pedal movement before the release bearing touches the diaphragm fingers to guarantee full clamp load as the lining wears.
+    memoryTip: Standard clutch free pedal play ≈ 25 mm (~1 inch)!
+    improvementArea: Connect clutch free-play loss with slipping/release-bearing wear, and excess free play with hard shifting.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q007
+    number: 7
+    module: engine-systems
+    topic: Identifying a Diesel Engine Component
+    difficulty: easy
+    question: The diesel engine is identified by the presence of
+    options:
+      - Air cleaner
+      - Radiator
+      - Fuel injector
+      - Starter
+    correctIndex: 2
+    explanation: Air cleaners, radiators, and starter motors exist on both petrol and diesel engines, whereas a high-pressure FUEL INJECTOR spraying directly into compressed cylinder air uniquely identifies traditional diesel vs carburetted petrol engines.
+    memoryTip: Diesel has high-pressure FUEL INJECTORS + Glow plugs (no spark plug / carburettor)!
+    improvementArea: Compare petrol GDI vs diesel CRDI components cleanly.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q008
+    number: 8
+    module: transmission-electrical
+    topic: Cone Clutch Self-Locking Disadvantage
+    difficulty: medium
+    question: Which of the following is the disadvantage of the cone clutch?
+    options:
+      - It becomes difficult to disengage the clutch when the cone angle is less than 20°
+      - It is silent in operation
+      - The normal force on the contact surface is larger than the axial force
+      - Same torque can be transmitted for the same size as the plate clutch
+    correctIndex: 0
+    explanation: When the semi-cone angle α gets too small (< ~10°–12°, i.e., total included cone angle < 20°), wedging friction exceeds the spring/axial pull force and the cone jams tight, making disengagement difficult.
+    memoryTip: Small cone angle (<20° total / <10–12° half-angle) = WEDGING jam -> hard to disengage!
+    improvementArea: Revise cone clutch axial force formula F_a = F_n(sin α + μ cos α) and typical semi-cone angle ~12.5°.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q009
+    number: 9
+    module: transmission-electrical
+    topic: Lowest-Wattage Vehicle Bulb
+    difficulty: easy
+    question: Which of the following bulb in a car will have the least watt?
+    options:
+      - Head light bulb
+      - Stop light bulb
+      - Parking light bulb
+      - Ignition warning bulb
+    correctIndex: 3
+    explanation: Dashboard tell-tale indicator bulbs (ignition/charging warning lamp) draw only ~1.2–2 W, far less than parking lamps (~5 W), brake/stop lamps (~21 W), or headlamps (~55/60 W).
+    memoryTip: 'Wattage ladder: Headlamp (55–60W) > Stop (21W) > Parking (5W) > Dash Warning (~1.2–2W)!'
+    improvementArea: Memorize common 12V automotive bulb wattages and fuse ratings.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-automobile-engine/
+      reference: Examveda — "Automobile Engine" · Q9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q010
+    number: 10
+    module: industrial-production
+    topic: Steel Rule Measurement Category
+    difficulty: easy
+    question: Steel rule is under
+    options:
+      - Linear measurement
+      - Angular measurement
+      - Radial measurement
+      - None of the above
+    correctIndex: 0
+    explanation: A graduated machinist steel rule measures straight-line lengths directly to 0.5 mm or 1/64 inch precision, placing it under basic LINEAR measurement tools.
+    memoryTip: Steel rule, vernier caliper, micrometer = LINEAR measurements; Bevel protractor = ANGULAR!
+    improvementArea: Classify workshop metrology tools by linear, angular, and surface-form checks.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q10
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q011
+    number: 11
+    module: industrial-production
+    topic: Imperial Long Ton Pound Conversion
+    difficulty: medium
+    question: 1 long ton = ?
+    options:
+      - 2240 lbs
+      - 2000 lbs
+      - 300 lbs
+      - None of these
+    correctIndex: 0
+    explanation: 'In UK Imperial avoirdupois weights: 1 hundredweight (cwt) = 112 lb and 1 long ton = 20 cwt = 2,240 lb (vs US short ton = 2,000 lb; 1 metric tonne = 1,000 kg ≈ 2,204.6 lb).'
+    memoryTip: UK Long ton = 2,240 lb; US Short ton = 2,000 lb; Metric tonne ≈ 2,205 lb!
+    improvementArea: Drill FPS/Imperial workshop unit conversions frequently tested in Tradesman/AMVI trades.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q11
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q012
+    number: 12
+    module: industrial-production
+    topic: Imperial Pint Fluid Ounce Conversion
+    difficulty: medium
+    question: 1 pint = ______ fluid oz.
+    options:
+      - '10'
+      - '20'
+      - '30'
+      - '40'
+    correctIndex: 1
+    explanation: 'In the British Imperial system used in traditional workshop tables, 1 Imperial gallon = 8 pints = 160 Imp fl oz, so 1 Imperial pint = 20 fluid ounces (note: 1 US pint = 16 US fl oz).'
+    memoryTip: 'British Imperial system (matching "long ton = 2240 lb"): 1 UK Pint = 20 fl oz! (US = 16 fl oz).'
+    improvementArea: Be careful to distinguish UK Imperial volume measures (20 fl oz/pint) vs US customary (16 fl oz/pint).
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q12
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q013
+    number: 13
+    module: industrial-production
+    topic: Feet to Yard Conversion
+    difficulty: easy
+    question: 3 feet is equal to
+    options:
+      - 1 league
+      - 1 yard
+      - 1 foot
+      - None of these
+    correctIndex: 1
+    explanation: In Imperial linear measurement, 12 inches = 1 foot, 3 feet = 1 yard (0.9144 m), and 1,760 yards = 1 mile.
+    memoryTip: 12 inches = 1 foot; 3 feet = 1 yard!
+    improvementArea: 'Review basic FPS length multiples: inch, foot, yard, furlong (220 yd), mile (1,760 yd).'
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q13
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q014
+    number: 14
+    module: industrial-production
+    topic: Ounces in One Pound
+    difficulty: easy
+    question: 16 ounce = ______ pound.
+    options:
+      - '1'
+      - '2'
+      - '3'
+      - '5'
+    correctIndex: 0
+    explanation: In the standard avoirdupois mass system used for engineering/cargo weights, 1 pound (lb) = 16 ounces (oz) ≈ 453.59 grams.
+    memoryTip: 1 lb = 16 oz ≈ 454 g!
+    improvementArea: Keep avoirdupois (16 oz = 1 lb) unit conversions sharp.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q14
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q015
+    number: 15
+    module: industrial-production
+    topic: Pre-Drilling Punch Selection
+    difficulty: easy
+    question: The kind of punch used prior to drilling is
+    options:
+      - Center punch
+      - Pin punch
+      - Aligning punch
+      - Drift punch
+    correctIndex: 0
+    explanation: A 90° hardened steel CENTER PUNCH creates a crisp conical dimple at the scribed intersection so the twist drill’s chisel edge seats accurately without wandering across the workpiece.
+    memoryTip: 90° CENTER punch = seats DRILL tip! (30°/60° Prick punch = light layout witness dots).
+    improvementArea: Compare Centre punch (90°), Prick punch (30°/60°), Pin punch, and Drift punch.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q15
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q016
+    number: 16
+    module: industrial-production
+    topic: Modern International Unit System
+    difficulty: easy
+    question: International system is
+    options:
+      - M.K.S. system
+      - F.P.S. system
+      - C.G.S. system
+      - S.I. system
+    correctIndex: 3
+    explanation: SI (Système International d’Unités), adopted in 1960 as the modern coherent extension of the MKSA system with 7 base units, is the universal international measurement standard.
+    memoryTip: International System = S.I. (Système International, 7 base units)!
+    improvementArea: 'Memorize the 7 SI base units: m, kg, s, A, K, mol, cd.'
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q16
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q017
+    number: 17
+    module: industrial-production
+    topic: Statute League Mile Equivalent
+    difficulty: medium
+    question: 3 miles = ______ league
+    options:
+      - '1'
+      - '2'
+      - '3'
+      - '5'
+    correctIndex: 0
+    explanation: Traditionally in British/statute surveying, 1 league equals 3 statute miles (~4.83 km; 1 nautical league = 3 nautical miles).
+    memoryTip: 1 League = 3 Miles!
+    improvementArea: Include league (3 miles) and nautical mile (1,852 m) in historical workshop unit tables.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q17
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: ev01-q018
+    number: 18
+    module: industrial-production
+    topic: Metrology Definition of a Unit
+    difficulty: easy
+    question: A unit is a
+    options:
+      - Variable quantity
+      - Standard quantity
+      - Both are correct
+      - None of these
+    correctIndex: 1
+    explanation: A physical unit is a fixed, universally agreed STANDARD reference quantity in terms of which any measurement of the same physical kind is expressed as a numerical multiple.
+    memoryTip: A unit must never vary -> STANDARD quantity!
+    improvementArea: Connect standards of length/mass/time to calibration traceability.
+    source:
+      siteName: Examveda — Automobile Engineering
+      url: https://www.examveda.com/automobile-engineering/practice-mcq-question-on-common-tools-and-measuring-instruments/
+      reference: Examveda — "Common Tools & Measuring Instruments" · Q18
+      verifiedAt: '2026-12-08'
+      status: verified

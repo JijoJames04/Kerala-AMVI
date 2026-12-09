@@ -1,0 +1,457 @@
+slug: amvi-starter-diagnostic-01
+title: Kerala PSC AMVI — Verified Diagnostic Mock #01
+subtitle: 6-Unit Starter Diagnostic Paper (Aligned to 10-Unit AMVI Syllabus) with MV Act 2019 Amendments & Engineering Basics
+paperType: starter-verified
+categoryNo: Syllabus Aligned (20-Q Diagnostic)
+totalQuestions: 20
+totalMarks: 20
+durationSeconds: 1080
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: true
+verifiedQuestionCount: 20
+sourceCollectionNote: Verified against Kerala PSC AMVI Syllabus (keralapsc.gov.in), Motor Vehicles Act 1988 (2019 Amendment), CMVR 1989, and standard Mechanical/Automobile reference principles.
+lastVerified: "2026-12-08"
+order: 17
+questions:
+  - id: q1
+    number: 1
+    module: mv-act-taxation
+    topic: MV Act 1988 & 2019 Amendment — Drunk Driving
+    difficulty: easy
+    question: "Under Section 185 of the Motor Vehicles Act, 1988 (as amended in 2019), a driver is punishable for driving under the influence of alcohol if blood alcohol content (BAC) exceeds:"
+    options:
+      - 15 mg per 100 ml of blood
+      - 30 mg per 100 ml of blood
+      - 50 mg per 100 ml of blood
+      - 80 mg per 100 ml of blood
+    correctIndex: 1
+    explanation: Section 185 of the Motor Vehicles Act, 1988 prescribes the legal limit as exceeding 30 mg of alcohol per 100 ml of blood (0.03% BAC), detected by a breath analyser or laboratory test. Post-2019 Amendment, the first offence carries a fine of ₹10,000 and/or up to 6 months imprisonment.
+    memoryTip: 'Remember "30–100–10K": 30 mg per 100 ml of blood triggers a ₹10,000 first-offence fine under Section 185.'
+    improvementArea: Revise Chapter XIII (Offences, Penalties and Procedure) of MV Act 1988 with 2019 Amendment penalty updates.
+    source:
+      siteName: Indian Kanoon / MV Act 1988 Sec 185
+      url: https://www.keralapsc.gov.in
+      reference: MV Act 1988, Section 185 & MV (Amendment) Act 2019
+      verifiedAt: "2026-12-08"
+      status: verified
+      verificationNote: BAC limit 30 mg/100 ml confirmed unchanged in 2019 amendment; fine raised to ₹10,000.
+
+  - id: q2
+    number: 2
+    module: mv-act-taxation
+    topic: MV Act 1988 — Mandatory Sections
+    difficulty: medium
+    question: 'Which section of the Motor Vehicles Act, 1988 mandates the "Certificate of Fitness" for transport vehicles?'
+    options:
+      - Section 39
+      - Section 56
+      - Section 66
+      - Section 146
+    correctIndex: 1
+    explanation: Section 56 mandates a Certificate of Fitness for transport vehicles. Section 39 covers necessity for registration, Section 66 covers necessity for permits, and Section 146 covers mandatory third-party insurance.
+    memoryTip: 'Use the "39-56-66-146" ladder: 39 = Registration, 56 = Fitness (5-6 looks like Fit-ness), 66 = Permit (Route 66!), 146 = Insurance.'
+    improvementArea: Create a one-page lookup table of core MV Act sections (3, 4, 39, 56, 66, 112, 129, 134, 146, 185) — Kerala PSC frequently swaps these four options.
+    source:
+      siteName: Parivahan / MV Act 1988
+      url: https://parivahan.gov.in
+      reference: Motor Vehicles Act 1988, Chapter IV — Section 56
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q3
+    number: 3
+    module: mv-act-taxation
+    topic: MV (Amendment) Act 2019 — Protective Headgear
+    difficulty: medium
+    question: "Under Section 129 read with Section 194D of the Motor Vehicles (Amendment) Act, 2019, riding a motorcycle without a BIS-certified helmet attracts a fine of ₹1,000 along with licence disqualification for:"
+    options:
+      - 1 month
+      - 3 months
+      - 6 months
+      - 1 year
+    correctIndex: 1
+    explanation: Section 129 requires protective headgear for riders and pillion riders above 4 years of age. Under Section 194D (inserted by the 2019 Amendment), violation attracts a ₹1,000 fine and mandatory disqualification of the driving licence for 3 months.
+    memoryTip: 'Think "Helmet = 3-month freeze": Age > 4 years must wear it (Sec 129), fine ₹1,000 + 3 months licence suspension (Sec 194D).'
+    improvementArea: Review all 194-series penalty sections added in the 2019 Amendment (194A overloading passengers, 194B seat belt, 194C triple riding, 194D helmet, 194E emergency vehicle).
+    source:
+      siteName: Ministry of Road Transport & Highways / Acts of India
+      url: https://parivahan.gov.in
+      reference: MV (Amendment) Act 2019 — Section 129 & Section 194D
+      verifiedAt: "2026-12-08"
+      status: updated-amendment
+      verificationNote: Updated per 2019 Amendment; pre-2019 penalty under Sec 177 was ₹100 without disqualification.
+
+  - id: q4
+    number: 4
+    module: fluid-mechanics
+    topic: Fluid Properties — Viscosity Units
+    difficulty: easy
+    question: "1 Poise, the CGS unit of dynamic viscosity, is equal to how many Pascal-seconds (N·s/m²) in SI units?"
+    options:
+      - 10 N·s/m²
+      - 1 N·s/m²
+      - 0.1 N·s/m²
+      - 0.01 N·s/m²
+    correctIndex: 2
+    explanation: 1 Poise = 1 dyne·s/cm² = 10⁻⁵ N·s / 10⁻⁴ m² = 0.1 N·s/m² (or 0.1 Pa·s). Therefore, 1 Pa·s = 10 Poise, and 1 centipoise = 10⁻³ Pa·s.
+    memoryTip: 'SI is always BIGGER for viscosity: "1 Pa·s = 10 Poise", so going backward 1 Poise = 1/10 = 0.1 Pa·s. Similarly for kinematic viscosity: 1 m²/s = 10⁴ Stokes.'
+    improvementArea: Practice CGS-to-SI conversions for Dynamic Viscosity (Poise) and Kinematic Viscosity (Stokes) to avoid 10x decimal traps.
+    source:
+      siteName: Kerala PSC Technical Syllabus — Fluid Mechanics
+      url: https://www.keralapsc.gov.in
+      reference: "Unit I: Fluid Properties & Viscosity Units"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q5
+    number: 5
+    module: fluid-mechanics
+    topic: Flow Measurement — Venturimeter vs Orifice Meter
+    difficulty: medium
+    question: "The typical range of coefficient of discharge (Cd) for a Venturimeter compared to an Orifice meter is:"
+    options:
+      - 0.60–0.65 (lower than orifice meter)
+      - 0.95–0.98 (higher than orifice meter)
+      - 0.75–0.80 (same as orifice meter)
+      - Always greater than 1.0
+    correctIndex: 1
+    explanation: Because a Venturimeter has a smoothly converging and diverging cone, head loss due to eddy formation is minimal, giving Cd ≈ 0.95 to 0.98. An Orifice meter has sharp edges causing vena contracta and higher losses, giving Cd ≈ 0.60 to 0.65.
+    memoryTip: "V for Venturi = Very smooth ≈ 0.96 (almost 1). O for Orifice = Obstruction/sharp ≈ 0.62."
+    improvementArea: "Compare hydraulic measuring devices side-by-side: Venturimeter (Cd ~0.98), Nozzle (~0.95), Orifice meter (~0.62), Pitot tube (measures velocity via stagnation pressure)."
+    source:
+      siteName: Kerala PSC AMVI Technical Reference
+      url: https://www.keralapsc.gov.in
+      reference: "Unit I: Bernoulli Applications & Flow Meters"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q6
+    number: 6
+    module: fluid-mechanics
+    topic: Hydraulic Machines — Cavitation
+    difficulty: medium
+    question: "Cavitation in a centrifugal pump occurs when the pressure at the suction eye drops below:"
+    options:
+      - Atmospheric pressure
+      - Discharge head pressure
+      - Vapour pressure of the liquid at that temperature
+      - Critical pressure of water
+    correctIndex: 2
+    explanation: When local static pressure in the suction pipe/impeller eye falls below the vapour pressure of the liquid, vapour bubbles form and violently collapse in high-pressure zones, causing pitting, noise, and efficiency drop (cavitation).
+    memoryTip: 'Cavitation = "Cold Boiling". A liquid boils whenever local pressure drops below its Vapour Pressure (not 0, not atmospheric).'
+    improvementArea: Revise NPSH (Net Positive Suction Head) and Thoma’s cavitation parameter (σ) for pumps and reaction turbines (Francis & Kaplan).
+    source:
+      siteName: Kerala PSC Technical Syllabus — Hydraulic Machines
+      url: https://www.keralapsc.gov.in
+      reference: "Unit I: Centrifugal Pumps & Cavitation"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q7
+    number: 7
+    module: thermal-engineering
+    topic: Air Standard Cycles — Efficiency Comparison
+    difficulty: medium
+    question: "For the same compression ratio and the same heat input, the correct order of air-standard thermal efficiency from highest to lowest is:"
+    options:
+      - Diesel > Dual > Otto
+      - Otto > Dual > Diesel
+      - Dual > Otto > Diesel
+      - Otto > Diesel > Dual
+    correctIndex: 1
+    explanation: "For the same compression ratio (r) and heat addition, heat added at constant volume (Otto) yields the highest mean temperature of heat addition, followed by Dual (part CV, part CP), and then Diesel (constant pressure). Note: For the same maximum pressure and temperature, the order reverses (Diesel > Dual > Otto)."
+    memoryTip: 'Look carefully at the condition! Same Compression Ratio ("C" = Constant) -> Alphabetical reverse: O-D-D -> Otto > Dual > Diesel. Same Max Pressure & Temp -> reverses to Diesel > Dual > Otto.'
+    improvementArea: 'Always read the constraint in Air Standard Cycle questions: "same compression ratio" vs "same maximum pressure and temperature" flips the answer.'
+    source:
+      siteName: Kerala PSC AMVI Thermal Engineering
+      url: https://www.keralapsc.gov.in
+      reference: "Unit II: Air Standard Cycles (Otto, Diesel, Dual)"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q8
+    number: 8
+    module: thermal-engineering
+    topic: IC Engines — Firing Order & Timing
+    difficulty: easy
+    question: "What is the most common firing order used in a standard 4-cylinder inline automotive IC engine?"
+    options:
+      - 1-2-3-4
+      - 1-3-2-4
+      - 1-3-4-2
+      - 1-4-2-3
+    correctIndex: 2
+    explanation: In a 4-cylinder inline 4-stroke engine, the most common firing order is 1-3-4-2 (or sometimes 1-2-4-3) to distribute firing impulses evenly every 180° of crank rotation and minimize torsional vibration and intake overlap.
+    memoryTip: 'Memorize "13-42" (thirteen-forty-two) for 4-cylinder, and "15-36-24" (1-5-3-6-2-4: "15 is too young, 36 is too old, 24 is just right") for 6-cylinder.'
+    improvementArea: Review 4-stroke valve timing angles (IVO before TDC, EVC after TDC, valve overlap) and firing orders for 4-cyl & 6-cyl engines.
+    source:
+      siteName: Kerala PSC AMVI Automobile Engines
+      url: https://www.keralapsc.gov.in
+      reference: "Unit II: Multi-cylinder IC Engine Firing Orders"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q9
+    number: 9
+    module: thermal-engineering
+    topic: IC Engine Testing — Morse Test
+    difficulty: medium
+    question: "The Morse test is conducted on a multi-cylinder IC engine primarily to determine its:"
+    options:
+      - Octane number of fuel
+      - Indicated Power (IP) and Mechanical Efficiency
+      - Volumetric efficiency at full throttle
+      - Specific fuel consumption only
+    correctIndex: 1
+    explanation: In the Morse test, each cylinder of a multi-cylinder engine is cut off one by one while maintaining constant speed using a dynamometer. The drop in Brake Power equals the Indicated Power of the cut-off cylinder. Summing all cylinders gives total IP, allowing calculation of FP (IP - BP) and Mechanical Efficiency (BP/IP).
+    memoryTip: 'MORSE = "Multi-cylinder Out -> Reveals Shaft/Indicated Effort". Cut spark/injector one-by-one at constant RPM -> ΔBP = IP of that cylinder.'
+    improvementArea: "Revise IC engine test methods: Morse test (multi-cylinder IP), Willan’s line method (CI engine friction power), Motoring test (FP)."
+    source:
+      siteName: Kerala PSC AMVI Thermal Engineering
+      url: https://www.keralapsc.gov.in
+      reference: "Unit II: IC Engine Performance Testing"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q10
+    number: 10
+    module: thermal-engineering
+    topic: Diesel Fuel Injection — CRDI
+    difficulty: easy
+    question: "In a Common Rail Direct Injection (CRDI) diesel engine, the fuel pressure in the common rail is maintained independently of engine speed using:"
+    options:
+      - A venturi choke in the intake manifold
+      - A high-pressure fuel pump with ECU-controlled pressure regulator & piezo/solenoid injectors
+      - A mechanical governor linked directly to the camshaft
+      - Gravity feed from an overhead day tank
+    correctIndex: 1
+    explanation: CRDI decouples pressure generation from fuel injection. A high-pressure pump feeds a shared accumulator rail (up to 1600–2500+ bar), and the ECU triggers solenoid or piezo injectors independently of engine RPM for multi-pulse injection (pilot, main, post).
+    memoryTip: 'CRDI = "Common Rail = Constant Reservoir". Pressure stays high at all RPMs; the ECU decides when & how many micro-pulses to fire.'
+    improvementArea: Distinguish clearly between MPFI (petrol intake port injection), GDI (petrol direct injection), and CRDI (diesel high-pressure common rail).
+    source:
+      siteName: Kerala PSC AMVI Modern Fuel Systems
+      url: https://www.keralapsc.gov.in
+      reference: "Syllabus: MPFI & CRDI Fuel Injection Systems"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q11
+    number: 11
+    module: strength-of-materials
+    topic: Elastic Constants Relation
+    difficulty: medium
+    question: "Which of the following is the exact relationship between Young’s Modulus (E), Bulk Modulus (K), and Modulus of Rigidity (G)?"
+    options:
+      - E = 9KG / (3K + G)
+      - E = 3KG / (9K + G)
+      - E = 9KG / (K + 3G)
+      - E = 6KG / (3K + 2G)
+    correctIndex: 0
+    explanation: From E = 2G(1 + μ) and E = 3K(1 - 2μ), eliminating Poisson’s ratio μ gives E = 9KG / (3K + G), or equivalently 9/E = 3/G + 1/K.
+    memoryTip: 'Remember the reciprocal form: "9 / E = 3 / G + 1 / K" (9-3-1). Take LCM: 9/E = (3K + G)/KG -> flip to get E = 9KG / (3K + G)! Zero chance of mixing 3K and 3G.'
+    improvementArea: Derive all three elastic relations in 10 seconds from 9/E = 3/G + 1/K, E = 2G(1+μ), and E = 3K(1-2μ) instead of memorizing them blindly.
+    source:
+      siteName: Kerala PSC Technical Syllabus — Strength of Materials
+      url: https://www.keralapsc.gov.in
+      reference: "SOM: Elastic Constants & Hooke’s Law"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q12
+    number: 12
+    module: strength-of-materials
+    topic: Torsion of Circular Shafts
+    difficulty: medium
+    question: "For a solid circular shaft of diameter d subjected to torque T, the maximum shear stress (τ_max) developed at the outer surface is:"
+    options:
+      - 8T / (πd³)
+      - 16T / (πd³)
+      - 32T / (πd³)
+      - 64T / (πd³)
+    correctIndex: 1
+    explanation: "Using the torsion formula T/J = τ/R with J = πd⁴/32 and R = d/2: τ_max = (T × d/2) / (πd⁴/32) = 16T / (πd³). Note that 32M/(πd³) is for bending stress, not torsion."
+    memoryTip: '16 for Twist (Torsion τ = 16T/πd³), 32 for Bend (Bending σ = 32M/πd³). "Twist is half of Bend" (16 vs 32)!'
+    improvementArea: Keep Torsion (16T/πd³, J = πd⁴/32) and Bending (32M/πd³, I = πd⁴/64) clearly separated in formula sheets.
+    source:
+      siteName: Kerala PSC Technical Syllabus — SOM
+      url: https://www.keralapsc.gov.in
+      reference: "SOM: Torsion of Solid & Hollow Shafts"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q13
+    number: 13
+    module: strength-of-materials
+    topic: Theory of Machines — Flywheel vs Governor
+    difficulty: easy
+    question: "Which statement accurately distinguishes the function of a Flywheel from that of a Governor in an IC engine?"
+    options:
+      - A flywheel regulates cyclic speed fluctuations within each cycle; a governor regulates mean speed over load variations by controlling fuel supply.
+      - A flywheel controls fuel injection rate; a governor stores rotational kinetic energy.
+      - Both flywheel and governor regulate only long-term load changes.
+      - A governor is used only in two-stroke petrol engines.
+    correctIndex: 0
+    explanation: A flywheel acts as an energy reservoir absorbing energy during the power stroke and releasing it during idle strokes to reduce cyclic speed fluctuations (within a single cycle). A governor adjusts the fuel/throttle supply to maintain mean speed when external load changes.
+    memoryTip: 'Flywheel = "Cycle smoothener" (no fuel control, works inside 1 cycle). Governor = "Fuel Boss" (adjusts fuel when load changes).'
+    improvementArea: Revise Coefficient of Fluctuation of Speed (Cs), Fluctuation of Energy (ΔE = Iω²Cs), and Governor sensitivity/hunting.
+    source:
+      siteName: Kerala PSC Technical Syllabus — Theory of Machines
+      url: https://www.keralapsc.gov.in
+      reference: "TOM: Flywheel & Governors"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q14
+    number: 14
+    module: chassis-brakes
+    topic: Wheel Alignment — Steering Geometry
+    difficulty: medium
+    question: "Positive caster angle in an automobile front axle primarily provides:"
+    options:
+      - Reduced tyre rolling resistance
+      - Directional stability and self-centering effect of steering after a turn
+      - Compensation for axle bending under heavy vertical load
+      - Elimination of brake fade during downhill descent
+    correctIndex: 1
+    explanation: Caster is the backward or forward tilt of the kingpin/steering axis when viewed from the side. Positive caster (axis tilted backward at top) creates a trailing effect (like a shopping-cart caster wheel), giving directional stability and steering self-return.
+    memoryTip: 'Think of a "Shopping Cart Caster wheel" — it trails behind the pivot and straightens itself automatically! Camber = top tilt viewed from FRONT (load/wear); Caster = tilt viewed from SIDE (self-centering).'
+    improvementArea: "Master all 5 steering geometry parameters: Camber (front view), Caster (side view), Kingpin Inclination (KPI), Toe-in/Toe-out, and Ackermann condition (cot φ - cot θ = c/b)."
+    source:
+      siteName: Kerala PSC AMVI Automobile Chassis & Steering
+      url: https://www.keralapsc.gov.in
+      reference: "Automobile Engineering: Steering Geometry"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q15
+    number: 15
+    module: chassis-brakes
+    topic: Transmission — Differential Action
+    difficulty: easy
+    question: "During a sharp left turn, if the vehicle’s ring gear (crown wheel) rotates at 400 RPM and the left rear wheel drops to 320 RPM, what is the speed of the right rear (outer) wheel?"
+    options:
+      - 320 RPM
+      - 400 RPM
+      - 480 RPM
+      - 560 RPM
+    correctIndex: 2
+    explanation: "In an open differential, the crown wheel speed N_c equals the average of the two half-shaft speeds: N_c = (N_L + N_R) / 2. Thus 400 = (320 + N_R) / 2 -> N_R = 800 - 320 = 480 RPM."
+    memoryTip: "Differential Rule: Whatever RPM the inner wheel LOSES (-80), the outer wheel GAINS (+80)! 400 - 80 = 320, so 400 + 80 = 480 RPM."
+    improvementArea: Practice differential speed-split numericals and understand bevel/sun/planet gear operation and Limited Slip Differentials (LSD).
+    source:
+      siteName: Kerala PSC AMVI Transmission Systems
+      url: https://www.keralapsc.gov.in
+      reference: "Automobile Engineering: Differential & Rear Axle"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q16
+    number: 16
+    module: chassis-brakes
+    topic: Tyre Designation & Coding
+    difficulty: medium
+    question: 'In the tyre marking "205/55 R16 91V", what does the number "55" represent?'
+    options:
+      - Tyre tread width in millimetres
+      - Aspect ratio (section height is 55% of section width)
+      - Maximum permissible inflation pressure in psi
+      - Ply rating of the radial carcass
+    correctIndex: 1
+    explanation: 'In "205/55 R16 91V": 205 = section width in mm; 55 = aspect ratio (section height / section width = 55%); R = Radial construction; 16 = rim diameter in inches; 91 = load index; V = speed rating (up to 240 km/h).'
+    memoryTip: 'Decode left-to-right: "Width (mm) / Height%  Construction-Rim(in)  Load-Speed". Example: 205 mm wide, 55% tall, Radial, 16-inch rim.'
+    improvementArea: Revise radial vs bias-ply tyre construction differences, tyre rotation patterns, and common speed rating letters (S, T, H, V, W).
+    source:
+      siteName: Kerala PSC AMVI Wheels & Tyres
+      url: https://www.keralapsc.gov.in
+      reference: "Automobile Engineering: Tyre Specifications & Coding"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q17
+    number: 17
+    module: chassis-brakes
+    topic: Braking Systems — ABS Principle
+    difficulty: easy
+    question: "The primary purpose of an Anti-lock Braking System (ABS) during emergency braking is to:"
+    options:
+      - Increase brake pad friction coefficient above 1.0
+      - Prevent wheel lock-up so the driver retains steering control and optimal tyre-road traction
+      - Eliminate the need for a brake booster
+      - Lock all four wheels simultaneously for shortest skid
+    correctIndex: 1
+    explanation: ABS monitors wheel speed sensors and modulates hydraulic brake pressure (hold/release/re-apply pulses) to prevent wheel lock-up, keeping tyre slip in the optimal 10–20% zone so steering control is maintained and stopping distance is minimized on wet/slippery roads.
+    memoryTip: 'Locked wheel = zero steering + sliding friction (lower than rolling peak). ABS keeps wheels on the edge of rolling so you can "Brake AND Steer".'
+    improvementArea: "Understand ABS components (wheel speed sensors, ECU, hydraulic modulator) and related systems: EBD (Electronic Brakeforce Distribution) and ESC."
+    source:
+      siteName: Kerala PSC AMVI Braking Systems
+      url: https://www.keralapsc.gov.in
+      reference: "Automobile Engineering: Hydraulic, Air & ABS Brakes"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q18
+    number: 18
+    module: modern-tech-emissions
+    topic: Lead-Acid Battery Testing
+    difficulty: medium
+    question: "The specific gravity of the electrolyte in a fully charged automotive lead-acid battery (at 27°C) measured with a hydrometer is approximately:"
+    options:
+      - 1.050 – 1.080
+      - 1.110 – 1.130
+      - 1.260 – 1.280
+      - 1.420 – 1.450
+    correctIndex: 2
+    explanation: A fully charged lead-acid battery has an electrolyte (dilute H₂SO₄) specific gravity of 1.260 to 1.280 (at 27°C). When discharged, acid reacts to form lead sulfate on plates, dropping specific gravity toward ~1.120.
+    memoryTip: 'Remember "1.27 Full / 1.12 Dead": 1.26–1.28 means healthy full charge (6 cells × 2.1V = 12.6V open-circuit). Notice the digits 12.6V and 1.26!'
+    improvementArea: Review lead-acid battery chemical reactions (charging vs discharging), cold cranking amps (CCA), and alternator diode rectifier bridge operation.
+    source:
+      siteName: Kerala PSC AMVI Automotive Electricals
+      url: https://www.keralapsc.gov.in
+      reference: "Automotive Electrical Systems: Storage Battery"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q19
+    number: 19
+    module: modern-tech-emissions
+    topic: Emission Control — BS-VI Diesel Aftertreatment
+    difficulty: medium
+    question: "In BS-VI diesel vehicles, Selective Catalytic Reduction (SCR) uses Diesel Exhaust Fluid (DEF / AdBlue) to convert harmful nitrogen oxides (NOx) into:"
+    options:
+      - Carbon monoxide and soot
+      - Nitrogen (N₂) and water vapour (H₂O)
+      - Sulfur dioxide and ammonia
+      - Hydrocarbons and carbon dioxide
+    correctIndex: 1
+    explanation: "SCR injects aqueous urea solution (AdBlue: 32.5% high-purity urea + 67.5% deionized water) into hot exhaust. Ammonia reacts with NOx over the SCR catalyst to produce harmless Nitrogen (N₂) and Water (H₂O). Particulate matter (PM) is trapped separately by the DPF."
+    memoryTip: 'Pair the BS-VI twins: "DPF = Dust/Soot (PM)" and "SCR + AdBlue = NOx to N₂ + H₂O (clean air & water)". AdBlue concentration = 32.5% urea.'
+    improvementArea: "Study BS-VI emission norms, Three-Way Catalytic Converter (for SI engines: CO, HC, NOx), EGR, DPF regeneration, and SCR."
+    source:
+      siteName: Kerala PSC AMVI Emission & Modern Vehicle Tech
+      url: https://www.keralapsc.gov.in
+      reference: "Modern Vehicle Tech: BS-VI Emission Aftertreatment"
+      verifiedAt: "2026-12-08"
+      status: verified
+
+  - id: q20
+    number: 20
+    module: modern-tech-emissions
+    topic: Electric & Hybrid Vehicles — Regenerative Braking
+    difficulty: easy
+    question: "During regenerative braking in a Battery Electric Vehicle (BEV) or Hybrid Electric Vehicle (HEV), the traction electric motor operates as a:"
+    options:
+      - Mechanical friction drum
+      - Generator converting vehicle kinetic energy back into electrical energy
+      - Hydraulic torque converter
+      - Step-down transformer
+    correctIndex: 1
+    explanation: During deceleration, the traction motor reverses torque and acts as an electric generator driven by the wheels, converting kinetic energy into electrical energy routed through the bidirectional inverter back to charge the HV battery pack.
+    memoryTip: 'Regen = "Reverse the Motor -> Generator": Acceleration uses Battery -> Inverter -> Motor; Braking reverses Wheels -> Motor (as Generator) -> Inverter -> Battery.'
+    improvementArea: Revise EV powertrain architectures (Series vs Parallel HEV, PHEV, BEV), BLDC/PMSM motors, and DC-DC converters.
+    source:
+      siteName: Kerala PSC AMVI Electric & Hybrid Vehicles
+      url: https://www.keralapsc.gov.in
+      reference: "Syllabus: Hybrid & Electric Vehicle Systems"
+      verifiedAt: "2026-12-08"
+      status: verified

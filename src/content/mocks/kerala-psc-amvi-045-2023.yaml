@@ -1,0 +1,2733 @@
+slug: kerala-psc-amvi-045-2023
+title: Kerala PSC AMVI 045/2023 — Official Paper & Final Key
+subtitle: >-
+  Complete 100-Question Official OMR Paper (Held 26.05.2023 · Cat. Nos. 610/2022, 613/2022, 517/2022) verified
+  against Final Answer Key (Alpha Code A)
+paperType: pyq-verified
+paperCode: 045/2023
+categoryNo: 610/2022 · 613/2022 · 517/2022
+examDate: 26.05.2023
+totalQuestions: 100
+totalMarks: 100
+durationSeconds: 5400
+marksPerCorrect: 1
+negativeMarkPerWrong: 0.3333333333333333
+isOfficialTiming: true
+verifiedQuestionCount: 100
+sourceCollectionNote: >-
+  Parsed from official Kerala PSC OMR Question Paper (qp__45_2023.pdf) & Final Answer Key (045_2023 F.K.pdf,
+  Alpha Code A; 9 X-deletions & Q2/Q93 key updates).
+officialLinks:
+  - label: Official OMR Question Paper (045/2023)
+    url: https://www.keralapsc.gov.in/sites/default/files/2023-05/qp__45_2023.pdf
+    fileNote: qp__45_2023.pdf · 100 Qs
+  - label: Official Final Answer Key (Alpha Code A)
+    url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+    fileNote: 045_2023 F.K.pdf
+  - label: Provisional Answer Key (Reference)
+    url: https://www.keralapsc.gov.in/sites/default/files/2023-05/amvi.pdf
+    fileNote: amvi.pdf
+lastVerified: '2026-12-08'
+order: 0
+questions:
+  - id: q1
+    number: 1
+    module: fluid-mechanics
+    topic: Viscosity & Temperature in Liquids
+    difficulty: easy
+    question: The viscosity of liquids decreases with increase in temperature due to
+    options:
+      - Decreased cohesive forces
+      - Increased cohesive forces
+      - Decreased molecular momentum transfer
+      - Increased molecular momentum transfer
+    correctIndex: 0
+    explanation: >-
+      In liquids, shear resistance comes mainly from intermolecular cohesive forces. Heating increases thermal
+      agitation and weakens cohesion, lowering viscosity (whereas in gases viscosity increases with
+      temperature due to molecular momentum transfer).
+    memoryTip: >-
+      Liquids = Cohesion (hot honey flows faster -> cohesion drops -> viscosity drops). Gases = Collision (hot
+      gas molecules collide more -> viscosity rises).
+    improvementArea: >-
+      Contrast liquid vs gas viscosity temperature behaviour — Kerala PSC frequently swaps cohesion and
+      momentum transfer.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q1
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q2
+    number: 2
+    module: fluid-mechanics
+    topic: Newtonian Fluids Law
+    difficulty: medium
+    question: In Newtonian fluids, the shear stress is
+    options:
+      - directly proportional to the viscosity
+      - inversely proportional to the viscosity
+      - directly proportional to the deformation rate
+      - directly proportional to the shear strain
+    correctIndex: 3
+    provisionalIndex: 2
+    explanation: >-
+      Per the official Kerala PSC Final Answer Key (045_2023 F.K.pdf), Option D was awarded as final after
+      revising Provisional Option C. Technically in Fluid Mechanics, Newton’s Law of Viscosity states τ =
+      μ·(du/dy), so shear stress is directly proportional to deformation rate (rate of shear strain, Option
+      C).
+    memoryTip: >-
+      Conceptually τ = μ(du/dy) -> rate of deformation (C). Also remember for 045/2023 F.K. that KPSC shifted
+      provisional C to final D.
+    improvementArea: >-
+      Review Newton’s Law of Viscosity (τ = μ du/dy) vs Hooke’s Law for solids (τ = G·γ) and Rheological
+      curves (Bingham, Pseudoplastic, Dilatant).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q2
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Official Kerala PSC Final Key (045_2023 F.K.pdf) changed Provisional Key C -> Final Key D.
+        Technically, Newton’s law τ = μ(du/dy) means shear stress is proportional to deformation rate (Option
+        C), not shear strain (Option D).
+  - id: q3
+    number: 3
+    module: fluid-mechanics
+    topic: Fuel Properties — Flash & Fire Point
+    difficulty: easy
+    question: The correct statement is
+    options:
+      - Fire point is higher than the flash point
+      - Fire point is lower than the flash point
+      - There is no relation between Fire point and the flash point
+      - Sometimes Fire point is higher and some time is Flash point
+    correctIndex: 0
+    explanation: >-
+      Flash point is the lowest temperature at which vapour momentarily ignites with a test flame; fire point
+      is the higher temperature at which vapours sustain continuous burning for at least 5 seconds.
+    memoryTip: >-
+      Flash = brief spark (lower temp); Fire = continuous flame (higher temp). Alphabetically "F-l-a-s-h"
+      happens first, "F-i-r-e" lasts longer (higher).
+    improvementArea: >-
+      Revise fuel testing properties: Flash/Fire point (Pensky-Martens / Cleveland open cup), Pour point,
+      Cloud point, Cetane & Octane numbers.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q3
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q4
+    number: 4
+    module: fluid-mechanics
+    topic: Centrifugal Pump Entry
+    difficulty: easy
+    question: In a centrifugal pump the liquid enters the pump
+    options:
+      - at the centre
+      - at the top
+      - at the bottom
+      - from sides
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 0
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key (045_2023 F.K.pdf). Technically liquid enters axially at
+      the centre (impeller eye, Option A), but "from sides" created ambiguity depending on pump casing
+      orientation.
+    memoryTip: >-
+      Concept check: Liquid always enters a centrifugal pump at the impeller EYE (centre) and exits radially
+      at the periphery.
+    improvementArea: 'Review centrifugal pump components: suction eye, impeller vanes, volute casing, diffuser, and priming.'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q4
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option A.
+  - id: q5
+    number: 5
+    module: fluid-mechanics
+    topic: Fluid Kinematics — Flow Classification
+    difficulty: easy
+    question: The type of flow in which the velocity at any given time does not change with respect to space is called
+    options:
+      - Uniform flow
+      - Compressible flow
+      - Steady flow
+      - Rotational flow
+    correctIndex: 0
+    explanation: >-
+      Uniform flow means velocity does not change with respect to space (∂V/∂s = 0 at a given instant). Steady
+      flow means velocity does not change with respect to time (∂V/∂t = 0 at a given point).
+    memoryTip: S for Space -> Uniform (same everywhere in space); T for Time -> sTeady (same over time).
+    improvementArea: >-
+      Distinguish all flow pairs: Steady vs Unsteady (time), Uniform vs Non-uniform (space), Laminar vs
+      Turbulent (Re), Rotational vs Irrotational.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q5
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q6
+    number: 6
+    module: fluid-mechanics
+    topic: Venturimeter vs Orifice Plate
+    difficulty: easy
+    question: A venturimeter is preferred to an orifice plate because
+    options:
+      - It is cheaper
+      - It is easy to install
+      - Energy loss is less
+      - It has very high life
+    correctIndex: 2
+    explanation: >-
+      A venturimeter has a smooth converging throat and gradual diverging cone that recovers most of the
+      pressure head, giving very low permanent head/energy loss (Cd ≈ 0.98) compared to a sharp-edged orifice
+      plate (Cd ≈ 0.62).
+    memoryTip: >-
+      Orifice = cheap & easy to install, high energy loss. Venturi = expensive & longer, but LOW energy loss
+      (high Cd).
+    improvementArea: Compare Venturimeter, Orifice meter, Rotameter, and Pitot tube on cost, Cd, and head loss.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q6
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q7
+    number: 7
+    module: fluid-mechanics
+    topic: Open Channel — Hydraulic Radius
+    difficulty: easy
+    question: Hydraulic radius of a Notch is equal to
+    options:
+      - Area divided by the square of wetted perimeter
+      - Area divided by the wetted perimeter
+      - Wetted perimeter divided by area
+      - Square root of area
+    correctIndex: 1
+    explanation: >-
+      Hydraulic radius (hydraulic mean depth) R = A / P, where A is the wetted cross-sectional flow area and P
+      is the wetted perimeter (in QP 045/2023, "Notch" is used in the open-channel cross-section sense).
+    memoryTip: 'R = A / P ("Area over Perimeter"). Note: For a full circular pipe of diameter D, R = (πD²/4)/(πD) = D/4.'
+    improvementArea: >-
+      Revise open-channel parameters: Hydraulic radius (A/P), Hydraulic depth (A/T), and most economical
+      rectangular/trapezoidal sections.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q7
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q8
+    number: 8
+    module: fluid-mechanics
+    topic: Chezy’s Formula Units
+    difficulty: medium
+    question: The unit of Chezy's constant 'C' in the Chezy's formula is
+    options:
+      - m/s
+      - m/s²
+      - m²/s
+      - m½/s
+    correctIndex: 3
+    explanation: >-
+      Chezy’s formula is V = C·√(R·i), where V is velocity (m/s), R is hydraulic radius (m), and i is
+      dimensionless bed slope. Solving for C: C = (m/s) / m½ = m½/s.
+    memoryTip: 'Derive in 3 seconds: V = C·√(R·i) -> m/s = C·m½ -> divide by m½ -> C = m½/s.'
+    improvementArea: Practice dimensional derivation for Chezy’s C (m½/s) and Manning’s n (s/m^(1/3)).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q8
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q9
+    number: 9
+    module: fluid-mechanics
+    topic: Major vs Minor Pipe Losses
+    difficulty: easy
+    question: Which of the following head loss is significant in a pipe flow?
+    options:
+      - Loss of head due to gradual contraction
+      - Loss of head due to friction
+      - Loss of head due to sudden enlargement
+      - Loss of head due to sudden contraction
+    correctIndex: 1
+    explanation: >-
+      Friction along the pipe length (Darcy-Weisbach hf = fLV²/(2gD)) is the Major Head Loss in long
+      pipelines; sudden enlargement, contraction, bends, and valves are Minor Losses.
+    memoryTip: Major loss = Friction (Darcy-Weisbach). Everything else (fittings, bends, expansions) = Minor loss.
+    improvementArea: >-
+      Revise Darcy-Weisbach equation (hf = 4fLV²/2gD vs fLV²/2gD notation) and Borda-Carnot sudden expansion
+      loss (V₁ - V₂)²/2g.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q9
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q10
+    number: 10
+    module: fluid-mechanics
+    topic: Hydraulic Turbines Classification
+    difficulty: easy
+    question: Which relation is incorrect?
+    options:
+      - Pelton Turbine – Impulse Turbine
+      - Francis Turbine – Impulse Turbine
+      - Kaplan Turbine – Reaction Turbine
+      - Francis Turbine – Reaction Turbine
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 1
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key. Francis is a mixed-flow Reaction turbine, so Option B
+      ("Francis – Impulse") was the intended incorrect statement (provisional key B).
+    memoryTip: >-
+      Impulse = Pelton (tangential, high head). Reaction = Francis (mixed, medium head) & Kaplan (axial, low
+      head).
+    improvementArea: >-
+      Memorize turbine head/specific speed order: Pelton (high H, low Ns) -> Francis (medium) -> Kaplan (low
+      H, high Ns).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q10
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option B.
+  - id: q11
+    number: 11
+    module: thermal-engineering
+    topic: First Law of Thermodynamics
+    difficulty: easy
+    question: 'The energy of the isolated system is always a constant, which is given by:'
+    options:
+      - Zeroth law of thermodynamics
+      - First law of thermodynamics
+      - Second law of thermodynamics
+      - Third law of thermodynamics
+    correctIndex: 1
+    explanation: >-
+      The First Law of Thermodynamics expresses conservation of energy: energy can neither be created nor
+      destroyed, so total energy of an isolated system remains constant (δQ = dU + δW).
+    memoryTip: >-
+      0th = Thermal equilibrium (Temperature); 1st = Conservation of Energy; 2nd = Direction & Entropy; 3rd =
+      Absolute zero entropy.
+    improvementArea: Review the core statement and physical quantity defined by each of the 4 Thermodynamic Laws.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q11
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q12
+    number: 12
+    module: thermal-engineering
+    topic: Thermodynamic Cycle Definition
+    difficulty: easy
+    question: >-
+      A series of operations, which takes place in a certain order and restore the initial conditions at the
+      end, is known as
+    options:
+      - Reversible cycle
+      - Irreversible cycle
+      - Thermodynamic cycle
+      - None of these
+    correctIndex: 2
+    explanation: >-
+      Any sequence of thermodynamic processes returning the working substance to its initial state (initial
+      pressure, volume, temperature) constitutes a thermodynamic cycle (∮dU = 0, ∮δQ = ∮δW).
+    memoryTip: Return to initial state = Cycle (whether reversible or irreversible).
+    improvementArea: 'Understand state functions (point functions: U, H, S) vs path functions (Q, W) around a closed cycle.'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q12
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q13
+    number: 13
+    module: thermal-engineering
+    topic: Air Compressor Work — Isothermal vs Adiabatic
+    difficulty: medium
+    question: The most efficient method of compressing air is to compress it
+    options:
+      - Adiabatically
+      - Isentropically
+      - Isothermally
+      - Isochorically
+    correctIndex: 2
+    explanation: >-
+      On a P-V diagram, the isothermal curve (PV = C) has the smallest slope and encloses the minimum
+      compression work area between P₁ and P₂ compared to polytropic or isentropic (PV^γ = C) compression.
+    memoryTip: >-
+      Isothermal compression needs MINIMUM work (use intercooling in multi-stage compressors to approach
+      isothermal!).
+    improvementArea: >-
+      Revise multi-stage reciprocating compressor intercooling conditions (P₂ = √(P₁·P₃)) and volumetric
+      efficiency.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q13
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q14
+    number: 14
+    module: thermal-engineering
+    topic: Kelvin Temperature Scale
+    difficulty: easy
+    question: 1°C is equal to
+    options:
+      - 273.15 K
+      - 274.15 K
+      - 283.15 K
+      - 263.15 K
+    correctIndex: 1
+    explanation: T(K) = t(°C) + 273.15. For t = 1°C, T = 1 + 273.15 = 274.15 K.
+    memoryTip: >-
+      Read carefully: 0°C = 273.15 K, so 1°C = 274.15 K! (Note: a temperature *difference* of 1°C equals 1 K,
+      but the temperature value 1°C equals 274.15 K).
+    improvementArea: >-
+      Avoid rushing simple unit questions — verify whether the prompt asks for an absolute reading (1°C) or a
+      ΔT interval.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q14
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q15
+    number: 15
+    module: thermal-engineering
+    topic: Clausius Statement — Second Law
+    difficulty: easy
+    question: Which of the following devices complies with the Clausius statement of the second law of thermodynamics?
+    options:
+      - Closed-cycle gas turbine
+      - Internal combustion engine
+      - Steam power plant
+      - Domestic refrigerator
+    correctIndex: 3
+    explanation: >-
+      Clausius statement relates to reversed heat engines (refrigerators and heat pumps): heat cannot
+      spontaneously flow from a cold body to a hot body without external work input.
+    memoryTip: >-
+      Kelvin-Planck = Heat Engines (work-producing: turbine, IC engine, steam plant). Clausius = Refrigerators
+      & Heat Pumps (work-absorbing).
+    improvementArea: 'Review COP of Refrigerator vs Heat Pump: COP_HP = COP_Ref + 1.'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q15
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q16
+    number: 16
+    module: thermal-engineering
+    topic: Carnot Cycle Processes
+    difficulty: easy
+    question: Carnot cycle consists of
+    options:
+      - Two constant volume & two isentropic processes
+      - Two isothermal and two isentropic processes
+      - Two constant pressure and two isentropic processes
+      - One constant volume, one constant pressure and two isentropic processes
+    correctIndex: 1
+    explanation: >-
+      The ideal reversible Carnot cycle consists of: (1) Reversible isothermal heat addition, (2) Reversible
+      adiabatic (isentropic) expansion, (3) Reversible isothermal heat rejection, (4) Reversible adiabatic
+      (isentropic) compression.
+    memoryTip: >-
+      Match the 4 cycles: Carnot = 2 Isothermal + 2 Isentropic; Otto = 2 Const-V + 2 Isentropic; Diesel = 1
+      Const-P + 1 Const-V + 2 Isentropic.
+    improvementArea: Compare P-V and T-S diagrams of Carnot, Otto, Diesel, Dual, and Brayton (Joule) cycles.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q16
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q17
+    number: 17
+    module: thermal-engineering
+    topic: IC Engine Mechanical Efficiency
+    difficulty: easy
+    question: The ratio of brake power to indicated power of an I.C. engine is called
+    options:
+      - Mechanical efficiency
+      - Thermal efficiency
+      - Volumetric efficiency
+      - Relative efficiency
+    correctIndex: 0
+    explanation: >-
+      Mechanical efficiency η_mech = Brake Power (BP) / Indicated Power (IP), accounting for friction and
+      pumping losses (FP = IP - BP).
+    memoryTip: BP is at the shaft/brake; IP is inside the cylinder. η_mech = BP / IP (always < 100%, typically 80–90%).
+    improvementArea: >-
+      Memorize all 4 IC engine efficiencies: Mechanical (BP/IP), Indicated Thermal, Brake Thermal, and
+      Volumetric.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q17
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q18
+    number: 18
+    module: thermal-engineering
+    topic: Morse Test on Multi-Cylinder Engines
+    difficulty: easy
+    question: Morse test in Multi-cylinder engines is used to determine
+    options:
+      - Volumetric efficiency
+      - Brake thermal efficiency
+      - Indicated power
+      - Brake power
+    correctIndex: 2
+    explanation: >-
+      By cutting off cylinders one at a time at constant RPM and measuring the drop in Brake Power, the Morse
+      test determines Indicated Power (IP) and Friction Power of a multi-cylinder IC engine.
+    memoryTip: Morse test cuts cylinders one-by-one to isolate IP of each cylinder (ΔBP = IP_i).
+    improvementArea: >-
+      Revise IC engine test procedures: Morse test (multi-cylinder IP), Willan’s line (CI FP),
+      Rope/Hydraulic/Eddy-current dynamometers (BP).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q18
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q19
+    number: 19
+    module: thermal-engineering
+    topic: Thermal Conductivity of Metals
+    difficulty: medium
+    question: Thermal conductivity of copper with rise in temperature
+    options:
+      - Decreases
+      - Increases
+      - Remains constant
+      - None of these
+    correctIndex: 0
+    explanation: >-
+      In pure metals like copper, heat is transported mainly by free electrons. Higher temperature increases
+      lattice vibrations (phonon scattering), impeding electron flow and decreasing thermal conductivity k
+      (except aluminum slightly up to a range; gases increase with T).
+    memoryTip: >-
+      Pure Metals (Copper): Hotter -> more electron scattering -> k DECREASES. Gases: Hotter -> faster
+      molecules -> k INCREASES.
+    improvementArea: Review thermal conductivity variation with temperature for metals, non-metals, liquids, and gases.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q19
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q20
+    number: 20
+    module: thermal-engineering
+    topic: Heat Transfer — Natural Convection
+    difficulty: easy
+    question: >-
+      By which of the following modes of heat transfer, heat is mainly transferred from an insulated pipe to
+      the surrounding still air?
+    options:
+      - Conduction
+      - Radiation
+      - Forced convection
+      - Natural convection
+    correctIndex: 3
+    explanation: >-
+      Without a fan or wind ("surrounding still air"), warm air near the pipe outer surface becomes less dense
+      and rises due to buoyancy, transferring heat primarily by natural (free) convection.
+    memoryTip: '"Still air" = no blower -> Natural (Free) convection. Blower/fan = Forced convection.'
+    improvementArea: >-
+      Revise Nusselt, Prandtl, Grashof (natural convection), and Reynolds (forced convection) dimensionless
+      numbers.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q20
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q21
+    number: 21
+    module: machine-elements-boilers
+    topic: Hydrostatic vs Hydrodynamic Bearings
+    difficulty: medium
+    question: >-
+      A sliding bearing which can support steady loads without any relative motion between the journal and the
+      bearing is called
+    options:
+      - Zero film bearing
+      - Boundary lubricated bearing
+      - Hydrodynamic lubricated bearing
+      - Hydrostatic lubricated bearing
+    correctIndex: 3
+    explanation: >-
+      In a hydrostatic bearing, an external high-pressure pump supplies pressurized lubricant to separate the
+      journal and bearing even at zero speed (no relative motion required), unlike hydrodynamic bearings which
+      generate pressure via shaft rotation.
+    memoryTip: >-
+      Hydro-STATIC = pressurized oil fed externally even when STATIC (zero motion). Hydro-DYNAMIC = needs
+      dynamic rotation to build oil wedge.
+    improvementArea: Review journal bearing lubrication regimes (boundary, mixed, hydrodynamic, hydrostatic).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q21
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q22
+    number: 22
+    module: machine-elements-boilers
+    topic: Gudgeon / Piston Pin Bearings
+    difficulty: medium
+    question: The piston pin bearings in heavy duty diesel engines are
+    options:
+      - Needle roller bearing
+      - Tapered roller bearing
+      - Collar bearing
+      - Cylindrical roller bearing
+    correctIndex: 0
+    explanation: >-
+      Needle roller bearings have small-diameter rollers (length ≥ 4× diameter) giving high radial load
+      capacity within very tight radial space around the piston pin (small end of connecting rod).
+    memoryTip: Tight radial space + oscillating heavy load (piston pin / U-joint) = Needle roller bearing!
+    improvementArea: >-
+      Know bearing applications: Ball (radial + light thrust), Tapered roller (wheel hubs, axle), Needle
+      roller (piston pin, gearbox layshaft).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q22
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q23
+    number: 23
+    module: machine-elements-boilers
+    topic: Flywheel Hub Proportions
+    difficulty: medium
+    question: The diameter of the hub of the flywheel is usually taken as
+    options:
+      - Equal to the diameter of the shaft
+      - Twice the diameter of the shaft
+      - Three times the diameter of the shaft
+      - Four times the diameter of the shaft
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 1
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key. Standard machine design empirical rule takes flywheel
+      hub diameter ≈ 2d (twice shaft diameter, Option B, provisional key), with hub length ≈ 2d to 2.5d.
+    memoryTip: 'Standard empirical rule: Hub outer diameter ≈ 2 × shaft diameter (d).'
+    improvementArea: >-
+      Revise flywheel design proportions (hub diameter 2d, rim thickness, coefficient of fluctuation of
+      energy).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q23
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option B.
+  - id: q24
+    number: 24
+    module: machine-elements-boilers
+    topic: Spur Gear Module Formula
+    difficulty: easy
+    question: A spur gear with pitch circle diameter D has number of teeth T. The module m is
+    options:
+      - D/T
+      - T/D
+      - πD/T
+      - D·T
+    correctIndex: 0
+    explanation: >-
+      Module m = Pitch Circle Diameter / Number of Teeth = D / T (in mm). Note: Diametral pitch Pd = T / D
+      (inverse of module), and Circular pitch Pc = πD / T = πm.
+    memoryTip: >-
+      m = D / T ("Diameter divided by Teeth"). Diametral pitch is upside down (T/D). Circular pitch = π·m =
+      πD/T.
+    improvementArea: 'Memorize gear relations: m = D/T, Pc = πm, centre distance = m(T₁+T₂)/2, and velocity ratio.'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q24
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q25
+    number: 25
+    module: machine-elements-boilers
+    topic: Lewis Equation for Spur Gears
+    difficulty: medium
+    question: Lewis equation in a spur gear is used to find the
+    options:
+      - Tensile stress in bending
+      - Shear stress
+      - Compressive stress in bending
+      - Fatigue stress
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 2
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key. Lewis beam-strength equation models a gear tooth as a
+      cantilever beam subjected to tangential load, inducing bending stress (both tensile on the loaded fillet
+      and compressive on the opposite side), causing Option A vs C conflict.
+    memoryTip: Lewis equation treats each gear tooth as a CANTILEVER BEAM for bending stress (Wt = σb · b · π · m · y).
+    improvementArea: Revise Lewis form factor (y), dynamic tooth load (Barth/Buckingham), and gear wear strength.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q25
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option C.
+  - id: q26
+    number: 26
+    module: machine-elements-boilers
+    topic: Bearing Characteristic Number
+    difficulty: medium
+    question: >-
+      If Z is the absolute viscosity of the lubricant in kg/m·s, N is the speed of the journal in rpm and p is
+      the bearing pressure in N/mm², then the bearing characteristic number is
+    options:
+      - ZN/p
+      - Zp/N
+      - Z/pN
+      - pN/Z
+    correctIndex: 0
+    explanation: >-
+      The dimensionless McKee / bearing characteristic number in journal bearing design is ZN/p (viscosity ×
+      speed / bearing pressure), plotted on the x-axis against friction coefficient μ.
+    memoryTip: >-
+      Remember "Zee-N-over-P" (ZN/p): faster speed (N) and thicker oil (Z) lift the shaft; higher load
+      pressure (p) pushes it down.
+    improvementArea: >-
+      Study the ZN/p friction curve (boundary -> mixed -> thick-film hydrodynamic lubrication) and Sommerfeld
+      number.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q26
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q27
+    number: 27
+    module: machine-elements-boilers
+    topic: Gear Terminology — Backlash
+    difficulty: easy
+    question: The difference between the tooth space and the thickness, as measured along the pitch circle is
+    options:
+      - Tooth depth
+      - Clearance
+      - Backlash
+      - Total depth
+    correctIndex: 2
+    explanation: >-
+      Backlash is the tangential play: Tooth space minus Tooth thickness measured along the pitch circle.
+      (Clearance is radial gap: dedendum minus addendum of mating gear).
+    memoryTip: >-
+      Backlash = along the pitch circle (horizontal/circumferential gap = Space - Thickness). Clearance =
+      radial gap (Dedendum - Addendum).
+    improvementArea: >-
+      Revise all gear circle definitions: addendum, dedendum, working depth, whole depth, clearance, backlash,
+      pressure angle.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q27
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q28
+    number: 28
+    module: machine-elements-boilers
+    topic: Material Properties
+    difficulty: medium
+    question: >-
+      In which property of steel has the ability to resist breaking rather than the ability to absorb energy
+      during deformation?
+    options:
+      - Machinability
+      - Hardness
+      - Toughness
+      - Malleability
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 2
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key due to unclear phrasing ("resist breaking rather than
+      absorb energy" mixes fracture strength/brittleness/toughness concepts).
+    memoryTip: >-
+      Toughness = area under full stress-strain curve (energy absorbed before fracture). Resilience = elastic
+      energy only.
+    improvementArea: >-
+      Review mechanical properties: Elasticity, Plasticity, Ductility, Malleability, Toughness (Izod/Charpy),
+      Hardness (Brinell/Rockwell).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q28
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option C.
+  - id: q29
+    number: 29
+    module: machine-elements-boilers
+    topic: Watt Governor Height Formula
+    difficulty: medium
+    question: >-
+      If N is the speed of the arm and ball about the spindle axle, then the height of a Watt's governor is
+      equal to
+    options:
+      - 8.95/N² m
+      - 89.5/N² m
+      - 895/N² m
+      - 8950/N² m
+    correctIndex: 2
+    explanation: For a simple Watt governor, h = g / ω² = 9.81 / (2πN/60)² = 895 / N² metres.
+    memoryTip: 'Memorize "895 / N²" metres! Quick check at N = 30 rpm: h = 895/900 ≈ 1 m. (9.81 × 3600 / 4π² ≈ 895).'
+    improvementArea: Review Watt, Porter, Proell, and Hartnell governors (isochronism, hunting, sensitivity, stability).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q29
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q30
+    number: 30
+    module: machine-elements-boilers
+    topic: Boiler Mountings — Fusible Plug
+    difficulty: easy
+    question: >-
+      A device used to put off fire in the furnace of the boiler when the level of the water in the boiler
+      falls to an unsafe limit is called
+    options:
+      - Blow off cock
+      - Super heater
+      - Fusible plug
+      - Economiser
+    correctIndex: 2
+    explanation: >-
+      A fusible plug (mounted over the furnace crown plate) contains a low-melting-point alloy that melts when
+      water drops below safe level and exposes it to hot flue gases, allowing steam/water to extinguish the
+      fire.
+    memoryTip: >-
+      Fusible plug = safety fuse that MELTS to drown the fire. Note: Blow-off cock drains mud/water;
+      Economiser/Superheater are accessories (efficiency), not safety mountings.
+    improvementArea: >-
+      Separate Boiler Mountings (safety/mandatory: safety valve, water level indicator, fusible plug, pressure
+      gauge) from Accessories (economiser, superheater, air preheater).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q30
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q31
+    number: 31
+    module: strength-of-materials
+    topic: Young’s Modulus of Elasticity
+    difficulty: easy
+    question: Modulus of elasticity is the ratio of
+    options:
+      - Stress to strain
+      - Deformation to original length
+      - Stress to original length
+      - Strain to original length
+    correctIndex: 0
+    explanation: >-
+      By Hooke’s Law (within the proportional limit), Young’s Modulus of Elasticity E = Direct Stress (σ) /
+      Linear Strain (ε).
+    memoryTip: E = σ / ε ("Stress over Strain"). Unit is N/m² (Pa) or GPa because strain is dimensionless.
+    improvementArea: >-
+      Revise stress-strain curve landmarks: proportional limit, elastic limit, upper/lower yield point, UTS,
+      breaking point.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q31
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q32
+    number: 32
+    module: strength-of-materials
+    topic: Poisson’s Ratio Definition
+    difficulty: easy
+    question: The ratio of lateral strain to the linear strain is
+    options:
+      - Modulus of elasticity
+      - Modulus of rigidity
+      - Bulk modulus
+      - Poisson's ratio
+    correctIndex: 3
+    explanation: >-
+      Poisson’s ratio (μ or 1/m) = - (Lateral strain) / (Linear/longitudinal strain). For most engineering
+      metals μ lies between 0.25 and 0.35 (max theoretical 0.5 for incompressible materials like rubber).
+    memoryTip: >-
+      Lateral / Linear = Poisson’s ratio (μ). Range for engineering materials: 0 to 0.5 (cork ≈ 0, steel ≈
+      0.3, rubber ≈ 0.5).
+    improvementArea: Memorize standard μ values and the three relations linking E, G, K, and μ.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q32
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q33
+    number: 33
+    module: strength-of-materials
+    topic: Thermal Stress in Tapered Bar
+    difficulty: hard
+    question: The maximum thermal stress in a circular tapering section is
+    options:
+      - Directly proportional to the bigger diameter
+      - Directly proportional to the smaller diameter
+      - Inversely proportional to the bigger diameter
+      - Inversely proportional to the smaller diameter
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 0
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key. For a constrained tapering bar of diameters D₁ and D₂,
+      free thermal expansion ΔL = α·ΔT·L is suppressed by force P, where σ_max = P / A_min = E·α·ΔT·(D_big /
+      D_small) — proportional to D_big AND inversely proportional to D_small (so both A and D are partially
+      true!).
+    memoryTip: >-
+      Concept: Force P is constant along the bar, so max stress always occurs at the SMALLEST cross-section
+      (σ_max = E·α·ΔT·(D/d)).
+    improvementArea: Practice thermal stress problems for uniform, stepped, and composite (brass-steel) bars.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q33
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option A.
+  - id: q34
+    number: 34
+    module: strength-of-materials
+    topic: Friction Circle of Shaft
+    difficulty: medium
+    question: The radius of the circle for a shaft of radius (r) rotating in a bearing is
+    options:
+      - r·sin θ
+      - r·cos θ
+      - r·tan θ
+      - r·cot θ
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 0
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key because the word "friction" was omitted ("radius of the
+      friction circle"). For angle of friction φ, friction circle radius = r·sin φ (≈ r·tan φ for small φ).
+    memoryTip: Radius of FRICTION circle = r · sin φ (where tan φ = μ).
+    improvementArea: >-
+      Review friction in journal bearings, collar bearings, and flat pivot bearings (uniform pressure vs
+      uniform wear theory).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q34
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option A.
+  - id: q35
+    number: 35
+    module: strength-of-materials
+    topic: Centroid of Equilateral Triangle
+    difficulty: medium
+    question: The centre of gravity of an equilateral triangle with each side (a) is ______ from any of the sides.
+    options:
+      - a·√3/2
+      - a·√2/3
+      - a/(2√3)
+      - a/(3√3)
+    correctIndex: 2
+    explanation: >-
+      Height of an equilateral triangle of side a is h = (√3/2)·a. The centroid lies at h/3 from any side:
+      y_bar = (1/3)·(√3/2)·a = a / (2√3).
+    memoryTip: 'Height = (√3/2)·a. Divide by 3: (√3 / 6)·a = a / (2√3)! Always remember h/3 from base.'
+    improvementArea: Memorize centroid locations for triangle (h/3), semicircle (4R/3π), quarter-circle, and cone (h/4).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q35
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q36
+    number: 36
+    module: strength-of-materials
+    topic: Moment of Inertia of Triangle
+    difficulty: medium
+    question: >-
+      The moment of inertia of a triangular section base (b) height (h) about an axis passing through its
+      centre of gravity and parallel to the base is given by the relation
+    options:
+      - bh³/12
+      - bh³/24
+      - bh³/36
+      - bh³/48
+    correctIndex: 2
+    explanation: >-
+      For a triangle of base b and height h: I_CG (centroidal axis parallel to base) = bh³/36; I_base (along
+      base) = bh³/12.
+    memoryTip: >-
+      Rectangle: I_CG = bh³/12, I_base = bh³/3. Triangle: multiply denominator by 3 -> I_CG = bh³/36, I_base =
+      bh³/12.
+    improvementArea: Practice Parallel Axis Theorem (I = I_CG + A·d²) and Perpendicular Axis Theorem (Iz = Ix + Iy).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q36
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q37
+    number: 37
+    module: strength-of-materials
+    topic: Bending Moment — Simply Supported UDL
+    difficulty: easy
+    question: The bending moment at the centre of a simply supported beam carrying a uniformly distributed load is
+    options:
+      - wl
+      - wl/2
+      - wl²/4
+      - wl²/8
+    correctIndex: 3
+    explanation: >-
+      For a simply supported beam of span l with UDL w per unit length, reactions are wl/2 and maximum bending
+      moment at mid-span is M_max = wl²/8 (parabolic BMD).
+    memoryTip: >-
+      Simply Supported: Point load at centre = WL/4; UDL = wL²/8. Cantilever: Point load at free end = WL; UDL
+      = wL²/2.
+    improvementArea: Memorize SFD/BMD shapes and max BM & deflection formulas for Cantilever and Simply Supported beams.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q37
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q38
+    number: 38
+    module: strength-of-materials
+    topic: Riveted Joint Shearing Strength
+    difficulty: easy
+    question: >-
+      If the diameter of a rivet is (d) and the safe permissible shear stress for the rivet material is (T),
+      then the shearing value Ps is equal to
+    options:
+      - (π/8)·d²·T
+      - (π/4)·d²·T
+      - (π/36)·d²·T
+      - (π/16)·d²·T
+    correctIndex: 1
+    explanation: >-
+      In single shear, the cross-sectional area of one rivet is A = (π/4)d², so the shearing strength per
+      rivet is Ps = (π/4)·d²·τ.
+    memoryTip: Single shear = Area × Shear stress = (π/4)d²·T. Double shear multiplies by 2 (or 1.875 per IBR).
+    improvementArea: >-
+      Review all 3 failure modes of riveted joints: tearing Pt = (p-d)·t·σt, shearing Ps, and crushing Pc =
+      d·t·σc.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q38
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q39
+    number: 39
+    module: strength-of-materials
+    topic: Strength of Fillet Weld
+    difficulty: easy
+    question: >-
+      If the area of the weld is (A) and the permissible stress in the fillet is (σ), then the strength of a
+      fillet weld (P) is
+    options:
+      - A·σ
+      - A/σ
+      - 2A·σ
+      - σ/A
+    correctIndex: 0
+    explanation: >-
+      Weld load capacity equals throat area multiplied by permissible stress: P = A × σ (where throat area A =
+      throat thickness × weld length = 0.707·s·l).
+    memoryTip: Force = Area × Stress (P = A·σ). Remember throat thickness of 45° fillet weld = s·sin45° = 0.707·s.
+    improvementArea: Revise parallel vs transverse fillet weld failure plane and throat thickness formula.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q39
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q40
+    number: 40
+    module: strength-of-materials
+    topic: Spring Stiffness Definition
+    difficulty: easy
+    question: The load required to produce a unit deformation in a spring is called
+    options:
+      - Torsion of spring
+      - Stiffness of spring
+      - Bending of spring
+      - Deflection of spring
+    correctIndex: 1
+    explanation: >-
+      Spring stiffness (spring rate) k = W / δ (N/mm), i.e., load per unit deflection. For a close-coiled
+      helical spring, k = Gd⁴ / (8D³n).
+    memoryTip: 'k = Load / Deflection = unit-deflection load. Note: Cutting a spring in half DOUBLES its stiffness!'
+    improvementArea: >-
+      Review series (1/k = 1/k₁ + 1/k₂) vs parallel (k = k₁ + k₂) springs and leaf spring stress/deflection
+      formulas.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q40
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q41
+    number: 41
+    module: engine-systems
+    topic: Two-Stroke Engine Porting
+    difficulty: easy
+    question: The two-stroke cycle engine
+    options:
+      - One suction valve and one exhaust valve operated by two cams
+      - Only ports covered and uncovered by piston to effect charging and exhausting
+      - One suction valve and one exhaust valve operated by one cam
+      - None of the above
+    correctIndex: 1
+    explanation: >-
+      A conventional 2-stroke SI engine uses inlet, transfer, and exhaust ports cut into the cylinder wall,
+      opened and closed by piston movement rather than cam-operated poppet valves.
+    memoryTip: 2-stroke = Ports + Piston acts as valve (no camshaft/poppet valves in classic petrol 2T).
+    improvementArea: >-
+      Compare 2-stroke vs 4-stroke engines on scavenging, port timing, lubrication (mist/petroil), and thermal
+      load.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q41
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q42
+    number: 42
+    module: engine-systems
+    topic: SI Ignition Distributor Function
+    difficulty: easy
+    question: In SI engine, to obtain required firing order
+    options:
+      - Battery is installed
+      - Ignition Coil is installed
+      - Distributor is installed
+      - Carburettor is installed
+    correctIndex: 2
+    explanation: >-
+      The distributor rotor directs high-voltage pulses from the ignition coil secondary winding to each spark
+      plug terminal in the exact firing order (e.g., 1-3-4-2).
+    memoryTip: Distributor = traffic police sending high-voltage sparks to cylinders 1-3-4-2 in sequence.
+    improvementArea: Revise distributorless ignition (DIS / coil-on-plug) and contact-breaker/capacitor ignition components.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q42
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q43
+    number: 43
+    module: engine-systems
+    topic: Four-Stroke Power Frequency
+    difficulty: easy
+    question: In 4-stroke cycle engine power is produced in
+    options:
+      - Every revolution of the crankshaft
+      - Each stroke
+      - Every alternate revolution of the crankshaft
+      - None of the above
+    correctIndex: 2
+    explanation: >-
+      A 4-stroke cycle completes Suction, Compression, Power, and Exhaust across 4 piston strokes = 2
+      crankshaft revolutions (720°), producing 1 power stroke every alternate (every second) revolution.
+    memoryTip: >-
+      4 strokes = 2 revolutions -> 1 power stroke per 2 revolutions ("every alternate revolution"). 2-stroke =
+      1 power per 1 revolution.
+    improvementArea: Remember camshaft speed = N/2 (half crankshaft speed) in 4-stroke engines.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q43
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q44
+    number: 44
+    module: engine-systems
+    topic: Piston Compression Ring Geometry
+    difficulty: medium
+    question: Which cross-section do compression rings have?
+    options:
+      - Triangular cross-section
+      - Rectangular cross-section
+      - Circular cross-section
+      - Square cross-section
+    correctIndex: 1
+    explanation: >-
+      Standard automotive piston compression rings have a rectangular cross-section (sometimes with slight
+      taper face or bevelled inside edge) to seal combustion gases and transfer heat from piston to cylinder
+      wall.
+    memoryTip: >-
+      Compression rings = Rectangular cross-section (top 2 rings); Oil control ring = slotted/scraper profile
+      (bottom ring).
+    improvementArea: >-
+      Review piston ring end-gap clearance, side clearance, ring flutter, and scraper vs compression ring
+      roles.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q44
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q45
+    number: 45
+    module: engine-systems
+    topic: Vehicle Track vs Wheelbase
+    difficulty: easy
+    question: The distance between the centres of the front wheel is called
+    options:
+      - Wheel base
+      - Axle width
+      - Turning circle
+      - Track
+    correctIndex: 3
+    explanation: >-
+      Track (wheel track) is the lateral distance between the centre planes of the wheels on the same axle
+      (left to right). Wheelbase is the longitudinal distance between front and rear axle centres.
+    memoryTip: Track = side-to-side (like train tracks!). Wheelbase = front-to-rear (the base length of the car).
+    improvementArea: >-
+      Revise chassis dimensions: Wheelbase, Front/Rear Track, Overhang, Ground Clearance, and Turning Circle
+      Radius.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q45
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q46
+    number: 46
+    module: engine-systems
+    topic: Carburettor Venturi Principle
+    difficulty: easy
+    question: The venturi in the carburettor causes the
+    options:
+      - Increase of air velocity
+      - Increase of manifold vacuum
+      - Decrease of air velocity
+      - Decrease of fuel flow
+    correctIndex: 0
+    explanation: >-
+      By continuity (A₁V₁ = A₂V₂) and Bernoulli’s principle, the narrowed throat of the venturi increases air
+      velocity, dropping local static pressure below atmospheric pressure to draw fuel from the float chamber
+      jet.
+    memoryTip: Narrow throat -> Velocity UP, Pressure DOWN -> sucks fuel through main jet!
+    improvementArea: 'Review carburettor circuits: float chamber, choke, throttle valve, idling jet, accelerator pump.'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q46
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q47
+    number: 47
+    module: engine-systems
+    topic: Turbocharger Energy Source
+    difficulty: easy
+    question: The turbocharger uses ______ energy
+    options:
+      - Energy of exhaust gases
+      - Engine energy
+      - Energy from a radiator
+      - Energy from a flywheel
+    correctIndex: 0
+    explanation: >-
+      A turbocharger uses waste thermal/kinetic energy of exhaust gases to spin a turbine wheel coupled via a
+      shaft to an intake air compressor, boosting charge density. (A supercharger is mechanically driven by
+      the engine crankshaft).
+    memoryTip: >-
+      TURBO = exhaust-gas TURBine driven (free waste energy). SUPERcharger = mechanically belted to
+      crankshaft.
+    improvementArea: >-
+      Compare Turbocharger (wastegate, turbo lag, intercooler) vs Supercharger (Roots, centrifugal,
+      twin-screw).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q47
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q48
+    number: 48
+    module: engine-systems
+    topic: Cooling System Thermostat Valve
+    difficulty: easy
+    question: Thermostat valve in the cooling system controls
+    options:
+      - The flow of water
+      - The temperature of water
+      - Both (A) & (B)
+      - None of the above
+    correctIndex: 2
+    explanation: >-
+      The wax-pellet thermostat regulates coolant temperature by controlling coolant flow to the
+      radiator—staying closed during cold start for quick warm-up and opening around 80–90°C.
+    memoryTip: >-
+      Thermostat regulates BOTH: it throttles water FLOW to hold engine water TEMPERATURE in the optimal
+      80–90°C band.
+    improvementArea: >-
+      Review radiator pressure cap (raises boiling point), bypass hose, and thermosyphon vs forced circulation
+      cooling.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q48
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q49
+    number: 49
+    module: engine-systems
+    topic: Dry Sump Lubrication
+    difficulty: easy
+    question: >-
+      In the following system, lubricating oil is carried in separate tanks from where it is fed to the
+      engine.
+    options:
+      - Wet sump system
+      - Mist lubrication system
+      - Splash system
+      - Dry sump system
+    correctIndex: 3
+    explanation: >-
+      In a dry sump lubrication system (used in racing/heavy/high-tilt vehicles), oil drains into a shallow
+      sump, is scavenged by a scavenge pump to an external oil tank/cooler, and fed back by a pressure pump.
+    memoryTip: 'DRY sump = sump stays dry; oil lives in a SEPARATE external tank (2 pumps: scavenge + pressure).'
+    improvementArea: Compare Splash, Pressure/Wet Sump, Mist (2-stroke), and Dry Sump lubrication systems.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q49
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q50
+    number: 50
+    module: engine-systems
+    topic: Variable Valve Timing (VVT)
+    difficulty: easy
+    question: Which technology changes the timing of intake/exhaust valves when the engine is running?
+    options:
+      - DOHC
+      - CRDI
+      - VVT
+      - TDI
+    correctIndex: 2
+    explanation: >-
+      VVT (Variable Valve Timing) dynamically alters valve opening/closing phase (and sometimes lift)
+      according to engine RPM and load to improve low-end torque, top-end power, and emissions.
+    memoryTip: >-
+      VVT literally stands for Variable Valve Timing! (DOHC = Dual Overhead Camshaft; CRDI/TDI = diesel
+      injection).
+    improvementArea: 'Revise modern engine acronyms: VVT/VTEC, DOHC/SOHC, CRDI, MPFI, GDI, EGR.'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q50
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q51
+    number: 51
+    module: chassis-brakes
+    topic: Chassis Frame Cross Members
+    difficulty: easy
+    question: The longitudinal members of the chassis are connected by transverse members known as
+    options:
+      - Bumpers
+      - Cross member
+      - X-Member
+      - None of the above
+    correctIndex: 1
+    explanation: >-
+      Ladder-frame longitudinal side rails are tied together laterally by transverse structural beams called
+      cross members to resist torsional twisting and support powertrain/suspension mounts.
+    memoryTip: Transverse = across = Cross member! (X-member is a specific diagonal bracing used inside some frames).
+    improvementArea: >-
+      Revise vehicle chassis frame types: Conventional ladder frame, Integral/Monocoque body, Tubular space
+      frame.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q51
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q52
+    number: 52
+    module: chassis-brakes
+    topic: Chassis Side Member Loading
+    difficulty: easy
+    question: Weight of the vehicle produces in the side members of the frame
+    options:
+      - Vertical Bending
+      - Horizontal Bending
+      - Torsion
+      - All of these
+    correctIndex: 0
+    explanation: >-
+      Static weight of the engine, body, and payload acts vertically downward on the longitudinal side rails
+      supported at the axles, producing vertical bending moment (horizontal bending comes from cornering/side
+      wind; torsion from uneven bumps).
+    memoryTip: >-
+      Weight acts DOWN (vertical gravity) -> Vertical Bending! Cornering = Horizontal bending; Uneven road
+      bump = Torsion.
+    improvementArea: Review frame load cases and why side rails use C-channel / box sections.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q52
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q53
+    number: 53
+    module: chassis-brakes
+    topic: Heavy Vehicle Leaf Springs
+    difficulty: easy
+    question: The following type of spring is most commonly used for suspension in heavy vehicle
+    options:
+      - Coil Spring
+      - Quarter elliptic leaf spring
+      - Semi-elliptic leaf spring
+      - Torsion spring
+    correctIndex: 2
+    explanation: >-
+      Semi-elliptic multi-leaf springs handle heavy vertical loads while also locating the rigid axle
+      longitudinally and resisting braking/driving torque.
+    memoryTip: Trucks & buses = Semi-elliptic leaf springs (master leaf + graduated leaves + helper spring).
+    improvementArea: >-
+      Revise suspension springs (leaf, coil, torsion bar, air suspension) and telescopic shock absorber
+      damping.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q53
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q54
+    number: 54
+    module: chassis-brakes
+    topic: Recirculating Ball Steering Gear
+    difficulty: medium
+    question: In circulating ball type steering gear, the balls travel between the ball nut and ______
+    options:
+      - Worm Wheel
+      - Worm Shaft
+      - Gear Rack
+      - Steering wheel shaft
+    correctIndex: 1
+    explanation: >-
+      In a recirculating ball steering box, steel balls circulate in helical grooves between the steering worm
+      shaft and the ball nut, drastically reducing sliding friction; teeth on the nut mesh with a sector gear.
+    memoryTip: Recirculating Ball = Worm SHAFT + Ball NUT + Sector Gear (used in heavy vehicles/SUVs).
+    improvementArea: >-
+      Compare steering gears: Rack-and-pinion (cars), Recirculating ball (trucks), Worm-and-roller,
+      Cam-and-peg.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q54
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q55
+    number: 55
+    module: chassis-brakes
+    topic: Wheel Alignment — Camber Angle
+    difficulty: easy
+    question: >-
+      _______ is the tilting in or out of the front wheels from the vertical when viewed from the front of the
+      vehicle.
+    options:
+      - Caster
+      - Toe-in
+      - King-pin inclination
+      - Camber
+    correctIndex: 3
+    explanation: >-
+      Camber is the inward (negative) or outward (positive) tilt of the wheel plane from vertical when viewed
+      from the front. (Caster is kingpin tilt viewed from the side; Toe-in is viewed from the top).
+    memoryTip: FRONT view of wheel tilt = Camber ("Cam-Front"). SIDE view of kingpin = Caster. TOP view = Toe-in/out.
+    improvementArea: Master visual axes of all steering geometry angles (Camber, Caster, KPI, Toe) and tyre wear symptoms.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q55
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q56
+    number: 56
+    module: chassis-brakes
+    topic: Master Cylinder Operation
+    difficulty: medium
+    question: During braking the push rod directly operates
+    options:
+      - Residual pressure valve
+      - Secondary piston
+      - Primary piston
+      - Compensating port
+    correctIndex: 2
+    explanation: >-
+      Pressing the brake pedal pushes the push rod directly against the primary piston inside the master
+      cylinder, closing the compensating port and pressurizing hydraulic fluid (in tandem cylinders, primary
+      pressure then moves the secondary piston).
+    memoryTip: >-
+      Push rod pushes PRIMARY piston FIRST ("1st in line = Primary"). Residual pressure valve sits at the
+      outlet end.
+    improvementArea: >-
+      Trace master cylinder parts in order: Push rod -> Primary piston -> Primary cup -> Bypass/Compensating
+      port -> Return spring -> Check/Residual valve.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q56
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q57
+    number: 57
+    module: chassis-brakes
+    topic: Tyre Aspect Ratio Coding
+    difficulty: easy
+    question: If a tyre is designated as 175/65 R14 82 S, then the aspect ratio for the tyre is
+    options:
+      - '82'
+      - '175'
+      - '65'
+      - '14'
+    correctIndex: 2
+    explanation: >-
+      In 175/65 R14 82 S: 175 = section width (mm); 65 = aspect ratio (height is 65% of width); R = Radial; 14
+      = rim diameter (in); 82 = load index; S = speed rating (180 km/h).
+    memoryTip: The number right after the slash ("/") is ALWAYS the Aspect Ratio (175/65 -> 65%).
+    improvementArea: Decode every segment of metric tyre markings including load index and speed symbols (S, T, H, V, W).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q57
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q58
+    number: 58
+    module: chassis-brakes
+    topic: Master Cylinder Primary Function
+    difficulty: easy
+    question: The main function of a master cylinder is to
+    options:
+      - Ensure that all the wheel brakes are supplied with the same amount of fluid pressure
+      - Convert brake pedal force into hydraulic pressure
+      - Adjust the extent of brake pedal free play
+      - Boost the force applied to brake pedal
+    correctIndex: 1
+    explanation: >-
+      The master cylinder acts as the hydraulic pressure generator converting mechanical pedal force into
+      hydraulic fluid pressure transmitted via brake lines to wheel cylinders/calipers. (Vacuum/hydraulic
+      booster boosts pedal force).
+    memoryTip: >-
+      Master cylinder = Mechanical force -> Hydraulic pressure. Brake booster = multiplies pedal force. Wheel
+      cylinder = Hydraulic pressure -> Shoe force.
+    improvementArea: Distinguish roles of Brake Booster, Master Cylinder, Proportioning Valve, and Wheel Cylinder.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q58
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q59
+    number: 59
+    module: chassis-brakes
+    topic: Parking / Hand Brake Actuation
+    difficulty: easy
+    question: The parking brake generally acts on
+    options:
+      - Rear wheels
+      - Front wheels
+      - Front and rear wheels
+      - Differential
+    correctIndex: 0
+    explanation: >-
+      Mechanical/cable-operated parking (emergency) brakes normally actuate only the rear wheel brakes (either
+      drum shoes or rear caliper parking mechanism), independent of the hydraulic service brakes.
+    memoryTip: Handbrake = cable-operated on REAR wheels only (keeps mechanical backup even if hydraulic lines fail).
+    improvementArea: Revise drum vs disc brake mechanics (leading/trailing shoes, self-energizing action, air brakes, ABS).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q59
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q60
+    number: 60
+    module: chassis-brakes
+    topic: Leaf Spring Shackle Purpose
+    difficulty: easy
+    question: The ______ allows for changes in the length of the leaf spring as it bends.
+    options:
+      - Spring hanger
+      - Clamp bolt
+      - Spring centre bolt
+      - Shackle
+    correctIndex: 3
+    explanation: >-
+      When a curved semi-elliptic leaf spring deflects under load, it flattens and its eye-to-eye chord length
+      increases. A swinging shackle at one end accommodates this length change without binding.
+    memoryTip: Shackle = swinging link at one end that lets the leaf spring flatten & grow longer over bumps!
+    improvementArea: >-
+      Review leaf spring parts: master leaf, rebound clips, centre bolt, U-bolts, fixed hanger, and swinging
+      shackle.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q60
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q61
+    number: 61
+    module: transmission-electrical
+    topic: Clutch Location in Powertrain
+    difficulty: easy
+    question: Where is the clutch located?
+    options:
+      - Between transmission and engine
+      - Between transmission and rear axle
+      - Between transmission and propeller shaft
+      - Between transmission and differential
+    correctIndex: 0
+    explanation: >-
+      The clutch assembly is bolted to the engine flywheel between the engine crankshaft and the gearbox
+      (transmission) input shaft to smoothly engage/disengage drive.
+    memoryTip: >-
+      Order from front to back: Engine -> Flywheel -> CLUTCH -> Gearbox -> Propeller shaft -> Differential ->
+      Rear axle.
+    improvementArea: Revise single-plate, multi-plate, diaphragm, centrifugal, and electromagnetic clutches.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q61
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q62
+    number: 62
+    module: transmission-electrical
+    topic: Cone Clutch Semi-Cone Angle
+    difficulty: medium
+    question: Which of the following is the disadvantage of the cone clutch?
+    options:
+      - It is silent in operation
+      - It becomes difficult to disengage the clutch when the cone angle is less than 20°
+      - The normal force on the contact surface is larger than the axial force
+      - Same torque can be transmitted for the same size as the plate clutch
+    correctIndex: 1
+    explanation: >-
+      In a cone clutch, normal force N = W / sin α increases at small semi-cone angles α, giving high torque
+      capacity, but if α < 20° (typically below ~12–20° depending on friction), the cone wedges tightly and
+      becomes difficult to disengage.
+    memoryTip: Small cone angle (< 20°) = High wedging grip -> sticks and is hard to disengage!
+    improvementArea: >-
+      Review cone clutch axial force formulas (uniform pressure vs uniform wear) and why plate/diaphragm
+      clutches replaced cone clutches.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q62
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q63
+    number: 63
+    module: transmission-electrical
+    topic: Constant-Mesh Gearbox
+    difficulty: easy
+    question: In which of the gearbox all gears are always in contact?
+    options:
+      - Constant-mesh gearbox
+      - Sliding mesh gearbox
+      - Synchromesh gearbox
+      - Epicyclical gearbox
+    correctIndex: 0
+    explanation: >-
+      In a constant-mesh gearbox, all mainshaft and layshaft gears remain permanently in mesh (usually helical
+      gears for quiet operation), and gear ratios are engaged via sliding dog clutches.
+    memoryTip: >-
+      Name gives it away: gears are in CONSTANT MESH! (Synchromesh adds brass synchronizer cones on top of
+      constant-mesh).
+    improvementArea: >-
+      Compare Sliding mesh (spur gears, double declutching), Constant-mesh (dog clutch), Synchromesh (balk
+      ring), and Epicyclic/Automatic gearboxes.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q63
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q64
+    number: 64
+    module: transmission-electrical
+    topic: Universal Joint (Hooke’s Joint)
+    difficulty: easy
+    question: Which types of joints are used when the shafts are inclined?
+    options:
+      - Pivot joint
+      - Hinge joint
+      - Ball and socket joint
+      - Universal joint
+    correctIndex: 3
+    explanation: >-
+      Universal joints (Hooke’s / Cardan joints and CV joints) transmit rotary torque between shafts whose
+      axes intersect at a variable angle (e.g., gearbox output to propeller shaft to rear axle differential).
+    memoryTip: >-
+      Propeller shaft flexing up & down over suspension bumps = Universal Joint (plus Slip Joint for length
+      change!).
+    improvementArea: >-
+      Revise Hooke’s joint speed fluctuation, double Hooke’s / CV joint conditions, and Hotchkiss vs Torque
+      tube drives.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q64
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q65
+    number: 65
+    module: transmission-electrical
+    topic: Steering Geometry — Castor Plane
+    difficulty: medium
+    question: What is the angle between the steering axis and the vertical in the plane of the wheel?
+    options:
+      - Castor
+      - Camber
+      - Steering axis inclination
+      - Kingpin inclination
+    correctIndex: 0
+    explanation: >-
+      Viewed in the plane of the wheel (side elevation), the angle between the steering/kingpin axis and
+      vertical is Castor (Caster). Viewed from the front (transverse plane), it is Steering Axis Inclination /
+      Kingpin Inclination.
+    memoryTip: >-
+      "In the plane of the wheel" = looking straight at the wheel hub from the SIDE -> Castor! (Front view =
+      KPI/SAI).
+    improvementArea: >-
+      Carefully distinguish side-view plane (Castor) vs front-view plane (KPI / Camber) wording in PSC
+      questions.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q65
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q66
+    number: 66
+    module: transmission-electrical
+    topic: Magneto Ignition Disadvantage
+    difficulty: easy
+    question: Which of the following is the disadvantage of the magneto ignition system?
+    options:
+      - Magneto ignition system has more maintenance problems
+      - Magneto ignition system occupies more space
+      - Magneto ignition system has a poor quality of spark during starting
+      - Magneto ignition system is used largely in four wheels
+    correctIndex: 2
+    explanation: >-
+      A magneto generates its own voltage via rotor rotation; at low cranking/kick-starting speeds, magnetic
+      flux change (dΦ/dt) is weak, producing a poor starting spark—whereas spark strength improves at high
+      RPM.
+    memoryTip: >-
+      Magneto = self-powered (no battery needed), great at HIGH RPM, WEAK spark at low starting RPM! Battery
+      ignition is the exact opposite.
+    improvementArea: Compare Battery vs Magneto ignition (starting spark, high-speed spark, weight, maintenance).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q66
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q67
+    number: 67
+    module: transmission-electrical
+    topic: Ignition Timing Factors
+    difficulty: easy
+    question: The ignition timing is affected by ______
+    options:
+      - Combustion chamber design
+      - Throttle opening
+      - Engine temperature
+      - All of the mentioned
+    correctIndex: 3
+    explanation: >-
+      Required spark advance depends on engine speed (centrifugal advance), throttle opening/manifold vacuum
+      (vacuum advance), combustion chamber turbulence, fuel octane, and engine temperature.
+    memoryTip: Spark timing depends on speed, load/throttle, chamber design, and temperature -> "All of the mentioned"!
+    improvementArea: Review mechanical (centrifugal) advance, vacuum advance, and modern knock-sensor closed-loop ECU timing.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q67
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q68
+    number: 68
+    module: transmission-electrical
+    topic: Tyre Ply Rating Meaning
+    difficulty: medium
+    question: What does the 'ply rating' refer to?
+    options:
+      - Aspect ratio
+      - Rated Strength
+      - Recommended inflation pressure
+      - The actual number of plies
+    correctIndex: 1
+    explanation: >-
+      Ply Rating (PR) is an index of tyre carcass load-carrying strength—equivalent to the strength of that
+      many traditional cotton plies—even though modern nylon/steel radial tyres achieve it with fewer actual
+      plies.
+    memoryTip: >-
+      Ply RATING ≠ actual ply count! A 12-PR modern tyre might only have 2 steel plies with the RATED STRENGTH
+      of 12 cotton plies.
+    improvementArea: Revise bias-ply vs belted-bias vs radial tyre construction and sidewall markings.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q68
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q69
+    number: 69
+    module: transmission-electrical
+    topic: Wheels Incompatible with Tubeless Tyres
+    difficulty: easy
+    question: Which type of wheels cannot be used with a tubeless tyre?
+    options:
+      - Disc wheel
+      - Light alloy wheel
+      - Wire wheel
+      - Composite wheel
+    correctIndex: 2
+    explanation: >-
+      Conventional wire-spoked wheels have spoke nipple holes piercing the rim drop-centre, allowing
+      pressurized air to leak out unless specially sealed—so standard wire wheels require an inner tube.
+    memoryTip: Wire spokes pierce the rim -> air leaks out -> CANNOT hold tubeless air without special sealing!
+    improvementArea: >-
+      Review wheel types (pressed steel disc, cast/forged alloy, wire wheel) and tubeless tyre puncture/safety
+      benefits.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q69
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q70
+    number: 70
+    module: transmission-electrical
+    topic: Battery Ignition System Components
+    difficulty: easy
+    question: What are the essential components of a battery ignition system?
+    options:
+      - Battery
+      - Ignition switch
+      - Ballast resistor
+      - All of the mentioned
+    correctIndex: 3
+    explanation: >-
+      A conventional battery ignition system includes the 12V battery, ignition switch, ballast resistor
+      (bypassed during cranking to protect coil at low RPM), ignition coil, contact breaker, condenser,
+      distributor, and spark plugs.
+    memoryTip: Battery + Ignition switch + Ballast resistor + Coil + Condenser/Breaker -> "All of the mentioned".
+    improvementArea: >-
+      Understand why the ballast resistor is bypassed during starter cranking (full 12V to coil when battery
+      dips to ~9V).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q70
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q71
+    number: 71
+    module: modern-tech-emissions
+    topic: MV Act — Conductor’s Licence Refusal
+    difficulty: easy
+    question: The licensing authority may refuse to issue a conductor's licence ______
+    options:
+      - If the applicant does not possess the minimum educational qualification
+      - >-
+        If the medical certificate produced by the applicant discloses that he is physically unfit to act as a
+        conductor
+      - If any previous conductor's licence held by the applicant was revoked
+      - All of the above
+    correctIndex: 3
+    explanation: >-
+      Under Section 30(3) of the Motor Vehicles Act, 1988, a licensing authority may refuse a conductor’s
+      licence if the applicant lacks minimum educational qualifications, is physically unfit per medical
+      certificate, or had a prior conductor’s licence revoked.
+    memoryTip: >-
+      Chapter III (Sec 29–38) governs Conductor’s Licences: all 3 disqualifications (education, medical
+      unfitness, prior revocation) apply -> All of the above.
+    improvementArea: >-
+      Revise MV Act Chapter III (Conductor’s Licence: minimum age 18, Sec 30 grant/refusal, Sec 34
+      disqualification).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q71
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q72
+    number: 72
+    module: modern-tech-emissions
+    topic: CI vs SI Engine Exhaust Emissions
+    difficulty: medium
+    question: Which of the following is one of the major exhaust emissions from CI engines compared to SI engines?
+    options:
+      - Oxides of nitrogen
+      - Particulates
+      - CO and CO₂
+      - Unburnt hydrocarbon
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 1
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key. Diesel (CI) engines emit significantly higher
+      Particulate Matter (soot, Option B — provisional key) AND substantial NOx (Option A) due to lean
+      high-temperature heterogeneous combustion, causing overlap.
+    memoryTip: >-
+      Remember CI (Diesel) signature pollutants: PM (soot/smoke) + NOx! SI (Petrol) emits more CO & unburnt
+      HC.
+    improvementArea: 'Review SI vs CI emissions and BS-VI controls: Three-way catalyst (SI) vs DOC + DPF + SCR/EGR (CI).'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q72
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option B.
+  - id: q73
+    number: 73
+    module: modern-tech-emissions
+    topic: Three-Way Catalytic Converter — Rhodium
+    difficulty: medium
+    question: For what purpose is the Rhodium used?
+    options:
+      - To reduce CO and HC
+      - To reduce NOx
+      - To reduce CO
+      - To reduce HC
+    correctIndex: 1
+    explanation: >-
+      In a Three-Way Catalytic Converter (TWC), Rhodium (Rh) acts as the REDUCTION catalyst breaking NOx into
+      N₂ and O₂, whereas Platinum (Pt) and Palladium (Pd) act as OXIDATION catalysts converting CO and HC into
+      CO₂ and H₂O.
+    memoryTip: '"R for R": Rhodium = Reduction of NOx! "P for P": Platinum & Palladium = oxidize CO & HC.'
+    improvementArea: >-
+      Memorize TWC catalyst metals (Rh reduces NOx; Pt/Pd oxidize CO & HC) and why lambda ≈ 1 (stoichiometric
+      14.7:1) is needed.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q73
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q74
+    number: 74
+    module: modern-tech-emissions
+    topic: MPFI System Classification
+    difficulty: medium
+    question: What are the types of Multi-point Fuel Injection System?
+    options:
+      - Port Injection
+      - Throttle body injection
+      - Port & throttle body injection
+      - None of the mentioned
+    correctIndex: 2
+    explanation: >-
+      In standard Indian MCQ references matched to the PSC Final Key, electronic fuel injection systems are
+      grouped into Port Injection and Throttle Body Injection (Option C). Technically, Throttle Body Injection
+      (TBI) is Single-Point Injection, whereas true MPFI injects into each intake port individually (Option
+      A).
+    memoryTip: >-
+      Note both textbook taxonomy (Port & Throttle Body = C per PSC final key) and technical distinction (TBI
+      = single-point; MPFI = multi-point port injection).
+    improvementArea: >-
+      Review SI fuel injection types: TBI (single-point), MPFI (simultaneous, group, sequential port
+      injection), and GDI.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q74
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Official Kerala PSC Final Key marked Option C ("Port & throttle body injection"). Technically,
+        Throttle Body Injection (TBI) is Single-Point Injection, whereas MPFI injects at each intake port
+        (Port Injection).
+  - id: q75
+    number: 75
+    module: modern-tech-emissions
+    topic: Electronic Fuel Injection (EFI) Control
+    difficulty: easy
+    question: By means of EFI systems one can achieve the precise control of _______
+    options:
+      - Fuel injection quality
+      - Injection rate during various stages of injection
+      - Injection pressure during injection
+      - All of the mentioned
+    correctIndex: 3
+    explanation: >-
+      Electronic Fuel Injection (EFI) uses ECU-governed solenoids/piezo injectors and pressure regulators to
+      precisely control fuel quantity/quality, timing/rate shaping (pilot/main/post), and injection pressure.
+    memoryTip: ECU-controlled EFI optimizes quantity, rate, AND pressure -> All of the mentioned.
+    improvementArea: Review ECU inputs (MAF, MAP, TPS, CKP, ECT, O₂/Lambda) and outputs (injectors, ignition, EGR, idle air).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q75
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q76
+    number: 76
+    module: modern-tech-emissions
+    topic: Electric Vehicle Batteries
+    difficulty: easy
+    question: Electric Vehicles are generally powered by _______
+    options:
+      - Aluminum batteries
+      - Lead-acid batteries
+      - Sodium batteries
+      - Magnesium batteries
+    correctIndex: null
+    isDeleted: true
+    provisionalIndex: 1
+    explanation: >-
+      Deleted ("X") in Official Kerala PSC Final Key. Legacy textbooks listed Lead-acid batteries (provisional
+      Option B), whereas modern Electric Vehicles are powered by Lithium-ion (Li-ion / LFP / NMC) battery
+      packs not listed in the options.
+    memoryTip: Modern EVs = Lithium-ion (NMC / LFP) traction batteries + 12V auxiliary lead-acid/Li battery.
+    improvementArea: 'Compare EV battery chemistries: Lead-acid, NiMH (early Prius), Li-ion (LFP, NMC), Solid-state.'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q76
+      verifiedAt: '2026-12-08'
+      status: deleted-x
+      verificationNote: >-
+        Marked 'X' (Deleted) in Official Final Key (045_2023 F.K.pdf, Alpha Code A). Provisional key was
+        Option B.
+  - id: q77
+    number: 77
+    module: modern-tech-emissions
+    topic: History of Electric Cars
+    difficulty: hard
+    question: When was the first electric car invented?
+    options:
+      - '1830'
+      - '1985'
+      - '1832'
+      - '1945'
+    correctIndex: 2
+    explanation: >-
+      Scottish inventor Robert Anderson built the first crude motorized electric carriage around 1832 (powered
+      by non-rechargeable primary cells), decades before Karl Benz’s 1885–86 petrol automobile.
+    memoryTip: Remember "1832 = First EV (Robert Anderson)" — over 50 years BEFORE the 1886 petrol car!
+    improvementArea: >-
+      Note key automotive milestones: 1832 (Robert Anderson EV), 1876 (Otto 4-stroke), 1886 (Benz
+      Patent-Motorwagen), 1893 (Diesel).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q77
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q78
+    number: 78
+    module: modern-tech-emissions
+    topic: CRDI Injection Pressure Range
+    difficulty: medium
+    question: In common rail fuel injection system, very high injection pressures of order of _____ bar.
+    options:
+      - '1000'
+      - '1500'
+      - '2000'
+      - None of the mentioned
+    correctIndex: 1
+    explanation: >-
+      First- and second-generation passenger/commercial CRDI systems operate at rail pressures around
+      1350–1600 bar (order of 1500 bar; modern piezo CRDI reaches 2000–2500+ bar). Official PSC key = 1500 bar
+      (Option B).
+    memoryTip: Standard textbook/PSC figure for CRDI pressure = "1500 bar" (whereas petrol MPFI is only ~3–4 bar!).
+    improvementArea: >-
+      Remember pressure scales: Petrol MPFI (~3–4 bar), Petrol GDI (~150–350 bar), Diesel CRDI (~1500–2500
+      bar).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q78
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q79
+    number: 79
+    module: modern-tech-emissions
+    topic: MPFI Engine Speed Sensor
+    difficulty: medium
+    question: In MPFI-Electronic control system, the ______ sensor sends information about the engine speed.
+    options:
+      - Speed
+      - Ignition
+      - Air-Flow
+      - Air-Mass
+    correctIndex: 1
+    explanation: >-
+      In older MPFI systems (and standard MCQ textbooks matched to the PSC key), the ECU derives engine RPM
+      from primary ignition pulse / distributor-crankshaft ignition pickup signal (Option B). Modern ECUs use
+      dedicated Crankshaft Position (CKP) sensors.
+    memoryTip: >-
+      Watch out for the trap! "Speed" (VSS) measures VEHICLE road speed; "Ignition" (CKP/distributor pickup)
+      gives ENGINE RPM!
+    improvementArea: Distinguish Vehicle Speed Sensor (VSS -> km/h) vs Crankshaft/Ignition RPM sensor (CKP -> engine RPM).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q79
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q80
+    number: 80
+    module: modern-tech-emissions
+    topic: Photochemical Smog Precursors
+    difficulty: easy
+    question: Which of the following causes the photochemical smog?
+    options:
+      - Excess O₂
+      - CO and CO₂
+      - Soot and particulate matter
+      - NOx and HC
+    correctIndex: 3
+    explanation: >-
+      Photochemical smog (ground-level ozone, PAN, aldehydes) forms when Nitrogen Oxides (NOx) and unburnt
+      Hydrocarbons / VOCs (HC) react in the presence of sunlight.
+    memoryTip: Photochemical Smog = Sunlight + NOx + HC (Volatile Hydrocarbons)! CO₂ = Greenhouse gas.
+    improvementArea: >-
+      Match pollutants to environmental effects: NOx+HC -> Photochemical smog; SO₂+NOx -> Acid rain; CO₂ ->
+      Global warming; CO -> Carboxyhemoglobin toxicity.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q80
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q81
+    number: 81
+    module: driving-regulations
+    topic: Warning Triangle Placement Distance
+    difficulty: easy
+    question: >-
+      In case of vehicle breakdown on highways and major roads, reflective warning triangles shall be placed
+      at a distance of _______ behind the broken-down vehicle.
+    options:
+      - Ten meters
+      - Twenty meters
+      - Thirty meters
+      - Fifty meters
+    correctIndex: 3
+    explanation: >-
+      Under the Motor Vehicles (Driving) Regulations, 2017 (Regulation 28 / breakdown rules), reflective
+      warning triangles must be placed at least 50 metres behind the broken-down vehicle on highways/fast
+      roads.
+    memoryTip: Breakdown triangle = 50 metres behind ("5-0 = Fifty behind for fast traffic").
+    improvementArea: >-
+      Revise MV (Driving) Regulations, 2017 numerical distances (50 m warning triangle, safe following
+      distance, speed limits).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q81
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q82
+    number: 82
+    module: driving-regulations
+    topic: Emergency Vehicle Priority Order
+    difficulty: medium
+    question: 'The priority within the category of emergency vehicles shall be as follows:'
+    options:
+      - Ambulance, Fire service vehicle, Police service vehicle
+      - Fire service vehicle, Police service vehicle, Ambulance
+      - Fire service vehicle, Ambulance, Police service vehicle
+      - Ambulance, Police service vehicle, Fire service vehicle
+    correctIndex: 2
+    explanation: >-
+      Under Regulation 27(4) of the Motor Vehicles (Driving) Regulations, 2017, priority within emergency
+      vehicles is: (1) Fire service vehicle, (2) Ambulance, (3) Police service vehicle, (4) Any other
+      designated emergency vehicle.
+    memoryTip: >-
+      Remember "FAP": Fire -> Ambulance -> Police! (A raging fire can injure many, then medical ambulance,
+      then police).
+    improvementArea: Read Regulation 27 of MV (Driving) Regulations, 2017 covering right of way for emergency vehicles.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q82
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q83
+    number: 83
+    module: driving-regulations
+    topic: Legal Definition of "Traffic"
+    difficulty: easy
+    question: The meaning of the word 'traffic' is
+    options:
+      - Vehicles of every description
+      - Pedestrians
+      - Herded animals
+      - Includes all of the above
+    correctIndex: 3
+    explanation: >-
+      Under the Motor Vehicles (Driving) Regulations, 2017 (Regulation 2(1)(f)), "traffic" includes vehicles
+      of every description, pedestrians, riders, herded or driven animals, and other conveyances using any
+      road.
+    memoryTip: Traffic = Vehicles + Pedestrians + Herded animals -> "Includes all of the above".
+    improvementArea: Review statutory definitions in MV Act Sec 2 and MV (Driving) Regulations 2017 Reg 2.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q83
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q84
+    number: 84
+    module: driving-regulations
+    topic: Permitted Left-Side Overtaking
+    difficulty: easy
+    question: A vehicle may be overtaken from the left if
+    options:
+      - >-
+        The vehicle which is to overtake and the vehicle which is to be overtaken are both driving on a
+        multi-lane road and the vehicle ahead can be safely overtaken in a marked lane to the left of the
+        vehicle being overtaken
+      - >-
+        The vehicle to be overtaken is either turning right or making a 'U' turn from the centre of the road
+        and is giving a signal to turn and it would be safe to overtake it from the left
+      - The vehicle to be overtaken is stationary and it is safe to pass it from the left
+      - In all the above circumstances
+    correctIndex: 3
+    explanation: >-
+      Regulation 12 of the Motor Vehicles (Driving) Regulations, 2017 permits overtaking from the left in all
+      three situations: marked multi-lane flow, ahead vehicle turning right/U-turn from centre, or stationary
+      vehicle when safe.
+    memoryTip: >-
+      Normally pass on RIGHT; left overtaking is allowed in 3 safe cases: Multi-lane marked road,
+      Right/U-turner ahead, Stationary vehicle -> All of the above!
+    improvementArea: >-
+      Revise overtaking prohibited zones (bends, hills, intersections, pedestrian crossings, solid
+      white/yellow lines).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q84
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q85
+    number: 85
+    module: driving-regulations
+    topic: Fog Light Usage Rules
+    difficulty: easy
+    question: >-
+      The driver shall switch on the fog light headlamps only when the visibility is considerably affected due
+      to fog, dust, rain or snow and to be used along with ______
+    options:
+      - Dipped headlamps
+      - High beam
+      - Extra light
+      - Spot light
+    correctIndex: 0
+    explanation: >-
+      Under MV (Driving) Regulations, 2017, fog lights must only be used in poor visibility (fog, dust, rain,
+      snow) and always in conjunction with dipped (low-beam) headlamps—high beams reflect off fog droplets and
+      blind the driver.
+    memoryTip: High beam in fog creates a blinding white wall! Always pair Fog Lights with DIPPED (low-beam) headlamps.
+    improvementArea: >-
+      Review headlamp beam regulations (high beam vs dipped beam usage inside towns and during oncoming
+      traffic).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q85
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q86
+    number: 86
+    module: driving-regulations
+    topic: Transport Learner Licence Prerequisite
+    difficulty: easy
+    question: >-
+      No person shall be granted a learner's licence to drive a transport vehicle unless he has held a driving
+      licence to drive a light motor vehicle for at least ______
+    options:
+      - Two years
+      - One year
+      - Three years
+      - Six months
+    correctIndex: 1
+    explanation: >-
+      Under Section 7(1) of the Motor Vehicles Act, 1988, an applicant for a transport-vehicle learner’s
+      licence must have held an LMV driving licence for at least 1 year (and be at least 20 years old under
+      Sec 4 for transport DL).
+    memoryTip: 'Transport DL rule: Age ≥ 20 years + held LMV licence for ≥ 1 YEAR (Sec 7(1)).'
+    improvementArea: 'Review MV Act Sec 4 (ages: 16/18/20) and Sec 7 (1-year LMV prerequisite for transport learner licence).'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q86
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q87
+    number: 87
+    module: driving-regulations
+    topic: LMV Driving Licence Validity (2019 Amendment)
+    difficulty: medium
+    question: >-
+      A person obtaining a driving licence to drive a Light Motor Vehicle at the age of completing 18 years
+      and one month, be effective for a period ______
+    options:
+      - Twenty years
+      - Until the date on which such person attains the age of 50 years
+      - Until the date on which such person attains the age of 40 years
+      - Ten years
+    correctIndex: 2
+    explanation: >-
+      Under Section 14(2)(b) as amended by the MV (Amendment) Act, 2019: for a non-transport DL, if age < 30
+      years -> valid until attaining age 40; age 30–49 -> valid for 10 years; age 50–54 -> till age 60; age ≥
+      55 -> 5 years.
+    memoryTip: >-
+      2019 DL Validity Ladder (Non-Transport): Under 30 -> till 40 | 30–50 -> 10 yrs | 50–55 -> till 60 | 55+
+      -> 5 yrs! (Age 18 is under 30 -> valid till age 40).
+    improvementArea: >-
+      Memorize the updated 2019 Section 14 validity slabs — old pre-2019 textbooks say "20 years or 50 age",
+      which is now WRONG!
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q87
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q88
+    number: 88
+    module: driving-regulations
+    topic: Hazardous Goods Licence Validity
+    difficulty: medium
+    question: >-
+      As per the Motor Vehicles Act, 1988 a licence to drive a transport vehicle carrying hazardous goods is
+      issued for a period of _______
+    options:
+      - One year
+      - Two years
+      - Three years
+      - Five years
+    correctIndex: 2
+    explanation: >-
+      Under Section 14(2)(a) proviso (amended by the MV (Amendment) Act, 2019), validity of a licence to drive
+      a transport vehicle carrying dangerous or hazardous goods was increased from 1 year to 3 years (general
+      transport DL increased from 3 to 5 years).
+    memoryTip: '2019 Transport DL Upgrade: Normal Transport 3 -> 5 years; Hazardous Goods Transport 1 -> 3 years!'
+    improvementArea: 'Compare pre-2019 vs post-2019 transport DL validity: General = 5 yrs, Hazardous = 3 yrs.'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q88
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q89
+    number: 89
+    module: driving-regulations
+    topic: DL Renewal Competence Test Window
+    difficulty: medium
+    question: >-
+      If the application for renewal is made more than ______ after the driving licence has ceased to be
+      effective, the applicant has to pass the test of competence to get the driving licence renewed.
+    options:
+      - One month
+      - One year
+      - Three years
+      - Five years
+    correctIndex: 1
+    explanation: >-
+      Under Section 15(1) proviso (amended in 2019), a DL can be renewed within 1 year before or 1 year after
+      expiry without a competence test; if applied more than 1 year after expiry, the applicant must pass the
+      driving competence test.
+    memoryTip: >-
+      2019 Amendment changed the DL renewal grace/retest window from 5 years to ONE YEAR (both before and
+      after expiry)!
+    improvementArea: >-
+      Update all pre-2019 notes on Section 15 (renewal grace without penalty = 1 month? Wait: 2019 removed
+      30-day grace and set 1-year window before/after expiry; >1 year requires competence test).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q89
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q90
+    number: 90
+    module: driving-regulations
+    topic: Section 10(2) Classes of Vehicles
+    difficulty: hard
+    question: >-
+      Which of the following is not included in the class of vehicles for the purpose of driving licence as
+      per Section 10(2) of the Motor Vehicles Act, 1988?
+    options:
+      - Motorcycle with gear
+      - Adapted vehicle
+      - Transport vehicle
+      - Medium Goods vehicle
+    correctIndex: 3
+    explanation: >-
+      In 1994, Section 10(2) of the MV Act, 1988 consolidated medium goods, medium passenger, heavy goods, and
+      heavy passenger vehicles into a single class "Transport vehicle" (Section 10(2)(e)). Also in 2019
+      "invalid carriage" was renamed "adapted vehicle". Thus "Medium Goods vehicle" is no longer a separate DL
+      class under Sec 10(2).
+    memoryTip: >-
+      Sec 10(2) DL classes: MC without gear, MC with gear, Adapted vehicle, LMV, Transport vehicle,
+      Road-roller, Specified description. "Medium Goods Vehicle" was merged into Transport Vehicle in 1994!
+    improvementArea: Read Section 10(2) of the MV Act word-for-word — PSC loves testing post-1994/2019 class merges.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q90
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q91
+    number: 91
+    module: mv-act-taxation
+    topic: Transport Vehicle Definition (Sec 2(47))
+    difficulty: medium
+    question: Which one of the following is not a Transport Vehicle?
+    options:
+      - Public Service Vehicle
+      - Private Service Vehicle
+      - Educational Institution Bus
+      - None of the above
+    correctIndex: 3
+    explanation: >-
+      Under Section 2(47) of the Motor Vehicles Act, 1988, "transport vehicle" means a public service vehicle,
+      a goods carriage, an educational institution bus, or a private service vehicle — so ALL three listed are
+      Transport Vehicles ("None of the above").
+    memoryTip: >-
+      Sec 2(47) Transport Vehicle = 4 items: Public Service Vehicle + Goods Carriage + Educational Institution
+      Bus + Private Service Vehicle!
+    improvementArea: >-
+      Review key MV Act Section 2 definitions: Motor Cab (≤6), Maxi Cab (7–12), Omnibus (>6), Private Service
+      Vehicle, Transport Vehicle.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q91
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q92
+    number: 92
+    module: mv-act-taxation
+    topic: Maxi Cab Definition (Sec 2(22))
+    difficulty: easy
+    question: >-
+      A motor vehicle constructed or adapted to carry more than six passengers, but not more than twelve
+      passengers, excluding the driver, for hire or reward is
+    options:
+      - Omni Bus
+      - Private Service Vehicle
+      - Maxi Cab
+      - Motor Cab
+    correctIndex: 2
+    explanation: >-
+      Under Section 2(22) of the MV Act, 1988, a Maxi Cab carries > 6 and ≤ 12 passengers (7 to 12) excluding
+      the driver for hire or reward. Motor Cab carries ≤ 6 passengers excluding driver; Omnibus carries > 6
+      passengers.
+    memoryTip: >-
+      Passenger slabs (excluding driver, for hire/reward): ≤ 6 = Motor Cab; 7–12 = Maxi Cab; > 6 (general) =
+      Omnibus.
+    improvementArea: Memorize exact passenger bounds in Section 2 (Motor Cab vs Maxi Cab vs Omnibus).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q92
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q93
+    number: 93
+    module: mv-act-taxation
+    topic: Juvenile Driving Offence (Sec 199A)
+    difficulty: hard
+    question: If a motor cycle is found driven by a juvenile with the knowledge of the guardian / owner, _______
+    options:
+      - >-
+        The guardian / owner shall be punishable with imprisonment for a term which may be extended to three
+        years
+      - The guardian / owner shall be liable to remit the fine of Rs. 25000/-
+      - The registration certificate of the vehicle shall be suspended temporarily
+      - All of the above
+    correctIndex: 0
+    provisionalIndex: 3
+    explanation: >-
+      Per Official Kerala PSC Final Answer Key (045_2023 F.K.pdf), Option A was finalized (changed from
+      provisional Option D). Under Section 199A of the MV Act (2019 Amendment), the guardian/owner faces up to
+      3 years imprisonment and ₹25,000 fine, and the vehicle’s RC is CANCELLED for 12 months (not "suspended
+      temporarily", which likely explains why D was challenged, though B is also true under Sec 199A(2)).
+    memoryTip: >-
+      Sec 199A (Juvenile driving): 3 yrs jail + ₹25,000 fine + RC CANCELLED for 12 months + minor ineligible
+      for DL till age 25! (Remember 045/2023 Final Key chose A over D).
+    improvementArea: 'Note exact legal wording in Sec 199A: RC is "cancelled for twelve months", not "suspended temporarily".'
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q93
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Official Kerala PSC Final Key (045_2023 F.K.pdf) revised Provisional Key D ("All of the above") to
+        Final Key A. Technically under Sec 199A, guardian faces up to 3 years imprisonment AND ₹25,000 fine
+        (while Option C incorrectly said RC "suspended temporarily" instead of "cancelled for 12 months" under
+        Sec 199A(5)).
+  - id: q94
+    number: 94
+    module: mv-act-taxation
+    topic: Medium Goods Vehicle GVW Slab
+    difficulty: easy
+    question: A Goods Carriage having Gross Vehicle Weight 11500 Kg is categorized as a
+    options:
+      - Light Motor Vehicle
+      - Medium Motor Vehicle
+      - Heavy Motor Vehicle
+      - N1 Category Vehicle
+    correctIndex: 1
+    explanation: >-
+      Under the MV Act, 1988: Light Motor Vehicle (LMV) has GVW ≤ 7,500 kg; Medium Goods/Passenger Vehicle has
+      GVW > 7,500 kg and ≤ 12,000 kg; Heavy Goods/Passenger Vehicle has GVW > 12,000 kg. 11,500 kg falls in
+      Medium (7,500–12,000 kg).
+    memoryTip: >-
+      GVW Weight Slabs: ≤ 7.5 tonnes = Light | 7.5 to 12 tonnes = Medium | > 12 tonnes = Heavy! (11,500 kg =
+      11.5t -> Medium).
+    improvementArea: >-
+      Also review CMVR vehicle categories: L (2/3W), M1/M2/M3 (Passenger), N1 (≤3.5t), N2 (3.5–12t), N3 (>12t
+      Goods).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q94
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q95
+    number: 95
+    module: mv-act-taxation
+    topic: Kerala MV Taxation — Purchase Value
+    difficulty: medium
+    question: >-
+      Which one of the following is excluded from the calculation of purchase value for realising life time
+      tax of a motor car?
+    options:
+      - Discount given by the dealer
+      - Goods and Services Tax (GST)
+      - Tax Collection at Source (TCS)
+      - Custom / Excise duty of an imported motor car
+    correctIndex: 0
+    explanation: >-
+      Per Official Kerala PSC Final Key (045_2023 F.K.pdf), Option A ("Discount given by the dealer") was
+      marked. However, under the proviso to Section 2(e) of the Kerala Motor Vehicles Taxation Act, 1976,
+      dealer discounts/rebates cannot be deducted from the invoice value when computing purchase value;
+      furthermore, the Kerala High Court affirmed that TCS (Option C) is excluded from lifetime tax purchase
+      value.
+    memoryTip: >-
+      Know BOTH for the exam: Kerala MV Taxation Act Sec 2(e) proviso = Dealer discounts are NOT deducted from
+      invoice value, while TCS IS excluded (C.C. Varghese ruling). Remember 045/2023 official key marked
+      Option A.
+    improvementArea: >-
+      Study the Kerala Motor Vehicles Taxation Act, 1976 (Sec 2 definitions, Sec 3 one-time tax,
+      refund/exemption rules).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q95
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Official Kerala PSC Final Key (045_2023 F.K.pdf) marked Option A ("Discount given by the dealer").
+        Legally, under Sec 2(e) of Kerala MV Taxation Act, 1976 and Kerala High Court rulings (C.C. Varghese
+        v. Transport Commissioner), dealer discounts CANNOT be deducted from bill amount for purchase value,
+        whereas Tax Collection at Source (TCS, Option C) IS excluded.
+  - id: q96
+    number: 96
+    module: mv-act-taxation
+    topic: Helmet Exemptions (Sec 129)
+    difficulty: easy
+    question: >-
+      Who among the following is exempted from wearing protective head gear (Helmet) while driving / riding a
+      motor cycle?
+    options:
+      - All Sikh persons, if he wears Turban or not
+      - Children below the age of 6
+      - Pillion riders
+      - None of the above
+    correctIndex: 3
+    explanation: >-
+      Under Section 129 of the MV Act, 1988 (2019 Amendment): every rider AND pillion rider above 4 years of
+      age must wear a BIS helmet; exemption applies ONLY to Sikhs who are actually wearing a turban while
+      riding. Thus none of A, B, or C is exempt.
+    memoryTip: >-
+      Check all 3 traps: Sikhs exempt ONLY if wearing turban (not without!); age limit is 4 yrs (not 6!);
+      pillion riders MUST wear helmets -> None of the above!
+    improvementArea: >-
+      Revise Section 129 (age > 4 yrs, Sikh wearing turban) and Section 194D (₹1,000 + 3 months DL
+      suspension).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q96
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q97
+    number: 97
+    module: mv-act-taxation
+    topic: Kerala MV Taxation — Seizure & Auction Power
+    difficulty: medium
+    question: >-
+      Who among the following officer is empowered to seize and detain a motor vehicle for non-payment of
+      vehicle tax and also to sell the vehicle in public auction for realising tax arrears?
+    options:
+      - Joint Regional Transport Officer
+      - Motor Vehicle Inspector
+      - Assistant Motor Vehicle Inspector
+      - All of the above
+    correctIndex: 0
+    explanation: >-
+      Under the Kerala Motor Vehicles Taxation Act, 1976 (Section 11 & Section 13 read with Taxation Rules),
+      the Taxation Officer (Regional Transport Officer / Joint Regional Transport Officer) holds statutory
+      authority for tax recovery seizure and public auction sale of arrears vehicles.
+    memoryTip: >-
+      Inspectors (MVI/AMVI) inspect & check documents on road; Tax recovery AUCTION power rests with the
+      Taxation Officer (JRTO/RTO)!
+    improvementArea: >-
+      Review the hierarchy and specific statutory powers of Transport Commissioner, RTO, JRTO, MVI, and AMVI
+      under Kerala MV Rules & Taxation Act.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q97
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q98
+    number: 98
+    module: mv-act-taxation
+    topic: Kerala Green Tax on New Registration
+    difficulty: hard
+    question: Which of the following type of vehicles is liable to pay green tax at the time of new registration?
+    options:
+      - All category of Diesel vehicle
+      - Diesel Motor cars
+      - All four wheeled vehicles using fuel other than LPG / CNG / Electric
+      - Petrol Motor vehicle having four wheels or more
+    correctIndex: 3
+    explanation: >-
+      Per Official Kerala PSC Final Answer Key (045_2023 F.K.pdf), Option D was awarded. Under Kerala Motor
+      Vehicles Taxation Act amendments (Section 3A / Finance Bill updates), green tax applicability at new
+      registration vs renewal depends on fuel type and wheel count; always cross-check the latest Kerala MVD
+      circular.
+    memoryTip: >-
+      Remember for 045/2023 Official Key: Option D was marked final. Keep updated with latest Kerala Finance
+      Act green tax slabs.
+    improvementArea: >-
+      Revise Kerala Motor Vehicles Taxation Act green tax slabs for new registrations vs 15-year non-transport
+      / 8–10 year transport renewals.
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q98
+      verifiedAt: '2026-12-08'
+      status: needs-review
+      verificationNote: >-
+        Marked Option D per official Kerala PSC Final Answer Key (045_2023 F.K.pdf). Verify current Kerala
+        Finance Act / MVD Parivahan schedules, as Kerala’s new-registration green tax notifications primarily
+        target non-clean-fuel / diesel and multi-wheel classes.
+  - id: q99
+    number: 99
+    module: mv-act-taxation
+    topic: Cancellation of Registration (Sec 55)
+    difficulty: medium
+    question: Cancellation of registration of a motor vehicle is not applicable to
+    options:
+      - Removal of vehicle to another state
+      - Removal of vehicle to another country
+      - A motor vehicle is destroyed permanently
+      - None of the above
+    correctIndex: 0
+    explanation: >-
+      Under Section 55 of the MV Act, 1988, registration is cancelled if a vehicle is destroyed/permanently
+      incapable of use or permanently removed out of India (another country). Moving to another Indian state
+      triggers re-assignment of registration mark (Sec 47), NOT cancellation.
+    memoryTip: >-
+      Another COUNTRY = Cancel RC (Sec 55). Another STATE inside India = Re-register / Transfer mark (Sec 47),
+      NOT cancellation!
+    improvementArea: >-
+      Distinguish Section 47 (removal to another state -> 12 months re-assignment), Section 50 (transfer of
+      ownership), and Section 55 (cancellation).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q99
+      verifiedAt: '2026-12-08'
+      status: verified
+  - id: q100
+    number: 100
+    module: mv-act-taxation
+    topic: Transport Driving Licence Eligibility
+    difficulty: easy
+    question: Who among the following is eligible for applying driving licence to drive a Transport Vehicle?
+    options:
+      - Person attains the age of 18 and minimum one year experience in driving Light Motor Vehicle
+      - Person attains the age of 18 and minimum educational qualification of passed in 8th standard
+      - Person attains the age of 20 and minimum one year experience in driving Light Motor Vehicle
+      - Person attains the age of 20 and minimum educational qualification of passed in 8th standard
+    correctIndex: 2
+    explanation: >-
+      Under Section 4(2) and Section 7(1) of the MV Act, 1988 (as amended in 2019, which removed the
+      8th-standard minimum education requirement), an applicant for a transport DL must have attained 20 years
+      of age and held an LMV driving licence for at least 1 year.
+    memoryTip: >-
+      2019 Amendment REMOVED the 8th-standard educational requirement! Only TWO conditions remain: Age ≥ 20 +
+      1-year LMV licence.
+    improvementArea: >-
+      Remember the 2019 removal of the 8th-class qualification rule for transport licences (Sec 9/Rule 8
+      CMVR).
+    source:
+      siteName: Kerala PSC Official Records (045/2023)
+      url: https://www.keralapsc.gov.in/sites/default/files/2023-07/045_2023%20F.K.pdf
+      reference: QP 045/2023 (qp__45_2023.pdf) & Final Key (045_2023 F.K.pdf, Alpha Code A) — Q100
+      verifiedAt: '2026-12-08'
+      status: verified

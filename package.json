@@ -1,0 +1,30 @@
+{
+  "name": "kerala-psc-amvi-mock",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "bunx --bun astro dev",
+    "verify-mocks": "bun scripts/verify-mocks.ts",
+    "build": "bun run verify-mocks && bunx --bun astro check && bunx --bun astro build",
+    "preview": "bunx --bun astro preview",
+    "astro": "bunx --bun astro",
+    "check": "bunx --bun astro check"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/vue": "^7.1.6",
+    "@lucide/vue": "^1.89.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.14",
+    "jszip": "^3.10.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.0",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "@types/js-yaml": "^4.0.9",
+    "js-yaml": "^5.5.1"
+  }
+}
