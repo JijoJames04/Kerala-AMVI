@@ -1,0 +1,83 @@
+name: Verify, Build & Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  deployments: write
+
+jobs:
+  verify:
+    name: Verify YAML Mocks, Typecheck & Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install dependencies (frozen lockfile)
+        run: bun install --frozen-lockfile
+
+      - name: Verify all YAML mock papers & keys
+        run: bun run verify-mocks
+
+      - name: Run Astro & TypeScript checks
+        run: bun run check
+
+      - name: Build static production bundle
+        run: bunx --bun astro build
+
+      - name: Verify critical static build & Vault outputs
+        run: |
+          test -f dist/index.html
+          test -f dist/syllabus/index.html
+          test -f dist/vault/index.html
+          test -f dist/_headers
+          test -f dist/vault-files/AMVI-MD-Question-Bank.zip
+          test -f dist/vault-files/AMVI-Full-All-Papers.md
+          test -f dist/exam/kerala-psc-amvi-045-2023/index.html
+
+      - name: Upload verified dist artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: amvi-dist
+          path: dist
+          retention-days: 3
+
+  deploy:
+    name: Deploy to Cloudflare Pages
+    needs: verify
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download verified build artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: amvi-dist
+          path: dist
+
+      - name: Publish to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=${{ vars.CF_PAGES_PROJECT || 'kerala-amvi' }} --branch=${{ github.head_ref || github.ref_name }}
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
